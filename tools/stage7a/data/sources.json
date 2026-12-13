@@ -1,0 +1,8 @@
+{
+  "tests/corpus/alice-gutenberg-11.txt": "01b38ea4c710a84bc18d0bd41271a5a1a92b94e97b2812f4dece97d4a694725e",
+  "tests/corpus/pride-and-prejudice-gutenberg-1342.txt": "3f6bb9d6f78e0293b56acd4714dd68cb7d6d1d293402031ce9d5a216bcaf9d75",
+  "tests/corpus/comma-holdout-v1.json": "ff956da14cfaa4e63e58171afe431e03d0f1ccdab5a2626509fc935a864a4fef",
+  "tests/corpus/punctuation-holdout-v1.json": "966bde557183784046894431c9dcdae6303bac4aec3493b433f77641cf306590",
+  "tests/corpus/grammar-holdout-v1.json": "fcb8fbd8ee0523a8cc72faf97f9c30eacba3a156d93ee477dba329c7542ba9c5",
+  "tests/corpus/fiction-review-v2.json": "6869e2d8cccee2eef7b2a445714d43ce7f1df821371a0d0fa69e742ed9489c37"
+}

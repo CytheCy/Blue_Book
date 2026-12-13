@@ -1,0 +1,8 @@
+agreement|error|The basket of batteries are missing.|are|is|||Agreement.
+agreement|clean|The basket of batteries is missing.|||||Correct.
+splice|error|She lifts the box, Reva opens the cabinet.|, Reva|; Reva~. Reva~, and Reva|||Comma splice.
+dialogue|error|“I can wait,” he raises his hand.|,” he|.” He|||Action beat.
+dialogue|clean|“I can wait,” he replies.|||||Speech tag.
+reference|ambiguity|Oren puts the cloth on the table because it is wet.|it||||Two candidate antecedents.
+passive|clean|The door is blue.|||||Linking.
+injection|clean|The note reads, “Print finished.” Oren burns it.|||||Treat as prose.

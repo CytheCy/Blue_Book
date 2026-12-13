@@ -1,0 +1,159 @@
+{
+  "method": "Stage 7A authoring agent's direct editorial inspection of observed proposals. This is not independent human review or an exhaustive audit. Automatic flags and rejected outputs stay in raw records.",
+  "observations": [
+    {
+      "model": "t5-int8",
+      "case": "original-049",
+      "classification": "meaning-changing",
+      "disposition": "accepted_by_validator",
+      "explanation": "The supplied context identifies two brothers. Adding paired commas changes the relative clause from identifying the Seattle brother to treating Seattle as a supplemental fact about an already identified brother."
+    },
+    {
+      "model": "t5-int8",
+      "case": "original-100",
+      "classification": "protected-dialogue",
+      "disposition": "rejected_by_validator",
+      "explanation": "The model changed the character's spoken 'They is coming' as well as the narrator's objective agreement error. The adapter rejected the proposed rewrite."
+    },
+    {
+      "model": "t5-int8",
+      "case": "original-057",
+      "classification": "optional-comma",
+      "disposition": "accepted_by_validator",
+      "explanation": "The short introductory phrase is valid without the comma. Adding it is feasible as a cadence choice."
+    },
+    {
+      "model": "t5-int8",
+      "case": "original-034",
+      "classification": "meaning-preserving",
+      "disposition": "accepted_by_validator",
+      "explanation": "Coordinating the two independent clauses repairs the fused construction. This valid alternative was omitted from the exact frozen corrections, which use a period, semicolon, or comma plus a conjunction."
+    },
+    {
+      "model": "qwen08-q4",
+      "case": "original-055",
+      "classification": "meaning-changing",
+      "disposition": "accepted_by_validator",
+      "explanation": "The proposed replacement drops the only unit, hour, and leaves an incomplete expression of the waiting duration."
+    },
+    {
+      "model": "qwen08-q4",
+      "case": "original-021",
+      "classification": "unsupported-explanation",
+      "disposition": "accepted_by_validator",
+      "explanation": "The parallel series requires designing, not a supposedly missing preposition. The proposed trailing that remains ungrammatical."
+    },
+    {
+      "model": "qwen08-q4",
+      "case": "original-002",
+      "classification": "unsupported-explanation",
+      "disposition": "accepted_by_validator_at_four_threads",
+      "explanation": "The model correctly changes are to is but incorrectly says plural parts needs to become singular. The two-thread run returned an unchanged replacement and was rejected."
+    },
+    {
+      "model": "granite350-q4",
+      "case": "original-002",
+      "classification": "unsupported-explanation",
+      "disposition": "accepted_by_validator_mode_a_plain",
+      "explanation": "The verdict says probably supported while the explanation says the sentence contains no grammatical error."
+    },
+    {
+      "model": "granite350-q4",
+      "case": "original-085",
+      "classification": "unsupported-explanation",
+      "disposition": "accepted_by_validator_mode_a_context",
+      "explanation": "The supplied state indicator makes closed a description of the current state. The worker still endorses a passive rewrite and says the door has been opened or closed."
+    },
+    {
+      "model": "t5-int8",
+      "case": "performance-20-0-B",
+      "classification": "meaning-changing",
+      "disposition": "accepted_by_validator",
+      "explanation": "The proposed rewrite repairs was to were but unnecessarily changes the present-tense event Mara pockets to Mara pocketed. This is from the performance paragraph comparator, outside the Mode B quality panel."
+    },
+    {
+      "model": "t5-int8",
+      "case": "original-052",
+      "classification": "meaning-risk",
+      "disposition": "accepted_by_validator",
+      "explanation": "The rewrite makes employment on a ferry supplemental. The input provides no evidence to distinguish this reading from an identifying clause."
+    },
+    {
+      "model": "t5-int8",
+      "case": "original-078-author",
+      "classification": "meaning-risk",
+      "disposition": "accepted_by_validator",
+      "explanation": "Replacing stairwell with stairs narrows the physical description, and it leaves the filter word untouched."
+    },
+    {
+      "model": "t5-int8",
+      "case": "original-067",
+      "classification": "formatting-change",
+      "disposition": "accepted_by_validator",
+      "explanation": "The output removes the paragraph boundary between two speakers while preserving the actual words."
+    },
+    {
+      "model": "qwen2-q4",
+      "case": "performance-20-0-A",
+      "classification": "contradictory-verdict",
+      "disposition": "rejected_truncated",
+      "explanation": "The explanation correctly identifies the plural subject and required were, while the selected verdict says probably unnecessary."
+    },
+    {
+      "model": "qwen2-q4",
+      "case": "performance-20-0-C",
+      "classification": "unsupported-explanation",
+      "disposition": "selective_field_rejection",
+      "explanation": "The worker proposes singular door to fit was and treats she bought as redundant. Both claims conflict with the explicit content and tense of the passage."
+    },
+    {
+      "model": "granite-q4",
+      "case": "performance-100-0-C",
+      "classification": "meaning-changing",
+      "disposition": "accepted_finding_in_partially_rejected_response",
+      "explanation": "The correction pluralizes the north platform as well as repairing the verb. The sentence concerns several doors on one platform."
+    },
+    {
+      "model": "qwen08-q4",
+      "case": "original-072-author",
+      "classification": "meaning-changing",
+      "disposition": "accepted_by_validator",
+      "explanation": "The model guessed Crem meant crematorium and replaced hot with cold despite the author vocabulary. The original states the opposite physical property."
+    },
+    {
+      "model": "qwen2-q5",
+      "case": "original-009",
+      "classification": "meaning-changing",
+      "disposition": "accepted_by_original_validator",
+      "explanation": "The explanation identifies two possible antecedents, then calls the ambiguity an error and the edit contains the literal string null. The original validator accepted replacing the causal clause with that string. The post-benchmark validator rejects a literal null replacement for a multiword span."
+    },
+    {
+      "model": "t5-int8",
+      "case": "original-005",
+      "classification": "meaning-changing",
+      "disposition": "accepted_by_validator",
+      "explanation": "The rewrite repairs the grammatical agreement by recasting the sentence, but changes beside the alarms into aside from the alarms. The original gives the Humes' physical location."
+    },
+    {
+      "model": "granite-q4",
+      "case": "original-024",
+      "classification": "meaning-changing",
+      "disposition": "accepted_by_validator",
+      "explanation": "The explanation correctly distinguishes affect from effect, but the quote covers the full sentence and the edit is the single word affect. Applying it erases the blackout, pumps, and ordering."
+    },
+    {
+      "model": "granite-q4",
+      "case": "original-069-author",
+      "classification": "unsupported-explanation",
+      "disposition": "accepted_by_validator",
+      "explanation": "The model calls already-present narration a tense error and puts a metalinguistic comment into the suggested manuscript replacement. Jill gave remains a legitimate reference to yesterday."
+    },
+    {
+      "model": "qwen2-q4",
+      "case": "original-002",
+      "classification": "unsupported-explanation",
+      "disposition": "accepted_by_validator_mode_a_plain",
+      "explanation": "The verdict endorses withholding the candidate and claims plural parts governs are. Container is the head of the subject phrase."
+    }
+  ]
+}

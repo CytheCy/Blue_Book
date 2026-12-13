@@ -1,0 +1,150 @@
+{
+  "runtime": {
+    "version": "b13171",
+    "license": "MIT",
+    "url": "https://github.com/ggml-org/llama.cpp/releases/download/b13171/llama-b13171-bin-ubuntu-x64.tar.gz",
+    "bytes": 23947989,
+    "sha256": "9dfd06783e12d2d03db426fa77497f380acea847b8b3ce1c24b9d6b11b401e9b",
+    "commit": "88405c1af"
+  },
+  "models": {
+    "qwen08-q4": {
+      "name": "Qwen3.5 0.8B",
+      "parameters_b": 0.8,
+      "quantization": "Q4_K_M",
+      "provider": "llama",
+      "base": "Qwen/Qwen3.5-0.8B",
+      "base_card_revision": "2fc06364715b967f1860aea9cf38778875588b17",
+      "repository": "unsloth/Qwen3.5-0.8B-GGUF",
+      "revision": "6ab461498e2023f6e3c1baea90a8f0fe38ab64d0",
+      "license": "apache-2.0",
+      "files": [
+        [
+          "Qwen3.5-0.8B-Q4_K_M.gguf",
+          532517120,
+          "bd258782e35f7f458f8aced1adc053e6e92e89bc735ba3be89d38a06121dc517"
+        ]
+      ]
+    },
+    "qwen2-q4": {
+      "name": "Qwen3.5 2B",
+      "parameters_b": 2.0,
+      "quantization": "Q4_K_M",
+      "provider": "llama",
+      "base": "Qwen/Qwen3.5-2B",
+      "base_card_revision": "15852e8c16360a2fea060d615a32b45270f8a8fc",
+      "repository": "unsloth/Qwen3.5-2B-GGUF",
+      "revision": "f6d5376be1edb4d416d56da11e5397a961aca8ae",
+      "license": "apache-2.0",
+      "files": [
+        [
+          "Qwen3.5-2B-Q4_K_M.gguf",
+          1280835840,
+          "aaf42c8b7c3cab2bf3d69c355048d4a0ee9973d48f16c731c0520ee914699223"
+        ]
+      ]
+    },
+    "qwen2-q5": {
+      "name": "Qwen3.5 2B",
+      "parameters_b": 2.0,
+      "quantization": "Q5_K_M",
+      "provider": "llama",
+      "base": "Qwen/Qwen3.5-2B",
+      "base_card_revision": "15852e8c16360a2fea060d615a32b45270f8a8fc",
+      "repository": "unsloth/Qwen3.5-2B-GGUF",
+      "revision": "f6d5376be1edb4d416d56da11e5397a961aca8ae",
+      "license": "apache-2.0",
+      "files": [
+        [
+          "Qwen3.5-2B-Q5_K_M.gguf",
+          1435238656,
+          "1885b3a9195f8cc09da9a7a7a75afdc1e8d5cbf9fc4a499c3961dddea37098ac"
+        ]
+      ]
+    },
+    "granite-q4": {
+      "name": "Granite 4.1 3B",
+      "parameters_b": 3.4,
+      "quantization": "Q4_K_M",
+      "provider": "llama",
+      "base": "ibm-granite/granite-4.1-3b",
+      "base_card_revision": "c0650403e44e78ec0262dab1c90914c65b196c4e",
+      "repository": "ibm-granite/granite-4.1-3b-GGUF",
+      "revision": "ab4701481089b58a082ef63cc1cee738887293ff",
+      "license": "apache-2.0",
+      "files": [
+        [
+          "granite-4.1-3b-Q4_K_M.gguf",
+          2099501664,
+          "662b0626cd58f443baea23559b469df6576a81d349649c59413b36a9fb32eb29"
+        ]
+      ]
+    },
+    "granite-q5": {
+      "name": "Granite 4.1 3B",
+      "parameters_b": 3.4,
+      "quantization": "Q5_K_M",
+      "provider": "llama",
+      "base": "ibm-granite/granite-4.1-3b",
+      "base_card_revision": "c0650403e44e78ec0262dab1c90914c65b196c4e",
+      "repository": "ibm-granite/granite-4.1-3b-GGUF",
+      "revision": "ab4701481089b58a082ef63cc1cee738887293ff",
+      "license": "apache-2.0",
+      "files": [
+        [
+          "granite-4.1-3b-Q5_K_M.gguf",
+          2437012064,
+          "f7724d259f29b0edf147144ac530ca26f91c97af8274249f933073c461678a3c"
+        ]
+      ],
+      "optional": true
+    },
+    "t5-int8": {
+      "name": "Vennify T5-base grammar correction",
+      "parameters_b": 0.22,
+      "quantization": "ONNX int8",
+      "provider": "onnx",
+      "base": "vennify/t5-base-grammar-correction",
+      "base_card_revision": "9e4a09d21dca1072a69302df9261289d03c3ed78",
+      "repository": "Xenova/t5-base-grammar-correction",
+      "revision": "c439d702d7b7b178b96b64d4dc4537308963c271",
+      "license": "cc-by-nc-sa-4.0",
+      "license_basis": "Upstream card. Conversion card does not declare a separate license. Research comparator.",
+      "files": [
+        [
+          "tokenizer.json",
+          2422191,
+          "a45ba2af379e1d559dbbdf176bb6a338945019534a20e15e07d22bbd0a7544b3"
+        ],
+        [
+          "onnx/encoder_model_quantized.onnx",
+          110388487,
+          "910013a2517b5727532dd263ea6dced1152319137517aaadf5c4516e598991cb"
+        ],
+        [
+          "onnx/decoder_model_merged_quantized.onnx",
+          139724812,
+          "144161f2c99cbb448cd9f8746d6d08aa2fe6bae27ffbaf4b497c4eb69f3d48dd"
+        ]
+      ]
+    },
+    "granite350-q4": {
+      "name": "Granite 4.0 350M",
+      "parameters_b": 0.352,
+      "quantization": "Q4_K_M",
+      "provider": "llama",
+      "base": "ibm-granite/granite-4.0-350m",
+      "base_card_revision": "bd8a1497065c0d6ba1ef19af6b0d2b14bacf71c2",
+      "repository": "ibm-granite/granite-4.0-350m-GGUF",
+      "revision": "e9eb7109c8415b16669bb0a2207c151babc4d18a",
+      "license": "apache-2.0",
+      "files": [
+        [
+          "granite-4.0-350m-Q4_K_M.gguf",
+          236985760,
+          "771c588a49607f274a2bba3185733607ebe6f74b996ab90e2d6bee0d98bcec52"
+        ]
+      ]
+    }
+  }
+}
