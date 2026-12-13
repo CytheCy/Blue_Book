@@ -1,0 +1,14 @@
+are not|aren't
+is not|isn't
+do not|don't
+does not|doesn't
+did not|didn't
+cannot|can't
+will not|won't
+would not|wouldn't
+could not|couldn't
+should not|shouldn't
+I am|I'm
+you are|you're
+they are|they're
+we have|we've

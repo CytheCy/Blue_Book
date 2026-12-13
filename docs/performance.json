@@ -1,0 +1,137 @@
+[
+  {
+    "platform": "Linux-7.3.6-200.fc44.x86_64-x86_64-with-glibc2.43",
+    "python": "3.11.18",
+    "qt": "6.12.1",
+    "qt_platform": "wayland",
+    "session": "wayland",
+    "cpu": "Architecture:                            x86_64\nCPU op-mode(s):                          32-bit, 64-bit\nAddress sizes:                           39 bits physical, 48 bits virtual\nByte Order:                              Little Endian\nCPU(s):                                  8\nOn-line CPU(s) list:                     0-7\nVendor ID:                               GenuineIntel\nModel name:                              Intel(R) Core(TM) i5-8350U CPU @ 1.70GHz\nCPU family:                              6\nModel:                                   142\nThread(s) per core:                      2\nCore(s) per socket:                      4\nSocket(s):                               1\nStepping:                                10\nCPU(s) scaling MHz:                      86%\nCPU max MHz:                             3600.0000\nCPU min MHz:                             400.0000\nBogoMIPS:                                3799.90\nFlags:                                   fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush dts acpi mmx fxsr sse sse2 ss ht tm pbe syscall nx pdpe1gb rdtscp lm constant_tsc art arch_perfmon pebs bts rep_good nopl xtopology nonstop_tsc cpuid aperfmperf pni pclmulqdq dtes64 monitor ds_cpl vmx smx est tm2 ssse3 sdbg fma cx16 xtpr pdcm pcid sse4_1 sse4_2 x2apic movbe popcnt tsc_deadline_timer aes xsave avx f16c rdrand lahf_lm abm 3dnowprefetch cpuid_fault epb pti ssbd ibrs ibpb stibp tpr_shadow flexpriority ept vpid ept_ad fsgsbase tsc_adjust bmi1 avx2 smep bmi2 erms invpcid mpx rdseed adx smap clflushopt intel_pt xsaveopt xsavec xgetbv1 xsaves dtherm ida arat pln pts hwp hwp_notify hwp_act_window hwp_epp vnmi md_clear flush_l1d arch_capabilities\nVirtualization:                          VT-x\nL1d cache:                               128 KiB (4 instances)\nL1i cache:                               128 KiB (4 instances)\nL2 cache:                                1 MiB (4 instances)\nL3 cache:                                6 MiB (1 instance)\nNUMA node(s):                            1\nNUMA node0 CPU(s):                       0-7\nVulnerability Gather data sampling:      Mitigation; Microcode\nVulnerability Ghostwrite:                Not affected\nVulnerability Indirect target selection: Not affected\nVulnerability Itlb multihit:             KVM: Mitigation: Split huge pages\nVulnerability L1tf:                      Mitigation; PTE Inversion; VMX conditional cache flushes, SMT vulnerable\nVulnerability Mds:                       Mitigation; Clear CPU buffers; SMT vulnerable\nVulnerability Meltdown:                  Mitigation; PTI\nVulnerability Mmio stale data:           Mitigation; Clear CPU buffers; SMT vulnerable\nVulnerability Old microcode:             Not affected\nVulnerability Reg file data sampling:    Not affected\nVulnerability Retbleed:                  Mitigation; IBRS\nVulnerability Spec rstack overflow:      Not affected\nVulnerability Spec store bypass:         Mitigation; Speculative Store Bypass disabled via prctl\nVulnerability Spectre v1:                Mitigation; usercopy/swapgs barriers and __user pointer sanitization\nVulnerability Spectre v2:                Mitigation; IBRS; IBPB conditional; STIBP conditional; RSB filling; PBRSB-eIBRS Not affected; BHI Not affected\nVulnerability Srbds:                     Mitigation; Microcode\nVulnerability Tsa:                       Not affected\nVulnerability Tsx async abort:           Mitigation; TSX disabled\nVulnerability Vmscape:                   Mitigation; IBPB before exit to userspace",
+    "ram_gib": 15.449913024902344,
+    "idle_rss_mib": 85.23828125,
+    "idle_uss_mib": 57.9453125,
+    "idle_sample_seconds": 4.750724408999304,
+    "idle_cpu_percent_one_core": 0.21049421391518722,
+    "manuscript_bytes": 610000,
+    "manuscript_words": 100000,
+    "load_ms": 109.88842400001886,
+    "loaded_rss_mib": 94.515625,
+    "typing_event_and_repaint_ms": {
+      "samples": 90,
+      "median": 0.6174324998937664,
+      "p95": 1.133252000727225,
+      "max": 2.8842289993917802
+    },
+    "undo_redo_and_repaint_ms": {
+      "samples": 30,
+      "median": 2.097336000588257,
+      "p95": 2.224169000328402,
+      "max": 2.439837999190786
+    },
+    "scroll_and_repaint_ms": {
+      "samples": 60,
+      "median": 2.79510600012145,
+      "p95": 3.2155280005099485,
+      "max": 4.556969999612193
+    },
+    "single_paragraph_typing_ms": {
+      "samples": 10,
+      "median": 170.49658649921184,
+      "p95": 172.22324799877242,
+      "max": 172.22324799877242
+    },
+    "peak_rss_mib": 114.12109375,
+    "external_startup_ms": 250.90059700050915,
+    "ready": true,
+    "inside_startup_ms": 211.65753499917628
+  },
+  {
+    "platform": "Linux-7.3.6-200.fc44.x86_64-x86_64-with-glibc2.43",
+    "python": "3.11.18",
+    "qt": "6.12.1",
+    "qt_platform": "wayland",
+    "session": "wayland",
+    "cpu": "Architecture:                            x86_64\nCPU op-mode(s):                          32-bit, 64-bit\nAddress sizes:                           39 bits physical, 48 bits virtual\nByte Order:                              Little Endian\nCPU(s):                                  8\nOn-line CPU(s) list:                     0-7\nVendor ID:                               GenuineIntel\nModel name:                              Intel(R) Core(TM) i5-8350U CPU @ 1.70GHz\nCPU family:                              6\nModel:                                   142\nThread(s) per core:                      2\nCore(s) per socket:                      4\nSocket(s):                               1\nStepping:                                10\nCPU(s) scaling MHz:                      86%\nCPU max MHz:                             3600.0000\nCPU min MHz:                             400.0000\nBogoMIPS:                                3799.90\nFlags:                                   fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush dts acpi mmx fxsr sse sse2 ss ht tm pbe syscall nx pdpe1gb rdtscp lm constant_tsc art arch_perfmon pebs bts rep_good nopl xtopology nonstop_tsc cpuid aperfmperf pni pclmulqdq dtes64 monitor ds_cpl vmx smx est tm2 ssse3 sdbg fma cx16 xtpr pdcm pcid sse4_1 sse4_2 x2apic movbe popcnt tsc_deadline_timer aes xsave avx f16c rdrand lahf_lm abm 3dnowprefetch cpuid_fault epb pti ssbd ibrs ibpb stibp tpr_shadow flexpriority ept vpid ept_ad fsgsbase tsc_adjust bmi1 avx2 smep bmi2 erms invpcid mpx rdseed adx smap clflushopt intel_pt xsaveopt xsavec xgetbv1 xsaves dtherm ida arat pln pts hwp hwp_notify hwp_act_window hwp_epp vnmi md_clear flush_l1d arch_capabilities\nVirtualization:                          VT-x\nL1d cache:                               128 KiB (4 instances)\nL1i cache:                               128 KiB (4 instances)\nL2 cache:                                1 MiB (4 instances)\nL3 cache:                                6 MiB (1 instance)\nNUMA node(s):                            1\nNUMA node0 CPU(s):                       0-7\nVulnerability Gather data sampling:      Mitigation; Microcode\nVulnerability Ghostwrite:                Not affected\nVulnerability Indirect target selection: Not affected\nVulnerability Itlb multihit:             KVM: Mitigation: Split huge pages\nVulnerability L1tf:                      Mitigation; PTE Inversion; VMX conditional cache flushes, SMT vulnerable\nVulnerability Mds:                       Mitigation; Clear CPU buffers; SMT vulnerable\nVulnerability Meltdown:                  Mitigation; PTI\nVulnerability Mmio stale data:           Mitigation; Clear CPU buffers; SMT vulnerable\nVulnerability Old microcode:             Not affected\nVulnerability Reg file data sampling:    Not affected\nVulnerability Retbleed:                  Mitigation; IBRS\nVulnerability Spec rstack overflow:      Not affected\nVulnerability Spec store bypass:         Mitigation; Speculative Store Bypass disabled via prctl\nVulnerability Spectre v1:                Mitigation; usercopy/swapgs barriers and __user pointer sanitization\nVulnerability Spectre v2:                Mitigation; IBRS; IBPB conditional; STIBP conditional; RSB filling; PBRSB-eIBRS Not affected; BHI Not affected\nVulnerability Srbds:                     Mitigation; Microcode\nVulnerability Tsa:                       Not affected\nVulnerability Tsx async abort:           Mitigation; TSX disabled\nVulnerability Vmscape:                   Mitigation; IBPB before exit to userspace",
+    "ram_gib": 15.449913024902344,
+    "idle_rss_mib": 82.3984375,
+    "idle_uss_mib": 54.9921875,
+    "idle_sample_seconds": 4.750417922999986,
+    "idle_cpu_percent_one_core": 0.2105077945159992,
+    "manuscript_bytes": 610000,
+    "manuscript_words": 100000,
+    "load_ms": 137.10415800051123,
+    "loaded_rss_mib": 91.6640625,
+    "typing_event_and_repaint_ms": {
+      "samples": 90,
+      "median": 0.6576844989467645,
+      "p95": 1.4609219997510081,
+      "max": 3.1478449982387247
+    },
+    "undo_redo_and_repaint_ms": {
+      "samples": 30,
+      "median": 2.3271034997378592,
+      "p95": 3.217065999706392,
+      "max": 3.294743999504135
+    },
+    "scroll_and_repaint_ms": {
+      "samples": 60,
+      "median": 3.072601499297889,
+      "p95": 3.801050999754807,
+      "max": 4.186815000139177
+    },
+    "single_paragraph_typing_ms": {
+      "samples": 10,
+      "median": 173.18827350027277,
+      "p95": 182.11042400071165,
+      "max": 182.11042400071165
+    },
+    "peak_rss_mib": 114.82421875,
+    "external_startup_ms": 244.30640500031586,
+    "ready": true,
+    "inside_startup_ms": 202.1724920014094
+  },
+  {
+    "platform": "Linux-7.3.6-200.fc44.x86_64-x86_64-with-glibc2.43",
+    "python": "3.11.18",
+    "qt": "6.12.1",
+    "qt_platform": "wayland",
+    "session": "wayland",
+    "cpu": "Architecture:                            x86_64\nCPU op-mode(s):                          32-bit, 64-bit\nAddress sizes:                           39 bits physical, 48 bits virtual\nByte Order:                              Little Endian\nCPU(s):                                  8\nOn-line CPU(s) list:                     0-7\nVendor ID:                               GenuineIntel\nModel name:                              Intel(R) Core(TM) i5-8350U CPU @ 1.70GHz\nCPU family:                              6\nModel:                                   142\nThread(s) per core:                      2\nCore(s) per socket:                      4\nSocket(s):                               1\nStepping:                                10\nCPU(s) scaling MHz:                      88%\nCPU max MHz:                             3600.0000\nCPU min MHz:                             400.0000\nBogoMIPS:                                3799.90\nFlags:                                   fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush dts acpi mmx fxsr sse sse2 ss ht tm pbe syscall nx pdpe1gb rdtscp lm constant_tsc art arch_perfmon pebs bts rep_good nopl xtopology nonstop_tsc cpuid aperfmperf pni pclmulqdq dtes64 monitor ds_cpl vmx smx est tm2 ssse3 sdbg fma cx16 xtpr pdcm pcid sse4_1 sse4_2 x2apic movbe popcnt tsc_deadline_timer aes xsave avx f16c rdrand lahf_lm abm 3dnowprefetch cpuid_fault epb pti ssbd ibrs ibpb stibp tpr_shadow flexpriority ept vpid ept_ad fsgsbase tsc_adjust bmi1 avx2 smep bmi2 erms invpcid mpx rdseed adx smap clflushopt intel_pt xsaveopt xsavec xgetbv1 xsaves dtherm ida arat pln pts hwp hwp_notify hwp_act_window hwp_epp vnmi md_clear flush_l1d arch_capabilities\nVirtualization:                          VT-x\nL1d cache:                               128 KiB (4 instances)\nL1i cache:                               128 KiB (4 instances)\nL2 cache:                                1 MiB (4 instances)\nL3 cache:                                6 MiB (1 instance)\nNUMA node(s):                            1\nNUMA node0 CPU(s):                       0-7\nVulnerability Gather data sampling:      Mitigation; Microcode\nVulnerability Ghostwrite:                Not affected\nVulnerability Indirect target selection: Not affected\nVulnerability Itlb multihit:             KVM: Mitigation: Split huge pages\nVulnerability L1tf:                      Mitigation; PTE Inversion; VMX conditional cache flushes, SMT vulnerable\nVulnerability Mds:                       Mitigation; Clear CPU buffers; SMT vulnerable\nVulnerability Meltdown:                  Mitigation; PTI\nVulnerability Mmio stale data:           Mitigation; Clear CPU buffers; SMT vulnerable\nVulnerability Old microcode:             Not affected\nVulnerability Reg file data sampling:    Not affected\nVulnerability Retbleed:                  Mitigation; IBRS\nVulnerability Spec rstack overflow:      Not affected\nVulnerability Spec store bypass:         Mitigation; Speculative Store Bypass disabled via prctl\nVulnerability Spectre v1:                Mitigation; usercopy/swapgs barriers and __user pointer sanitization\nVulnerability Spectre v2:                Mitigation; IBRS; IBPB conditional; STIBP conditional; RSB filling; PBRSB-eIBRS Not affected; BHI Not affected\nVulnerability Srbds:                     Mitigation; Microcode\nVulnerability Tsa:                       Not affected\nVulnerability Tsx async abort:           Mitigation; TSX disabled\nVulnerability Vmscape:                   Mitigation; IBPB before exit to userspace",
+    "ram_gib": 15.449913024902344,
+    "idle_rss_mib": 85.140625,
+    "idle_uss_mib": 57.84375,
+    "idle_sample_seconds": 4.7529837359998055,
+    "idle_cpu_percent_one_core": 0.42078831131941485,
+    "manuscript_bytes": 610000,
+    "manuscript_words": 100000,
+    "load_ms": 133.8464059990656,
+    "loaded_rss_mib": 94.4140625,
+    "typing_event_and_repaint_ms": {
+      "samples": 90,
+      "median": 0.6544759999087546,
+      "p95": 1.1203939993720269,
+      "max": 2.7453120001155185
+    },
+    "undo_redo_and_repaint_ms": {
+      "samples": 30,
+      "median": 2.1255775000099675,
+      "p95": 2.5890659999276977,
+      "max": 3.1455689986614743
+    },
+    "scroll_and_repaint_ms": {
+      "samples": 60,
+      "median": 2.8088564995414345,
+      "p95": 3.376701999513898,
+      "max": 3.453417000855552
+    },
+    "single_paragraph_typing_ms": {
+      "samples": 10,
+      "median": 170.81868600052985,
+      "p95": 176.04113000015786,
+      "max": 176.04113000015786
+    },
+    "peak_rss_mib": 113.765625,
+    "external_startup_ms": 252.60623500071233,
+    "ready": true,
+    "inside_startup_ms": 208.92645599997195
+  }
+]

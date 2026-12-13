@@ -1,0 +1,422 @@
+{
+  "version": 1,
+  "methodology": "Original agent-authored synthetic templates and explicit mutations; no independent human review; strong template correlation. Correct-fiction records repeat two passage structures. Not real-world editorial accuracy.",
+  "cases": [
+    {
+      "text": "Mara considers the perhaps uncertain route across the valley.",
+      "expected": [
+        "style.weasel"
+      ],
+      "mode": "narration",
+      "rule": "style.weasel"
+    },
+    {
+      "text": "Mara considers the really uncertain route across the valley.",
+      "expected": [
+        "style.filler"
+      ],
+      "mode": "narration",
+      "rule": "style.filler"
+    },
+    {
+      "text": "Mara considers the begins to uncertain route across the valley.",
+      "expected": [
+        "style.weak"
+      ],
+      "mode": "narration",
+      "rule": "style.weak"
+    },
+    {
+      "text": "Mara considers the end result uncertain route across the valley.",
+      "expected": [
+        "style.redundancy"
+      ],
+      "mode": "narration",
+      "rule": "style.redundancy"
+    },
+    {
+      "text": "Mara arrived just before dusk.",
+      "expected": [],
+      "mode": "narration",
+      "rule": "style.filler"
+    },
+    {
+      "text": "Mara had had a difficult journey.",
+      "expected": [],
+      "mode": "narration",
+      "rule": "style.duplicate"
+    },
+    {
+      "text": "Mara carries the the lantern.",
+      "expected": [
+        "style.duplicate"
+      ],
+      "mode": "narration",
+      "rule": "style.duplicate"
+    },
+    {
+      "text": "Oren considers the perhaps uncertain route across the valley.",
+      "expected": [
+        "style.weasel"
+      ],
+      "mode": "narration",
+      "rule": "style.weasel"
+    },
+    {
+      "text": "Oren considers the really uncertain route across the valley.",
+      "expected": [
+        "style.filler"
+      ],
+      "mode": "narration",
+      "rule": "style.filler"
+    },
+    {
+      "text": "Oren considers the begins to uncertain route across the valley.",
+      "expected": [
+        "style.weak"
+      ],
+      "mode": "narration",
+      "rule": "style.weak"
+    },
+    {
+      "text": "Oren considers the end result uncertain route across the valley.",
+      "expected": [
+        "style.redundancy"
+      ],
+      "mode": "narration",
+      "rule": "style.redundancy"
+    },
+    {
+      "text": "Oren arrived just before dusk.",
+      "expected": [],
+      "mode": "narration",
+      "rule": "style.filler"
+    },
+    {
+      "text": "Oren had had a difficult journey.",
+      "expected": [],
+      "mode": "narration",
+      "rule": "style.duplicate"
+    },
+    {
+      "text": "Oren carries the the lantern.",
+      "expected": [
+        "style.duplicate"
+      ],
+      "mode": "narration",
+      "rule": "style.duplicate"
+    },
+    {
+      "text": "Tavi considers the perhaps uncertain route across the valley.",
+      "expected": [
+        "style.weasel"
+      ],
+      "mode": "narration",
+      "rule": "style.weasel"
+    },
+    {
+      "text": "Tavi considers the really uncertain route across the valley.",
+      "expected": [
+        "style.filler"
+      ],
+      "mode": "narration",
+      "rule": "style.filler"
+    },
+    {
+      "text": "Tavi considers the begins to uncertain route across the valley.",
+      "expected": [
+        "style.weak"
+      ],
+      "mode": "narration",
+      "rule": "style.weak"
+    },
+    {
+      "text": "Tavi considers the end result uncertain route across the valley.",
+      "expected": [
+        "style.redundancy"
+      ],
+      "mode": "narration",
+      "rule": "style.redundancy"
+    },
+    {
+      "text": "Tavi arrived just before dusk.",
+      "expected": [],
+      "mode": "narration",
+      "rule": "style.filler"
+    },
+    {
+      "text": "Tavi had had a difficult journey.",
+      "expected": [],
+      "mode": "narration",
+      "rule": "style.duplicate"
+    },
+    {
+      "text": "Tavi carries the the lantern.",
+      "expected": [
+        "style.duplicate"
+      ],
+      "mode": "narration",
+      "rule": "style.duplicate"
+    },
+    {
+      "text": "Ren considers the perhaps uncertain route across the valley.",
+      "expected": [
+        "style.weasel"
+      ],
+      "mode": "narration",
+      "rule": "style.weasel"
+    },
+    {
+      "text": "Ren considers the really uncertain route across the valley.",
+      "expected": [
+        "style.filler"
+      ],
+      "mode": "narration",
+      "rule": "style.filler"
+    },
+    {
+      "text": "Ren considers the begins to uncertain route across the valley.",
+      "expected": [
+        "style.weak"
+      ],
+      "mode": "narration",
+      "rule": "style.weak"
+    },
+    {
+      "text": "Ren considers the end result uncertain route across the valley.",
+      "expected": [
+        "style.redundancy"
+      ],
+      "mode": "narration",
+      "rule": "style.redundancy"
+    },
+    {
+      "text": "Ren arrived just before dusk.",
+      "expected": [],
+      "mode": "narration",
+      "rule": "style.filler"
+    },
+    {
+      "text": "Ren had had a difficult journey.",
+      "expected": [],
+      "mode": "narration",
+      "rule": "style.duplicate"
+    },
+    {
+      "text": "Ren carries the the lantern.",
+      "expected": [
+        "style.duplicate"
+      ],
+      "mode": "narration",
+      "rule": "style.duplicate"
+    },
+    {
+      "text": "Niko considers the perhaps uncertain route across the valley.",
+      "expected": [
+        "style.weasel"
+      ],
+      "mode": "narration",
+      "rule": "style.weasel"
+    },
+    {
+      "text": "Niko considers the really uncertain route across the valley.",
+      "expected": [
+        "style.filler"
+      ],
+      "mode": "narration",
+      "rule": "style.filler"
+    },
+    {
+      "text": "Niko considers the begins to uncertain route across the valley.",
+      "expected": [
+        "style.weak"
+      ],
+      "mode": "narration",
+      "rule": "style.weak"
+    },
+    {
+      "text": "Niko considers the end result uncertain route across the valley.",
+      "expected": [
+        "style.redundancy"
+      ],
+      "mode": "narration",
+      "rule": "style.redundancy"
+    },
+    {
+      "text": "Niko arrived just before dusk.",
+      "expected": [],
+      "mode": "narration",
+      "rule": "style.filler"
+    },
+    {
+      "text": "Niko had had a difficult journey.",
+      "expected": [],
+      "mode": "narration",
+      "rule": "style.duplicate"
+    },
+    {
+      "text": "Niko carries the the lantern.",
+      "expected": [
+        "style.duplicate"
+      ],
+      "mode": "narration",
+      "rule": "style.duplicate"
+    },
+    {
+      "text": "Lena considers the perhaps uncertain route across the valley.",
+      "expected": [
+        "style.weasel"
+      ],
+      "mode": "narration",
+      "rule": "style.weasel"
+    },
+    {
+      "text": "Lena considers the really uncertain route across the valley.",
+      "expected": [
+        "style.filler"
+      ],
+      "mode": "narration",
+      "rule": "style.filler"
+    },
+    {
+      "text": "Lena considers the begins to uncertain route across the valley.",
+      "expected": [
+        "style.weak"
+      ],
+      "mode": "narration",
+      "rule": "style.weak"
+    },
+    {
+      "text": "Lena considers the end result uncertain route across the valley.",
+      "expected": [
+        "style.redundancy"
+      ],
+      "mode": "narration",
+      "rule": "style.redundancy"
+    },
+    {
+      "text": "Lena arrived just before dusk.",
+      "expected": [],
+      "mode": "narration",
+      "rule": "style.filler"
+    },
+    {
+      "text": "Lena had had a difficult journey.",
+      "expected": [],
+      "mode": "narration",
+      "rule": "style.duplicate"
+    },
+    {
+      "text": "Lena carries the the lantern.",
+      "expected": [
+        "style.duplicate"
+      ],
+      "mode": "narration",
+      "rule": "style.duplicate"
+    },
+    {
+      "text": "Sera considers the perhaps uncertain route across the valley.",
+      "expected": [
+        "style.weasel"
+      ],
+      "mode": "narration",
+      "rule": "style.weasel"
+    },
+    {
+      "text": "Sera considers the really uncertain route across the valley.",
+      "expected": [
+        "style.filler"
+      ],
+      "mode": "narration",
+      "rule": "style.filler"
+    },
+    {
+      "text": "Sera considers the begins to uncertain route across the valley.",
+      "expected": [
+        "style.weak"
+      ],
+      "mode": "narration",
+      "rule": "style.weak"
+    },
+    {
+      "text": "Sera considers the end result uncertain route across the valley.",
+      "expected": [
+        "style.redundancy"
+      ],
+      "mode": "narration",
+      "rule": "style.redundancy"
+    },
+    {
+      "text": "Sera arrived just before dusk.",
+      "expected": [],
+      "mode": "narration",
+      "rule": "style.filler"
+    },
+    {
+      "text": "Sera had had a difficult journey.",
+      "expected": [],
+      "mode": "narration",
+      "rule": "style.duplicate"
+    },
+    {
+      "text": "Sera carries the the lantern.",
+      "expected": [
+        "style.duplicate"
+      ],
+      "mode": "narration",
+      "rule": "style.duplicate"
+    },
+    {
+      "text": "Ivo considers the perhaps uncertain route across the valley.",
+      "expected": [
+        "style.weasel"
+      ],
+      "mode": "narration",
+      "rule": "style.weasel"
+    },
+    {
+      "text": "Ivo considers the really uncertain route across the valley.",
+      "expected": [
+        "style.filler"
+      ],
+      "mode": "narration",
+      "rule": "style.filler"
+    },
+    {
+      "text": "Ivo considers the begins to uncertain route across the valley.",
+      "expected": [
+        "style.weak"
+      ],
+      "mode": "narration",
+      "rule": "style.weak"
+    },
+    {
+      "text": "Ivo considers the end result uncertain route across the valley.",
+      "expected": [
+        "style.redundancy"
+      ],
+      "mode": "narration",
+      "rule": "style.redundancy"
+    },
+    {
+      "text": "Ivo arrived just before dusk.",
+      "expected": [],
+      "mode": "narration",
+      "rule": "style.filler"
+    },
+    {
+      "text": "Ivo had had a difficult journey.",
+      "expected": [],
+      "mode": "narration",
+      "rule": "style.duplicate"
+    },
+    {
+      "text": "Ivo carries the the lantern.",
+      "expected": [
+        "style.duplicate"
+      ],
+      "mode": "narration",
+      "rule": "style.duplicate"
+    }
+  ]
+}

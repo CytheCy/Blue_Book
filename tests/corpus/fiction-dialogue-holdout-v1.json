@@ -1,0 +1,1062 @@
+{
+  "version": 1,
+  "methodology": "Original agent-authored synthetic templates and explicit mutations; no independent human review; strong template correlation. Correct-fiction records repeat two passage structures. Not real-world editorial accuracy.",
+  "cases": [
+    {
+      "text": "“The lantern has gone out.” he muttered.",
+      "expected": [
+        "dialogue.tag_punctuation"
+      ],
+      "mode": "dialogue",
+      "rule": null
+    },
+    {
+      "text": "“Which path?” He muttered.",
+      "expected": [
+        "dialogue.tag_capitalization"
+      ],
+      "mode": "dialogue",
+      "rule": null
+    },
+    {
+      "text": "“Wait,” he reached for the latch.",
+      "expected": [
+        "dialogue.beat_punctuation"
+      ],
+      "mode": "dialogue",
+      "rule": null
+    },
+    {
+      "text": "“Which path?” he turned toward Mara.",
+      "expected": [
+        "dialogue.beat_capitalization"
+      ],
+      "mode": "dialogue",
+      "rule": null
+    },
+    {
+      "text": "“Which path?” Mara muttered.",
+      "expected": [],
+      "mode": "dialogue",
+      "rule": null
+    },
+    {
+      "text": "“I was hoping—” he muttered.",
+      "expected": [],
+      "mode": "dialogue",
+      "rule": null
+    },
+    {
+      "text": "“The lantern has gone out.” she whispered.",
+      "expected": [
+        "dialogue.tag_punctuation"
+      ],
+      "mode": "dialogue",
+      "rule": null
+    },
+    {
+      "text": "“Which path?” She whispered.",
+      "expected": [
+        "dialogue.tag_capitalization"
+      ],
+      "mode": "dialogue",
+      "rule": null
+    },
+    {
+      "text": "“Wait,” she reached for the latch.",
+      "expected": [
+        "dialogue.beat_punctuation"
+      ],
+      "mode": "dialogue",
+      "rule": null
+    },
+    {
+      "text": "“Which path?” she turned toward Mara.",
+      "expected": [
+        "dialogue.beat_capitalization"
+      ],
+      "mode": "dialogue",
+      "rule": null
+    },
+    {
+      "text": "“Which path?” Mara whispered.",
+      "expected": [],
+      "mode": "dialogue",
+      "rule": null
+    },
+    {
+      "text": "“I was hoping—” she whispered.",
+      "expected": [],
+      "mode": "dialogue",
+      "rule": null
+    },
+    {
+      "text": "“The lantern has gone out.” they answered.",
+      "expected": [
+        "dialogue.tag_punctuation"
+      ],
+      "mode": "dialogue",
+      "rule": null
+    },
+    {
+      "text": "“Which path?” They answered.",
+      "expected": [
+        "dialogue.tag_capitalization"
+      ],
+      "mode": "dialogue",
+      "rule": null
+    },
+    {
+      "text": "“Wait,” they reached for the latch.",
+      "expected": [
+        "dialogue.beat_punctuation"
+      ],
+      "mode": "dialogue",
+      "rule": null
+    },
+    {
+      "text": "“Which path?” they turned toward Mara.",
+      "expected": [
+        "dialogue.beat_capitalization"
+      ],
+      "mode": "dialogue",
+      "rule": null
+    },
+    {
+      "text": "“Which path?” Mara answered.",
+      "expected": [],
+      "mode": "dialogue",
+      "rule": null
+    },
+    {
+      "text": "“I was hoping—” they answered.",
+      "expected": [],
+      "mode": "dialogue",
+      "rule": null
+    },
+    {
+      "text": "“The lantern has gone out.” he muttered.",
+      "expected": [
+        "dialogue.tag_punctuation"
+      ],
+      "mode": "dialogue",
+      "rule": null
+    },
+    {
+      "text": "“Which path?” He muttered.",
+      "expected": [
+        "dialogue.tag_capitalization"
+      ],
+      "mode": "dialogue",
+      "rule": null
+    },
+    {
+      "text": "“Wait,” he reached for the latch.",
+      "expected": [
+        "dialogue.beat_punctuation"
+      ],
+      "mode": "dialogue",
+      "rule": null
+    },
+    {
+      "text": "“Which path?” he turned toward Oren.",
+      "expected": [
+        "dialogue.beat_capitalization"
+      ],
+      "mode": "dialogue",
+      "rule": null
+    },
+    {
+      "text": "“Which path?” Oren muttered.",
+      "expected": [],
+      "mode": "dialogue",
+      "rule": null
+    },
+    {
+      "text": "“I was hoping—” he muttered.",
+      "expected": [],
+      "mode": "dialogue",
+      "rule": null
+    },
+    {
+      "text": "“The lantern has gone out.” she whispered.",
+      "expected": [
+        "dialogue.tag_punctuation"
+      ],
+      "mode": "dialogue",
+      "rule": null
+    },
+    {
+      "text": "“Which path?” She whispered.",
+      "expected": [
+        "dialogue.tag_capitalization"
+      ],
+      "mode": "dialogue",
+      "rule": null
+    },
+    {
+      "text": "“Wait,” she reached for the latch.",
+      "expected": [
+        "dialogue.beat_punctuation"
+      ],
+      "mode": "dialogue",
+      "rule": null
+    },
+    {
+      "text": "“Which path?” she turned toward Oren.",
+      "expected": [
+        "dialogue.beat_capitalization"
+      ],
+      "mode": "dialogue",
+      "rule": null
+    },
+    {
+      "text": "“Which path?” Oren whispered.",
+      "expected": [],
+      "mode": "dialogue",
+      "rule": null
+    },
+    {
+      "text": "“I was hoping—” she whispered.",
+      "expected": [],
+      "mode": "dialogue",
+      "rule": null
+    },
+    {
+      "text": "“The lantern has gone out.” they answered.",
+      "expected": [
+        "dialogue.tag_punctuation"
+      ],
+      "mode": "dialogue",
+      "rule": null
+    },
+    {
+      "text": "“Which path?” They answered.",
+      "expected": [
+        "dialogue.tag_capitalization"
+      ],
+      "mode": "dialogue",
+      "rule": null
+    },
+    {
+      "text": "“Wait,” they reached for the latch.",
+      "expected": [
+        "dialogue.beat_punctuation"
+      ],
+      "mode": "dialogue",
+      "rule": null
+    },
+    {
+      "text": "“Which path?” they turned toward Oren.",
+      "expected": [
+        "dialogue.beat_capitalization"
+      ],
+      "mode": "dialogue",
+      "rule": null
+    },
+    {
+      "text": "“Which path?” Oren answered.",
+      "expected": [],
+      "mode": "dialogue",
+      "rule": null
+    },
+    {
+      "text": "“I was hoping—” they answered.",
+      "expected": [],
+      "mode": "dialogue",
+      "rule": null
+    },
+    {
+      "text": "“The lantern has gone out.” he muttered.",
+      "expected": [
+        "dialogue.tag_punctuation"
+      ],
+      "mode": "dialogue",
+      "rule": null
+    },
+    {
+      "text": "“Which path?” He muttered.",
+      "expected": [
+        "dialogue.tag_capitalization"
+      ],
+      "mode": "dialogue",
+      "rule": null
+    },
+    {
+      "text": "“Wait,” he reached for the latch.",
+      "expected": [
+        "dialogue.beat_punctuation"
+      ],
+      "mode": "dialogue",
+      "rule": null
+    },
+    {
+      "text": "“Which path?” he turned toward Tavi.",
+      "expected": [
+        "dialogue.beat_capitalization"
+      ],
+      "mode": "dialogue",
+      "rule": null
+    },
+    {
+      "text": "“Which path?” Tavi muttered.",
+      "expected": [],
+      "mode": "dialogue",
+      "rule": null
+    },
+    {
+      "text": "“I was hoping—” he muttered.",
+      "expected": [],
+      "mode": "dialogue",
+      "rule": null
+    },
+    {
+      "text": "“The lantern has gone out.” she whispered.",
+      "expected": [
+        "dialogue.tag_punctuation"
+      ],
+      "mode": "dialogue",
+      "rule": null
+    },
+    {
+      "text": "“Which path?” She whispered.",
+      "expected": [
+        "dialogue.tag_capitalization"
+      ],
+      "mode": "dialogue",
+      "rule": null
+    },
+    {
+      "text": "“Wait,” she reached for the latch.",
+      "expected": [
+        "dialogue.beat_punctuation"
+      ],
+      "mode": "dialogue",
+      "rule": null
+    },
+    {
+      "text": "“Which path?” she turned toward Tavi.",
+      "expected": [
+        "dialogue.beat_capitalization"
+      ],
+      "mode": "dialogue",
+      "rule": null
+    },
+    {
+      "text": "“Which path?” Tavi whispered.",
+      "expected": [],
+      "mode": "dialogue",
+      "rule": null
+    },
+    {
+      "text": "“I was hoping—” she whispered.",
+      "expected": [],
+      "mode": "dialogue",
+      "rule": null
+    },
+    {
+      "text": "“The lantern has gone out.” they answered.",
+      "expected": [
+        "dialogue.tag_punctuation"
+      ],
+      "mode": "dialogue",
+      "rule": null
+    },
+    {
+      "text": "“Which path?” They answered.",
+      "expected": [
+        "dialogue.tag_capitalization"
+      ],
+      "mode": "dialogue",
+      "rule": null
+    },
+    {
+      "text": "“Wait,” they reached for the latch.",
+      "expected": [
+        "dialogue.beat_punctuation"
+      ],
+      "mode": "dialogue",
+      "rule": null
+    },
+    {
+      "text": "“Which path?” they turned toward Tavi.",
+      "expected": [
+        "dialogue.beat_capitalization"
+      ],
+      "mode": "dialogue",
+      "rule": null
+    },
+    {
+      "text": "“Which path?” Tavi answered.",
+      "expected": [],
+      "mode": "dialogue",
+      "rule": null
+    },
+    {
+      "text": "“I was hoping—” they answered.",
+      "expected": [],
+      "mode": "dialogue",
+      "rule": null
+    },
+    {
+      "text": "“The lantern has gone out.” he muttered.",
+      "expected": [
+        "dialogue.tag_punctuation"
+      ],
+      "mode": "dialogue",
+      "rule": null
+    },
+    {
+      "text": "“Which path?” He muttered.",
+      "expected": [
+        "dialogue.tag_capitalization"
+      ],
+      "mode": "dialogue",
+      "rule": null
+    },
+    {
+      "text": "“Wait,” he reached for the latch.",
+      "expected": [
+        "dialogue.beat_punctuation"
+      ],
+      "mode": "dialogue",
+      "rule": null
+    },
+    {
+      "text": "“Which path?” he turned toward Ren.",
+      "expected": [
+        "dialogue.beat_capitalization"
+      ],
+      "mode": "dialogue",
+      "rule": null
+    },
+    {
+      "text": "“Which path?” Ren muttered.",
+      "expected": [],
+      "mode": "dialogue",
+      "rule": null
+    },
+    {
+      "text": "“I was hoping—” he muttered.",
+      "expected": [],
+      "mode": "dialogue",
+      "rule": null
+    },
+    {
+      "text": "“The lantern has gone out.” she whispered.",
+      "expected": [
+        "dialogue.tag_punctuation"
+      ],
+      "mode": "dialogue",
+      "rule": null
+    },
+    {
+      "text": "“Which path?” She whispered.",
+      "expected": [
+        "dialogue.tag_capitalization"
+      ],
+      "mode": "dialogue",
+      "rule": null
+    },
+    {
+      "text": "“Wait,” she reached for the latch.",
+      "expected": [
+        "dialogue.beat_punctuation"
+      ],
+      "mode": "dialogue",
+      "rule": null
+    },
+    {
+      "text": "“Which path?” she turned toward Ren.",
+      "expected": [
+        "dialogue.beat_capitalization"
+      ],
+      "mode": "dialogue",
+      "rule": null
+    },
+    {
+      "text": "“Which path?” Ren whispered.",
+      "expected": [],
+      "mode": "dialogue",
+      "rule": null
+    },
+    {
+      "text": "“I was hoping—” she whispered.",
+      "expected": [],
+      "mode": "dialogue",
+      "rule": null
+    },
+    {
+      "text": "“The lantern has gone out.” they answered.",
+      "expected": [
+        "dialogue.tag_punctuation"
+      ],
+      "mode": "dialogue",
+      "rule": null
+    },
+    {
+      "text": "“Which path?” They answered.",
+      "expected": [
+        "dialogue.tag_capitalization"
+      ],
+      "mode": "dialogue",
+      "rule": null
+    },
+    {
+      "text": "“Wait,” they reached for the latch.",
+      "expected": [
+        "dialogue.beat_punctuation"
+      ],
+      "mode": "dialogue",
+      "rule": null
+    },
+    {
+      "text": "“Which path?” they turned toward Ren.",
+      "expected": [
+        "dialogue.beat_capitalization"
+      ],
+      "mode": "dialogue",
+      "rule": null
+    },
+    {
+      "text": "“Which path?” Ren answered.",
+      "expected": [],
+      "mode": "dialogue",
+      "rule": null
+    },
+    {
+      "text": "“I was hoping—” they answered.",
+      "expected": [],
+      "mode": "dialogue",
+      "rule": null
+    },
+    {
+      "text": "“The lantern has gone out.” he muttered.",
+      "expected": [
+        "dialogue.tag_punctuation"
+      ],
+      "mode": "dialogue",
+      "rule": null
+    },
+    {
+      "text": "“Which path?” He muttered.",
+      "expected": [
+        "dialogue.tag_capitalization"
+      ],
+      "mode": "dialogue",
+      "rule": null
+    },
+    {
+      "text": "“Wait,” he reached for the latch.",
+      "expected": [
+        "dialogue.beat_punctuation"
+      ],
+      "mode": "dialogue",
+      "rule": null
+    },
+    {
+      "text": "“Which path?” he turned toward Niko.",
+      "expected": [
+        "dialogue.beat_capitalization"
+      ],
+      "mode": "dialogue",
+      "rule": null
+    },
+    {
+      "text": "“Which path?” Niko muttered.",
+      "expected": [],
+      "mode": "dialogue",
+      "rule": null
+    },
+    {
+      "text": "“I was hoping—” he muttered.",
+      "expected": [],
+      "mode": "dialogue",
+      "rule": null
+    },
+    {
+      "text": "“The lantern has gone out.” she whispered.",
+      "expected": [
+        "dialogue.tag_punctuation"
+      ],
+      "mode": "dialogue",
+      "rule": null
+    },
+    {
+      "text": "“Which path?” She whispered.",
+      "expected": [
+        "dialogue.tag_capitalization"
+      ],
+      "mode": "dialogue",
+      "rule": null
+    },
+    {
+      "text": "“Wait,” she reached for the latch.",
+      "expected": [
+        "dialogue.beat_punctuation"
+      ],
+      "mode": "dialogue",
+      "rule": null
+    },
+    {
+      "text": "“Which path?” she turned toward Niko.",
+      "expected": [
+        "dialogue.beat_capitalization"
+      ],
+      "mode": "dialogue",
+      "rule": null
+    },
+    {
+      "text": "“Which path?” Niko whispered.",
+      "expected": [],
+      "mode": "dialogue",
+      "rule": null
+    },
+    {
+      "text": "“I was hoping—” she whispered.",
+      "expected": [],
+      "mode": "dialogue",
+      "rule": null
+    },
+    {
+      "text": "“The lantern has gone out.” they answered.",
+      "expected": [
+        "dialogue.tag_punctuation"
+      ],
+      "mode": "dialogue",
+      "rule": null
+    },
+    {
+      "text": "“Which path?” They answered.",
+      "expected": [
+        "dialogue.tag_capitalization"
+      ],
+      "mode": "dialogue",
+      "rule": null
+    },
+    {
+      "text": "“Wait,” they reached for the latch.",
+      "expected": [
+        "dialogue.beat_punctuation"
+      ],
+      "mode": "dialogue",
+      "rule": null
+    },
+    {
+      "text": "“Which path?” they turned toward Niko.",
+      "expected": [
+        "dialogue.beat_capitalization"
+      ],
+      "mode": "dialogue",
+      "rule": null
+    },
+    {
+      "text": "“Which path?” Niko answered.",
+      "expected": [],
+      "mode": "dialogue",
+      "rule": null
+    },
+    {
+      "text": "“I was hoping—” they answered.",
+      "expected": [],
+      "mode": "dialogue",
+      "rule": null
+    },
+    {
+      "text": "“The lantern has gone out.” he muttered.",
+      "expected": [
+        "dialogue.tag_punctuation"
+      ],
+      "mode": "dialogue",
+      "rule": null
+    },
+    {
+      "text": "“Which path?” He muttered.",
+      "expected": [
+        "dialogue.tag_capitalization"
+      ],
+      "mode": "dialogue",
+      "rule": null
+    },
+    {
+      "text": "“Wait,” he reached for the latch.",
+      "expected": [
+        "dialogue.beat_punctuation"
+      ],
+      "mode": "dialogue",
+      "rule": null
+    },
+    {
+      "text": "“Which path?” he turned toward Lena.",
+      "expected": [
+        "dialogue.beat_capitalization"
+      ],
+      "mode": "dialogue",
+      "rule": null
+    },
+    {
+      "text": "“Which path?” Lena muttered.",
+      "expected": [],
+      "mode": "dialogue",
+      "rule": null
+    },
+    {
+      "text": "“I was hoping—” he muttered.",
+      "expected": [],
+      "mode": "dialogue",
+      "rule": null
+    },
+    {
+      "text": "“The lantern has gone out.” she whispered.",
+      "expected": [
+        "dialogue.tag_punctuation"
+      ],
+      "mode": "dialogue",
+      "rule": null
+    },
+    {
+      "text": "“Which path?” She whispered.",
+      "expected": [
+        "dialogue.tag_capitalization"
+      ],
+      "mode": "dialogue",
+      "rule": null
+    },
+    {
+      "text": "“Wait,” she reached for the latch.",
+      "expected": [
+        "dialogue.beat_punctuation"
+      ],
+      "mode": "dialogue",
+      "rule": null
+    },
+    {
+      "text": "“Which path?” she turned toward Lena.",
+      "expected": [
+        "dialogue.beat_capitalization"
+      ],
+      "mode": "dialogue",
+      "rule": null
+    },
+    {
+      "text": "“Which path?” Lena whispered.",
+      "expected": [],
+      "mode": "dialogue",
+      "rule": null
+    },
+    {
+      "text": "“I was hoping—” she whispered.",
+      "expected": [],
+      "mode": "dialogue",
+      "rule": null
+    },
+    {
+      "text": "“The lantern has gone out.” they answered.",
+      "expected": [
+        "dialogue.tag_punctuation"
+      ],
+      "mode": "dialogue",
+      "rule": null
+    },
+    {
+      "text": "“Which path?” They answered.",
+      "expected": [
+        "dialogue.tag_capitalization"
+      ],
+      "mode": "dialogue",
+      "rule": null
+    },
+    {
+      "text": "“Wait,” they reached for the latch.",
+      "expected": [
+        "dialogue.beat_punctuation"
+      ],
+      "mode": "dialogue",
+      "rule": null
+    },
+    {
+      "text": "“Which path?” they turned toward Lena.",
+      "expected": [
+        "dialogue.beat_capitalization"
+      ],
+      "mode": "dialogue",
+      "rule": null
+    },
+    {
+      "text": "“Which path?” Lena answered.",
+      "expected": [],
+      "mode": "dialogue",
+      "rule": null
+    },
+    {
+      "text": "“I was hoping—” they answered.",
+      "expected": [],
+      "mode": "dialogue",
+      "rule": null
+    },
+    {
+      "text": "“The lantern has gone out.” he muttered.",
+      "expected": [
+        "dialogue.tag_punctuation"
+      ],
+      "mode": "dialogue",
+      "rule": null
+    },
+    {
+      "text": "“Which path?” He muttered.",
+      "expected": [
+        "dialogue.tag_capitalization"
+      ],
+      "mode": "dialogue",
+      "rule": null
+    },
+    {
+      "text": "“Wait,” he reached for the latch.",
+      "expected": [
+        "dialogue.beat_punctuation"
+      ],
+      "mode": "dialogue",
+      "rule": null
+    },
+    {
+      "text": "“Which path?” he turned toward Sera.",
+      "expected": [
+        "dialogue.beat_capitalization"
+      ],
+      "mode": "dialogue",
+      "rule": null
+    },
+    {
+      "text": "“Which path?” Sera muttered.",
+      "expected": [],
+      "mode": "dialogue",
+      "rule": null
+    },
+    {
+      "text": "“I was hoping—” he muttered.",
+      "expected": [],
+      "mode": "dialogue",
+      "rule": null
+    },
+    {
+      "text": "“The lantern has gone out.” she whispered.",
+      "expected": [
+        "dialogue.tag_punctuation"
+      ],
+      "mode": "dialogue",
+      "rule": null
+    },
+    {
+      "text": "“Which path?” She whispered.",
+      "expected": [
+        "dialogue.tag_capitalization"
+      ],
+      "mode": "dialogue",
+      "rule": null
+    },
+    {
+      "text": "“Wait,” she reached for the latch.",
+      "expected": [
+        "dialogue.beat_punctuation"
+      ],
+      "mode": "dialogue",
+      "rule": null
+    },
+    {
+      "text": "“Which path?” she turned toward Sera.",
+      "expected": [
+        "dialogue.beat_capitalization"
+      ],
+      "mode": "dialogue",
+      "rule": null
+    },
+    {
+      "text": "“Which path?” Sera whispered.",
+      "expected": [],
+      "mode": "dialogue",
+      "rule": null
+    },
+    {
+      "text": "“I was hoping—” she whispered.",
+      "expected": [],
+      "mode": "dialogue",
+      "rule": null
+    },
+    {
+      "text": "“The lantern has gone out.” they answered.",
+      "expected": [
+        "dialogue.tag_punctuation"
+      ],
+      "mode": "dialogue",
+      "rule": null
+    },
+    {
+      "text": "“Which path?” They answered.",
+      "expected": [
+        "dialogue.tag_capitalization"
+      ],
+      "mode": "dialogue",
+      "rule": null
+    },
+    {
+      "text": "“Wait,” they reached for the latch.",
+      "expected": [
+        "dialogue.beat_punctuation"
+      ],
+      "mode": "dialogue",
+      "rule": null
+    },
+    {
+      "text": "“Which path?” they turned toward Sera.",
+      "expected": [
+        "dialogue.beat_capitalization"
+      ],
+      "mode": "dialogue",
+      "rule": null
+    },
+    {
+      "text": "“Which path?” Sera answered.",
+      "expected": [],
+      "mode": "dialogue",
+      "rule": null
+    },
+    {
+      "text": "“I was hoping—” they answered.",
+      "expected": [],
+      "mode": "dialogue",
+      "rule": null
+    },
+    {
+      "text": "“The lantern has gone out.” he muttered.",
+      "expected": [
+        "dialogue.tag_punctuation"
+      ],
+      "mode": "dialogue",
+      "rule": null
+    },
+    {
+      "text": "“Which path?” He muttered.",
+      "expected": [
+        "dialogue.tag_capitalization"
+      ],
+      "mode": "dialogue",
+      "rule": null
+    },
+    {
+      "text": "“Wait,” he reached for the latch.",
+      "expected": [
+        "dialogue.beat_punctuation"
+      ],
+      "mode": "dialogue",
+      "rule": null
+    },
+    {
+      "text": "“Which path?” he turned toward Ivo.",
+      "expected": [
+        "dialogue.beat_capitalization"
+      ],
+      "mode": "dialogue",
+      "rule": null
+    },
+    {
+      "text": "“Which path?” Ivo muttered.",
+      "expected": [],
+      "mode": "dialogue",
+      "rule": null
+    },
+    {
+      "text": "“I was hoping—” he muttered.",
+      "expected": [],
+      "mode": "dialogue",
+      "rule": null
+    },
+    {
+      "text": "“The lantern has gone out.” she whispered.",
+      "expected": [
+        "dialogue.tag_punctuation"
+      ],
+      "mode": "dialogue",
+      "rule": null
+    },
+    {
+      "text": "“Which path?” She whispered.",
+      "expected": [
+        "dialogue.tag_capitalization"
+      ],
+      "mode": "dialogue",
+      "rule": null
+    },
+    {
+      "text": "“Wait,” she reached for the latch.",
+      "expected": [
+        "dialogue.beat_punctuation"
+      ],
+      "mode": "dialogue",
+      "rule": null
+    },
+    {
+      "text": "“Which path?” she turned toward Ivo.",
+      "expected": [
+        "dialogue.beat_capitalization"
+      ],
+      "mode": "dialogue",
+      "rule": null
+    },
+    {
+      "text": "“Which path?” Ivo whispered.",
+      "expected": [],
+      "mode": "dialogue",
+      "rule": null
+    },
+    {
+      "text": "“I was hoping—” she whispered.",
+      "expected": [],
+      "mode": "dialogue",
+      "rule": null
+    },
+    {
+      "text": "“The lantern has gone out.” they answered.",
+      "expected": [
+        "dialogue.tag_punctuation"
+      ],
+      "mode": "dialogue",
+      "rule": null
+    },
+    {
+      "text": "“Which path?” They answered.",
+      "expected": [
+        "dialogue.tag_capitalization"
+      ],
+      "mode": "dialogue",
+      "rule": null
+    },
+    {
+      "text": "“Wait,” they reached for the latch.",
+      "expected": [
+        "dialogue.beat_punctuation"
+      ],
+      "mode": "dialogue",
+      "rule": null
+    },
+    {
+      "text": "“Which path?” they turned toward Ivo.",
+      "expected": [
+        "dialogue.beat_capitalization"
+      ],
+      "mode": "dialogue",
+      "rule": null
+    },
+    {
+      "text": "“Which path?” Ivo answered.",
+      "expected": [],
+      "mode": "dialogue",
+      "rule": null
+    },
+    {
+      "text": "“I was hoping—” they answered.",
+      "expected": [],
+      "mode": "dialogue",
+      "rule": null
+    }
+  ]
+}

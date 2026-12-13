@@ -1,0 +1,118 @@
+{
+  "version": 1,
+  "methodology": "Original agent-authored synthetic templates and explicit mutations; no independent human review; strong template correlation. Correct-fiction records repeat two passage structures. Not real-world editorial accuracy.",
+  "cases": [
+    {
+      "text": "The woman meets Mara near the quay.",
+      "expected": [
+        "custom.holdout.woman"
+      ],
+      "mode": "narration",
+      "rule": null
+    },
+    {
+      "text": "Mara considers the womanly statue.",
+      "expected": [],
+      "mode": "narration",
+      "rule": null
+    },
+    {
+      "text": "The woman meets Oren near the quay.",
+      "expected": [
+        "custom.holdout.woman"
+      ],
+      "mode": "narration",
+      "rule": null
+    },
+    {
+      "text": "Oren considers the womanly statue.",
+      "expected": [],
+      "mode": "narration",
+      "rule": null
+    },
+    {
+      "text": "The woman meets Tavi near the quay.",
+      "expected": [
+        "custom.holdout.woman"
+      ],
+      "mode": "narration",
+      "rule": null
+    },
+    {
+      "text": "Tavi considers the womanly statue.",
+      "expected": [],
+      "mode": "narration",
+      "rule": null
+    },
+    {
+      "text": "The woman meets Ren near the quay.",
+      "expected": [
+        "custom.holdout.woman"
+      ],
+      "mode": "narration",
+      "rule": null
+    },
+    {
+      "text": "Ren considers the womanly statue.",
+      "expected": [],
+      "mode": "narration",
+      "rule": null
+    },
+    {
+      "text": "The woman meets Niko near the quay.",
+      "expected": [
+        "custom.holdout.woman"
+      ],
+      "mode": "narration",
+      "rule": null
+    },
+    {
+      "text": "Niko considers the womanly statue.",
+      "expected": [],
+      "mode": "narration",
+      "rule": null
+    },
+    {
+      "text": "The woman meets Lena near the quay.",
+      "expected": [
+        "custom.holdout.woman"
+      ],
+      "mode": "narration",
+      "rule": null
+    },
+    {
+      "text": "Lena considers the womanly statue.",
+      "expected": [],
+      "mode": "narration",
+      "rule": null
+    },
+    {
+      "text": "The woman meets Sera near the quay.",
+      "expected": [
+        "custom.holdout.woman"
+      ],
+      "mode": "narration",
+      "rule": null
+    },
+    {
+      "text": "Sera considers the womanly statue.",
+      "expected": [],
+      "mode": "narration",
+      "rule": null
+    },
+    {
+      "text": "The woman meets Ivo near the quay.",
+      "expected": [
+        "custom.holdout.woman"
+      ],
+      "mode": "narration",
+      "rule": null
+    },
+    {
+      "text": "Ivo considers the womanly statue.",
+      "expected": [],
+      "mode": "narration",
+      "rule": null
+    }
+  ]
+}

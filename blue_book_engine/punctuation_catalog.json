@@ -1,0 +1,975 @@
+{
+  "version": 1,
+  "rules": [
+    {
+      "identifier": "punctuation.period_abbreviation",
+      "category": "punctuation",
+      "group": "Periods",
+      "name": "Duplicate abbreviation period",
+      "explanation": "An abbreviation’s final period also closes a statement.",
+      "conditions": [
+        "Allowlisted titles, suffixes, etc. and capital initials immediately followed by exactly two dots.",
+        "Rule and category independently enabled; permitted prose context."
+      ],
+      "exceptions": [
+        "Active unfinished text; Markdown/code/URLs; ambiguous semantics; see rule reference.",
+        "Accepted example: Dr. Vale weighs 3.5 kilograms."
+      ],
+      "classification": "mandatory",
+      "default_enabled": true,
+      "default_severity": "warning",
+      "confidence_requirements": "Exact lexical pattern or checked parser structure; no calibrated probability.",
+      "source_title": "The Blue Book of Grammar and Punctuation — Periods",
+      "source_url": "https://www.grammarbook.com/punctuation/periods.asp",
+      "source_section": "Rule 2",
+      "source_verified": "2026-12-06",
+      "implementation_status": "partial",
+      "limitations": "Conservative pattern coverage only; not exhaustive coverage of the source principle.",
+      "positive_examples": [
+        "He called Dr.. Vale."
+      ],
+      "negative_examples": [
+        "Dr. Vale weighs 3.5 kilograms."
+      ]
+    },
+    {
+      "identifier": "punctuation.question_period",
+      "category": "punctuation",
+      "group": "Question marks",
+      "name": "Period after a question mark",
+      "explanation": "A question mark already closes the question; a second period is redundant.",
+      "conditions": [
+        "A question mark immediately followed by exactly one period; trailing ellipses are exempt.",
+        "Rule and category independently enabled; permitted prose context."
+      ],
+      "exceptions": [
+        "Active unfinished text; Markdown/code/URLs; ambiguous semantics; see rule reference.",
+        "Accepted example: Who called?"
+      ],
+      "classification": "mandatory",
+      "default_enabled": true,
+      "default_severity": "warning",
+      "confidence_requirements": "Exact lexical pattern or checked parser structure; no calibrated probability.",
+      "source_title": "The Blue Book of Grammar and Punctuation — Question Marks",
+      "source_url": "https://www.grammarbook.com/punctuation/qMarks.asp",
+      "source_section": "Rule 2a",
+      "source_verified": "2026-12-06",
+      "implementation_status": "partial",
+      "limitations": "Conservative pattern coverage only; not exhaustive coverage of the source principle.",
+      "positive_examples": [
+        "Who called?."
+      ],
+      "negative_examples": [
+        "Who called?"
+      ]
+    },
+    {
+      "identifier": "punctuation.direct_question",
+      "category": "punctuation",
+      "group": "Question marks",
+      "name": "Direct question ending in a period",
+      "explanation": "An explicit interrogative normally ends with a question mark. Fiction can use rhetorical demands, so this is an optional review.",
+      "conditions": [
+        "Question-word plus auxiliary word order ending with a period. Review only; rhetorical demands are accepted.",
+        "Rule and category independently enabled; permitted prose context."
+      ],
+      "exceptions": [
+        "Active unfinished text; Markdown/code/URLs; ambiguous semantics; see rule reference.",
+        "Accepted example: She knows where you are going."
+      ],
+      "classification": "conditional",
+      "default_enabled": false,
+      "default_severity": "suggestion",
+      "confidence_requirements": "Exact lexical pattern or checked parser structure; no calibrated probability.",
+      "source_title": "The Blue Book of Grammar and Punctuation — Question Marks",
+      "source_url": "https://www.grammarbook.com/punctuation/qMarks.asp",
+      "source_section": "Rules 1 and 3b",
+      "source_verified": "2026-12-06",
+      "implementation_status": "partial",
+      "limitations": "Conservative pattern coverage only; not exhaustive coverage of the source principle.",
+      "positive_examples": [
+        "Where are you going."
+      ],
+      "negative_examples": [
+        "She knows where you are going."
+      ]
+    },
+    {
+      "identifier": "punctuation.indirect_question",
+      "category": "punctuation",
+      "group": "Question marks",
+      "name": "Indirect question ending",
+      "explanation": "A reported question is usually a statement. Character voice may instead make the whole utterance a question.",
+      "conditions": [
+        "Pronoun subject plus ask/wonder and an embedded question ending in ?. Review only.",
+        "Rule and category independently enabled; permitted prose context."
+      ],
+      "exceptions": [
+        "Active unfinished text; Markdown/code/URLs; ambiguous semantics; see rule reference.",
+        "Accepted example: Where is he going?"
+      ],
+      "classification": "conditional",
+      "default_enabled": false,
+      "default_severity": "suggestion",
+      "confidence_requirements": "Exact lexical pattern or checked parser structure; no calibrated probability.",
+      "source_title": "The Blue Book of Grammar and Punctuation — Question Marks",
+      "source_url": "https://www.grammarbook.com/punctuation/qMarks.asp",
+      "source_section": "Rule 3a",
+      "source_verified": "2026-12-06",
+      "implementation_status": "partial",
+      "limitations": "Conservative pattern coverage only; not exhaustive coverage of the source principle.",
+      "positive_examples": [
+        "She asks where he is going?"
+      ],
+      "negative_examples": [
+        "Where is he going?"
+      ]
+    },
+    {
+      "identifier": "punctuation.exclamation_period",
+      "category": "punctuation",
+      "group": "Exclamation points",
+      "name": "Period after an exclamation",
+      "explanation": "An exclamation point supplies the terminal mark without an added period.",
+      "conditions": [
+        "An exclamation immediately followed by exactly one period; trailing ellipses are exempt.",
+        "Rule and category independently enabled; permitted prose context."
+      ],
+      "exceptions": [
+        "Active unfinished text; Markdown/code/URLs; ambiguous semantics; see rule reference.",
+        "Accepted example: Run!!"
+      ],
+      "classification": "mandatory",
+      "default_enabled": true,
+      "default_severity": "warning",
+      "confidence_requirements": "Exact lexical pattern or checked parser structure; no calibrated probability.",
+      "source_title": "The Blue Book of Grammar and Punctuation — Exclamation Points",
+      "source_url": "https://www.grammarbook.com/punctuation/exclaim.asp",
+      "source_section": "Rule 2",
+      "source_verified": "2026-12-06",
+      "implementation_status": "partial",
+      "limitations": "Conservative pattern coverage only; not exhaustive coverage of the source principle.",
+      "positive_examples": [
+        "Run!."
+      ],
+      "negative_examples": [
+        "Run!!"
+      ]
+    },
+    {
+      "identifier": "punctuation.exclamation_comma",
+      "category": "punctuation",
+      "group": "Exclamation points",
+      "name": "Comma after an exclamation",
+      "explanation": "An exclamation replaces a dialogue comma before an attribution.",
+      "conditions": [
+        "A comma adjacent to the final exclamation and closing double quote.",
+        "Rule and category independently enabled; permitted prose context."
+      ],
+      "exceptions": [
+        "Active unfinished text; Markdown/code/URLs; ambiguous semantics; see rule reference.",
+        "Accepted example: “Run!” She opened the gate."
+      ],
+      "classification": "mandatory",
+      "default_enabled": true,
+      "default_severity": "warning",
+      "confidence_requirements": "Exact lexical pattern or checked parser structure; no calibrated probability.",
+      "source_title": "The Blue Book of Grammar and Punctuation — Exclamation Points",
+      "source_url": "https://www.grammarbook.com/punctuation/exclaim.asp",
+      "source_section": "Rule 2",
+      "source_verified": "2026-12-06",
+      "implementation_status": "partial",
+      "limitations": "Conservative pattern coverage only; not exhaustive coverage of the source principle.",
+      "positive_examples": [
+        "“Run!,” she shouted."
+      ],
+      "negative_examples": [
+        "“Run!” She opened the gate."
+      ]
+    },
+    {
+      "identifier": "punctuation.semicolon_dependent",
+      "category": "punctuation",
+      "group": "Semicolons",
+      "name": "Semicolon before a because clause",
+      "explanation": "A semicolon can join independent clauses, but a following because clause depends on the preceding statement. Complex lists are exempt.",
+      "conditions": [
+        "One semicolon followed immediately by because; parser subjects/predicates on both sides; no commas or other semicolons, excluding complex lists.",
+        "Rule and category independently enabled; permitted prose context."
+      ],
+      "exceptions": [
+        "Active unfinished text; Markdown/code/URLs; ambiguous semantics; see rule reference.",
+        "Accepted example: We met in Reno, Nevada; and Salem, Oregon."
+      ],
+      "classification": "conditional",
+      "default_enabled": true,
+      "default_severity": "warning",
+      "confidence_requirements": "Exact lexical pattern or checked parser structure; no calibrated probability.",
+      "source_title": "The Blue Book of Grammar and Punctuation — Semicolons",
+      "source_url": "https://www.grammarbook.com/punctuation/semicolons.asp",
+      "source_section": "Rule 1a (structural inference); Rule 3 exception",
+      "source_verified": "2026-12-06",
+      "implementation_status": "partial",
+      "limitations": "Conservative pattern coverage only; not exhaustive coverage of the source principle.",
+      "positive_examples": [
+        "The lamp fails; because the wire is broken."
+      ],
+      "negative_examples": [
+        "We met in Reno, Nevada; and Salem, Oregon."
+      ]
+    },
+    {
+      "identifier": "punctuation.semicolon_transition",
+      "category": "punctuation",
+      "group": "Semicolons",
+      "name": "Comma after a semicolon transition",
+      "explanation": "A transition introducing an independent clause after a semicolon conventionally takes a following comma.",
+      "conditions": [
+        "Semicolon followed by however/therefore/nevertheless, no comma, then a parsed clause. Optional because source calls the comma preferable.",
+        "Rule and category independently enabled; permitted prose context."
+      ],
+      "exceptions": [
+        "Active unfinished text; Markdown/code/URLs; ambiguous semantics; see rule reference.",
+        "Accepted example: The lamp fails; however, the door opens."
+      ],
+      "classification": "stylistic",
+      "default_enabled": false,
+      "default_severity": "suggestion",
+      "confidence_requirements": "Exact lexical pattern or checked parser structure; no calibrated probability.",
+      "source_title": "The Blue Book of Grammar and Punctuation — Semicolons",
+      "source_url": "https://www.grammarbook.com/punctuation/semicolons.asp",
+      "source_section": "Rule 2",
+      "source_verified": "2026-12-06",
+      "implementation_status": "partial",
+      "limitations": "Conservative pattern coverage only; not exhaustive coverage of the source principle.",
+      "positive_examples": [
+        "The lamp fails; however the door opens."
+      ],
+      "negative_examples": [
+        "The lamp fails; however, the door opens."
+      ]
+    },
+    {
+      "identifier": "punctuation.colon_object",
+      "category": "punctuation",
+      "group": "Colons",
+      "name": "Colon between verb and list",
+      "explanation": "Avoid inserting a colon between a verb and the list that supplies its object.",
+      "conditions": [
+        "Parsed verb immediately before colon followed by a comma list without a clause. Report verbs excluded. Optional.",
+        "Rule and category independently enabled; permitted prose context."
+      ],
+      "exceptions": [
+        "Active unfinished text; Markdown/code/URLs; ambiguous semantics; see rule reference.",
+        "Accepted example: She needs three things: batteries, wire, and tools."
+      ],
+      "classification": "stylistic",
+      "default_enabled": false,
+      "default_severity": "suggestion",
+      "confidence_requirements": "Exact lexical pattern or checked parser structure; no calibrated probability.",
+      "source_title": "The Blue Book of Grammar and Punctuation — Colons",
+      "source_url": "https://www.grammarbook.com/punctuation/colons.asp",
+      "source_section": "Rule 2",
+      "source_verified": "2026-12-06",
+      "implementation_status": "partial",
+      "limitations": "Conservative pattern coverage only; not exhaustive coverage of the source principle.",
+      "positive_examples": [
+        "She needs: batteries, wire, and tools."
+      ],
+      "negative_examples": [
+        "She needs three things: batteries, wire, and tools."
+      ]
+    },
+    {
+      "identifier": "punctuation.its_contraction",
+      "category": "punctuation",
+      "group": "Apostrophes",
+      "name": "Missing apostrophe in it’s",
+      "explanation": "The contraction it’s means it is or it has; possessive its has no apostrophe.",
+      "conditions": [
+        "its before raining, snowing or been; preserves initial capitalization and prefers curly if present in context.",
+        "Rule and category independently enabled; permitted prose context."
+      ],
+      "exceptions": [
+        "Active unfinished text; Markdown/code/URLs; ambiguous semantics; see rule reference.",
+        "Accepted example: Its rain collector failed."
+      ],
+      "classification": "conditional",
+      "default_enabled": true,
+      "default_severity": "warning",
+      "confidence_requirements": "Exact lexical pattern or checked parser structure; no calibrated probability.",
+      "source_title": "The Blue Book of Grammar and Punctuation — Apostrophes",
+      "source_url": "https://www.grammarbook.com/punctuation/apostro.asp",
+      "source_section": "Rules 5 and 8",
+      "source_verified": "2026-12-06",
+      "implementation_status": "partial",
+      "limitations": "Conservative pattern coverage only; not exhaustive coverage of the source principle.",
+      "positive_examples": [
+        "Its raining."
+      ],
+      "negative_examples": [
+        "Its rain collector failed."
+      ]
+    },
+    {
+      "identifier": "punctuation.its_possessive",
+      "category": "punctuation",
+      "group": "Apostrophes",
+      "name": "Possessive its",
+      "explanation": "Use its before a possessed noun; it’s expands to it is or it has.",
+      "conditions": [
+        "it’s before a small possessed-noun inventory, with a preceding allowlisted transitive verb.",
+        "Rule and category independently enabled; permitted prose context."
+      ],
+      "exceptions": [
+        "Active unfinished text; Markdown/code/URLs; ambiguous semantics; see rule reference.",
+        "Accepted example: It lost its battery."
+      ],
+      "classification": "conditional",
+      "default_enabled": true,
+      "default_severity": "warning",
+      "confidence_requirements": "Exact lexical pattern or checked parser structure; no calibrated probability.",
+      "source_title": "The Blue Book of Grammar and Punctuation — Apostrophes",
+      "source_url": "https://www.grammarbook.com/punctuation/apostro.asp",
+      "source_section": "Rules 5 and 8",
+      "source_verified": "2026-12-06",
+      "implementation_status": "partial",
+      "limitations": "Conservative pattern coverage only; not exhaustive coverage of the source principle.",
+      "positive_examples": [
+        "It lost it's battery."
+      ],
+      "negative_examples": [
+        "It lost its battery."
+      ]
+    },
+    {
+      "identifier": "punctuation.pronoun_possessive",
+      "category": "punctuation",
+      "group": "Apostrophes",
+      "name": "Apostrophe in a possessive pronoun",
+      "explanation": "Possessive pronouns such as yours and theirs do not take apostrophes.",
+      "conditions": [
+        "your/her/our/their plus apostrophe-s; supports straight and curly.",
+        "Rule and category independently enabled; permitted prose context."
+      ],
+      "exceptions": [
+        "Active unfinished text; Markdown/code/URLs; ambiguous semantics; see rule reference.",
+        "Accepted example: The lamp is yours."
+      ],
+      "classification": "mandatory",
+      "default_enabled": true,
+      "default_severity": "warning",
+      "confidence_requirements": "Exact lexical pattern or checked parser structure; no calibrated probability.",
+      "source_title": "The Blue Book of Grammar and Punctuation — Apostrophes",
+      "source_url": "https://www.grammarbook.com/punctuation/apostro.asp",
+      "source_section": "Rule 8",
+      "source_verified": "2026-12-06",
+      "implementation_status": "partial",
+      "limitations": "Conservative pattern coverage only; not exhaustive coverage of the source principle.",
+      "positive_examples": [
+        "The lamp is your's."
+      ],
+      "negative_examples": [
+        "The lamp is yours."
+      ]
+    },
+    {
+      "identifier": "punctuation.quote_period",
+      "category": "punctuation",
+      "group": "Quotation marks",
+      "name": "Period outside a quotation",
+      "explanation": "American prose places a period inside the closing quotation mark.",
+      "conditions": [
+        "Paired double quote immediately followed by period; skip numeric and already terminal interiors. Structured replacement relocates both characters.",
+        "Rule and category independently enabled; permitted prose context."
+      ],
+      "exceptions": [
+        "Active unfinished text; Markdown/code/URLs; ambiguous semantics; see rule reference.",
+        "Accepted example: “I waited.”"
+      ],
+      "classification": "conditional",
+      "default_enabled": true,
+      "default_severity": "warning",
+      "confidence_requirements": "Exact lexical pattern or checked parser structure; no calibrated probability.",
+      "source_title": "The Blue Book of Grammar and Punctuation — Quotation Marks",
+      "source_url": "https://www.grammarbook.com/punctuation/quotes.asp",
+      "source_section": "Rule 4",
+      "source_verified": "2026-12-06",
+      "implementation_status": "partial",
+      "limitations": "Conservative pattern coverage only; not exhaustive coverage of the source principle.",
+      "positive_examples": [
+        "“I waited”."
+      ],
+      "negative_examples": [
+        "“I waited.”"
+      ]
+    },
+    {
+      "identifier": "punctuation.quote_comma",
+      "category": "punctuation",
+      "group": "Quotation marks",
+      "name": "Comma outside a quotation",
+      "explanation": "American prose places a comma inside the closing quotation mark.",
+      "conditions": [
+        "Paired double quote immediately followed by comma; already terminal interiors are left to redundant-terminal rules.",
+        "Rule and category independently enabled; permitted prose context."
+      ],
+      "exceptions": [
+        "Active unfinished text; Markdown/code/URLs; ambiguous semantics; see rule reference.",
+        "Accepted example: “Wait,” she said."
+      ],
+      "classification": "conditional",
+      "default_enabled": true,
+      "default_severity": "warning",
+      "confidence_requirements": "Exact lexical pattern or checked parser structure; no calibrated probability.",
+      "source_title": "The Blue Book of Grammar and Punctuation — Quotation Marks",
+      "source_url": "https://www.grammarbook.com/punctuation/quotes.asp",
+      "source_section": "Rule 4",
+      "source_verified": "2026-12-06",
+      "implementation_status": "partial",
+      "limitations": "Conservative pattern coverage only; not exhaustive coverage of the source principle.",
+      "positive_examples": [
+        "“Wait”, she said."
+      ],
+      "negative_examples": [
+        "“Wait,” she said."
+      ]
+    },
+    {
+      "identifier": "punctuation.question_comma",
+      "category": "punctuation",
+      "group": "Quotation marks",
+      "name": "Comma after a quoted question",
+      "explanation": "A question mark at the end of quoted dialogue replaces the attribution comma.",
+      "conditions": [
+        "A comma adjacent to a question mark and closing double quote.",
+        "Rule and category independently enabled; permitted prose context."
+      ],
+      "exceptions": [
+        "Active unfinished text; Markdown/code/URLs; ambiguous semantics; see rule reference.",
+        "Accepted example: “Who?” she asked."
+      ],
+      "classification": "mandatory",
+      "default_enabled": true,
+      "default_severity": "warning",
+      "confidence_requirements": "Exact lexical pattern or checked parser structure; no calibrated probability.",
+      "source_title": "The Blue Book of Grammar and Punctuation — Quotation Marks",
+      "source_url": "https://www.grammarbook.com/punctuation/quotes.asp",
+      "source_section": "Rule 5b",
+      "source_verified": "2026-12-06",
+      "implementation_status": "partial",
+      "limitations": "Conservative pattern coverage only; not exhaustive coverage of the source principle.",
+      "positive_examples": [
+        "“Who?”, she asked."
+      ],
+      "negative_examples": [
+        "“Who?” she asked."
+      ]
+    },
+    {
+      "identifier": "punctuation.quote_unmatched",
+      "category": "punctuation",
+      "group": "Quotation marks",
+      "name": "Unclosed double quotation",
+      "explanation": "Direct quotations use paired marks, except that continuing paragraphs repeat the opening mark and close only the last paragraph.",
+      "conditions": [
+        "Explicitly completed passage leaving a double quote open; continuing paragraph openings suppressed. Optional.",
+        "Rule and category independently enabled; permitted prose context."
+      ],
+      "exceptions": [
+        "Active unfinished text; Markdown/code/URLs; ambiguous semantics; see rule reference.",
+        "Accepted example: “I waited.”"
+      ],
+      "classification": "conditional",
+      "default_enabled": false,
+      "default_severity": "suggestion",
+      "confidence_requirements": "Exact lexical pattern or checked parser structure; no calibrated probability.",
+      "source_title": "The Blue Book of Grammar and Punctuation — Quotation Marks",
+      "source_url": "https://www.grammarbook.com/punctuation/quotes.asp",
+      "source_section": "Rules 1 and 9",
+      "source_verified": "2026-12-06",
+      "implementation_status": "partial",
+      "limitations": "Conservative pattern coverage only; not exhaustive coverage of the source principle.",
+      "positive_examples": [
+        "“I waited."
+      ],
+      "negative_examples": [
+        "“I waited.”"
+      ]
+    },
+    {
+      "identifier": "punctuation.delimiter",
+      "category": "punctuation",
+      "group": "Parentheses and brackets",
+      "name": "Unmatched or misnested delimiter",
+      "explanation": "An aside or editorial insertion needs matching enclosing delimiters.",
+      "conditions": [
+        "Stack of parentheses and brackets; correct wrong closing type or remove surplus closing. Append missing closers only in explicitly completed checks.",
+        "Rule and category independently enabled; permitted prose context."
+      ],
+      "exceptions": [
+        "Active unfinished text; Markdown/code/URLs; ambiguous semantics; see rule reference.",
+        "Accepted example: She waited (by the door)."
+      ],
+      "classification": "conditional",
+      "default_enabled": true,
+      "default_severity": "warning",
+      "confidence_requirements": "Exact lexical pattern or checked parser structure; no calibrated probability.",
+      "source_title": "The Blue Book of Grammar and Punctuation — Parentheses and Brackets",
+      "source_url": "https://www.grammarbook.com/punctuation/parens.asp",
+      "source_section": "Parentheses Rule 1; Brackets Rule 1 (pairing inference)",
+      "source_verified": "2026-12-06",
+      "implementation_status": "partial",
+      "limitations": "Conservative pattern coverage only; not exhaustive coverage of the source principle.",
+      "positive_examples": [
+        "She waited (by the door]."
+      ],
+      "negative_examples": [
+        "She waited (by the door)."
+      ]
+    },
+    {
+      "identifier": "punctuation.parenthesis_period",
+      "category": "punctuation",
+      "group": "Parentheses and brackets",
+      "name": "Period inside a sentence-ending aside",
+      "explanation": "When an aside is part of the surrounding sentence, put its closing period after the closing parenthesis.",
+      "conditions": [
+        "Lowercase parenthetical aside after lowercase prose ending in period plus closing parenthesis; move period outside.",
+        "Rule and category independently enabled; permitted prose context."
+      ],
+      "exceptions": [
+        "Active unfinished text; Markdown/code/URLs; ambiguous semantics; see rule reference.",
+        "Accepted example: She waited (by the door)."
+      ],
+      "classification": "conditional",
+      "default_enabled": true,
+      "default_severity": "warning",
+      "confidence_requirements": "Exact lexical pattern or checked parser structure; no calibrated probability.",
+      "source_title": "The Blue Book of Grammar and Punctuation — Parentheses and Brackets",
+      "source_url": "https://www.grammarbook.com/punctuation/parens.asp",
+      "source_section": "Parentheses Rules 1 and 2a",
+      "source_verified": "2026-12-06",
+      "implementation_status": "partial",
+      "limitations": "Conservative pattern coverage only; not exhaustive coverage of the source principle.",
+      "positive_examples": [
+        "She waited (by the door.)"
+      ],
+      "negative_examples": [
+        "She waited (by the door)."
+      ]
+    },
+    {
+      "identifier": "punctuation.hyphen_adverb",
+      "category": "punctuation",
+      "group": "Hyphens",
+      "name": "Hyphen after a clear adverb",
+      "explanation": "An adverb ending in ly does not need a hyphen to attach to the following modifier. This does not apply to adjectives such as friendly.",
+      "conditions": [
+        "Allowlisted unambiguous adverbs followed by hyphen and lowercase modifier; friendly/family are exempt.",
+        "Rule and category independently enabled; permitted prose context."
+      ],
+      "exceptions": [
+        "Active unfinished text; Markdown/code/URLs; ambiguous semantics; see rule reference.",
+        "Accepted example: A friendly-looking machine waits."
+      ],
+      "classification": "conditional",
+      "default_enabled": true,
+      "default_severity": "warning",
+      "confidence_requirements": "Exact lexical pattern or checked parser structure; no calibrated probability.",
+      "source_title": "The Blue Book of Grammar and Punctuation — Hyphens",
+      "source_url": "https://www.grammarbook.com/punctuation/hyphens.asp",
+      "source_section": "Hyphens Between Words Rule 3",
+      "source_verified": "2026-12-06",
+      "implementation_status": "partial",
+      "limitations": "Conservative pattern coverage only; not exhaustive coverage of the source principle.",
+      "positive_examples": [
+        "A highly-advanced machine waits."
+      ],
+      "negative_examples": [
+        "A friendly-looking machine waits."
+      ]
+    },
+    {
+      "identifier": "punctuation.hyphen_age",
+      "category": "punctuation",
+      "group": "Hyphens",
+      "name": "Hyphens in an age modifier",
+      "explanation": "A singular-unit age before a noun uses connecting hyphens; plural predicate ages remain open.",
+      "conditions": [
+        "Digit or one–twelve, singular year old, then a small ordinary-noun inventory; normalize spaces/hyphens.",
+        "Rule and category independently enabled; permitted prose context."
+      ],
+      "exceptions": [
+        "Active unfinished text; Markdown/code/URLs; ambiguous semantics; see rule reference.",
+        "Accepted example: The child is five years old."
+      ],
+      "classification": "conditional",
+      "default_enabled": true,
+      "default_severity": "warning",
+      "confidence_requirements": "Exact lexical pattern or checked parser structure; no calibrated probability.",
+      "source_title": "The Blue Book of Grammar and Punctuation — Hyphens",
+      "source_url": "https://www.grammarbook.com/punctuation/hyphens.asp",
+      "source_section": "Hyphens Between Words Rule 4",
+      "source_verified": "2026-12-06",
+      "implementation_status": "partial",
+      "limitations": "Conservative pattern coverage only; not exhaustive coverage of the source principle.",
+      "positive_examples": [
+        "A five year old child waits."
+      ],
+      "negative_examples": [
+        "The child is five years old."
+      ]
+    },
+    {
+      "identifier": "punctuation.hyphen_number",
+      "category": "punctuation",
+      "group": "Hyphens",
+      "name": "Hyphen in a compound number",
+      "explanation": "Written compound numbers between twenty-one and ninety-nine take a hyphen.",
+      "conditions": [
+        "Lowercase spelled tens twenty–ninety plus one–nine, separated by one space.",
+        "Rule and category independently enabled; permitted prose context."
+      ],
+      "exceptions": [
+        "Active unfinished text; Markdown/code/URLs; ambiguous semantics; see rule reference.",
+        "Accepted example: She counted twenty-three lamps."
+      ],
+      "classification": "mandatory",
+      "default_enabled": true,
+      "default_severity": "warning",
+      "confidence_requirements": "Exact lexical pattern or checked parser structure; no calibrated probability.",
+      "source_title": "The Blue Book of Grammar and Punctuation — Hyphens",
+      "source_url": "https://www.grammarbook.com/punctuation/hyphens.asp",
+      "source_section": "Hyphens Between Words Rule 8",
+      "source_verified": "2026-12-06",
+      "implementation_status": "partial",
+      "limitations": "Conservative pattern coverage only; not exhaustive coverage of the source principle.",
+      "positive_examples": [
+        "She counted twenty three lamps."
+      ],
+      "negative_examples": [
+        "She counted twenty-three lamps."
+      ]
+    },
+    {
+      "identifier": "punctuation.dash_spacing",
+      "category": "punctuation",
+      "group": "Dashes",
+      "name": "Em dash spacing preference",
+      "explanation": "Both spaced and closed em dashes are accepted editorial conventions.",
+      "conditions": [
+        "Only em dashes between word characters; explicit closed/spaced convention and optional suggestions required.",
+        "Rule and category independently enabled; permitted prose context."
+      ],
+      "exceptions": [
+        "Active unfinished text; Markdown/code/URLs; ambiguous semantics; see rule reference.",
+        "Accepted example: She waits—silently."
+      ],
+      "classification": "stylistic",
+      "default_enabled": false,
+      "default_severity": "suggestion",
+      "confidence_requirements": "Exact lexical pattern or checked parser structure; no calibrated probability.",
+      "source_title": "The Blue Book of Grammar and Punctuation — Dashes",
+      "source_url": "https://www.grammarbook.com/punctuation/dashes.asp",
+      "source_section": "Rule 3",
+      "source_verified": "2026-12-06",
+      "implementation_status": "partial",
+      "limitations": "Conservative pattern coverage only; not exhaustive coverage of the source principle.",
+      "positive_examples": [
+        "She waits — silently."
+      ],
+      "negative_examples": [
+        "She waits—silently."
+      ]
+    },
+    {
+      "identifier": "punctuation.range_dash",
+      "category": "punctuation",
+      "group": "Dashes",
+      "name": "En dash in a year range",
+      "explanation": "A hyphen is accepted in ranges; many publishers prefer an en dash.",
+      "conditions": [
+        "Four-digit year hyphen range; optional en dash substitution.",
+        "Rule and category independently enabled; permitted prose context."
+      ],
+      "exceptions": [
+        "Active unfinished text; Markdown/code/URLs; ambiguous semantics; see rule reference.",
+        "Accepted example: They lived there in 2100–2110."
+      ],
+      "classification": "stylistic",
+      "default_enabled": false,
+      "default_severity": "suggestion",
+      "confidence_requirements": "Exact lexical pattern or checked parser structure; no calibrated probability.",
+      "source_title": "The Blue Book of Grammar and Punctuation — Hyphens",
+      "source_url": "https://www.grammarbook.com/punctuation/hyphens.asp",
+      "source_section": "Hyphens Between Words Rule 6",
+      "source_verified": "2026-12-06",
+      "implementation_status": "partial",
+      "limitations": "Conservative pattern coverage only; not exhaustive coverage of the source principle.",
+      "positive_examples": [
+        "They lived there in 2100-2110."
+      ],
+      "negative_examples": [
+        "They lived there in 2100–2110."
+      ]
+    },
+    {
+      "identifier": "punctuation.ellipsis_count",
+      "category": "punctuation",
+      "group": "Ellipses",
+      "name": "Unusual ellipsis point count",
+      "explanation": "An ellipsis uses three points; four can combine a sentence period with an omission. Longer runs may be intentional expression.",
+      "conditions": [
+        "Exactly two or at least five contiguous periods; three and four accepted. Duplicate abbreviation diagnostics take priority. Optional.",
+        "Rule and category independently enabled; permitted prose context."
+      ],
+      "exceptions": [
+        "Active unfinished text; Markdown/code/URLs; ambiguous semantics; see rule reference.",
+        "Accepted example: “Well.... Perhaps.”"
+      ],
+      "classification": "stylistic",
+      "default_enabled": false,
+      "default_severity": "suggestion",
+      "confidence_requirements": "Exact lexical pattern or checked parser structure; no calibrated probability.",
+      "source_title": "The Blue Book of Grammar and Punctuation — Ellipses",
+      "source_url": "https://www.grammarbook.com/punctuation/ellipses.asp",
+      "source_section": "Definition; four-dot method; Rule 2",
+      "source_verified": "2026-12-06",
+      "implementation_status": "partial",
+      "limitations": "Conservative pattern coverage only; not exhaustive coverage of the source principle.",
+      "positive_examples": [
+        "“Well.. perhaps.”"
+      ],
+      "negative_examples": [
+        "“Well.... Perhaps.”"
+      ]
+    },
+    {
+      "identifier": "punctuation.ellipsis_form",
+      "category": "punctuation",
+      "group": "Ellipses",
+      "name": "Ellipsis representation preference",
+      "explanation": "Three dots, spaced dots, and a typographic ellipsis are accepted representations.",
+      "conditions": [
+        "Exactly three periods to Unicode ellipsis or Unicode to dots only under explicit convention. Spaced points accepted without conversion.",
+        "Rule and category independently enabled; permitted prose context."
+      ],
+      "exceptions": [
+        "Active unfinished text; Markdown/code/URLs; ambiguous semantics; see rule reference.",
+        "Accepted example: “Well… perhaps.”"
+      ],
+      "classification": "stylistic",
+      "default_enabled": false,
+      "default_severity": "suggestion",
+      "confidence_requirements": "Exact lexical pattern or checked parser structure; no calibrated probability.",
+      "source_title": "The Blue Book of Grammar and Punctuation — Ellipses",
+      "source_url": "https://www.grammarbook.com/punctuation/ellipses.asp",
+      "source_section": "Definition and spacing discussion",
+      "source_verified": "2026-12-06",
+      "implementation_status": "partial",
+      "limitations": "Conservative pattern coverage only; not exhaustive coverage of the source principle.",
+      "positive_examples": [
+        "“Well... perhaps.”"
+      ],
+      "negative_examples": [
+        "“Well… perhaps.”"
+      ]
+    },
+    {
+      "identifier": "punctuation.spacing",
+      "category": "punctuation",
+      "group": "Other punctuation",
+      "name": "Extra spaces after punctuation",
+      "explanation": "A single following space is the reference’s computer typography convention. Manuscript house styles can differ.",
+      "conditions": [
+        "Two or more ASCII spaces after ordinary punctuation; optional. Never normalizes whole text.",
+        "Rule and category independently enabled; permitted prose context."
+      ],
+      "exceptions": [
+        "Active unfinished text; Markdown/code/URLs; ambiguous semantics; see rule reference.",
+        "Accepted example: She waits. He sleeps."
+      ],
+      "classification": "stylistic",
+      "default_enabled": false,
+      "default_severity": "suggestion",
+      "confidence_requirements": "Exact lexical pattern or checked parser structure; no calibrated probability.",
+      "source_title": "The Blue Book of Grammar and Punctuation — Spacing With Punctuation",
+      "source_url": "https://www.grammarbook.com/punctuation/spacing.asp",
+      "source_section": "Rule 1",
+      "source_verified": "2026-12-06",
+      "implementation_status": "partial",
+      "limitations": "Conservative pattern coverage only; not exhaustive coverage of the source principle.",
+      "positive_examples": [
+        "She waits.  He sleeps."
+      ],
+      "negative_examples": [
+        "She waits. He sleeps."
+      ]
+    },
+    {
+      "identifier": "punctuation.missing_period",
+      "category": "punctuation",
+      "group": "Periods",
+      "name": "Missing period in finalized prose",
+      "explanation": "A completed statement conventionally ends in a period; fragments and unfinished prose need no automatic terminal mark.",
+      "conditions": [
+        "Explicitly finalized prose, five or more words, one finite parsed root with a subject, lowercase ending and no quotation/interruption marks. Optional.",
+        "Rule and category independently enabled; permitted prose context."
+      ],
+      "exceptions": [
+        "Live text, headings, fragments, quotations, ambiguous parses.",
+        "Accepted example: The guard opens the heavy door."
+      ],
+      "classification": "conditional",
+      "default_enabled": false,
+      "default_severity": "suggestion",
+      "confidence_requirements": "Insufficient evidence",
+      "source_title": "The Blue Book of Grammar and Punctuation — Periods",
+      "source_url": "https://www.grammarbook.com/punctuation/periods.asp",
+      "source_section": "Rule 1",
+      "source_verified": "2026-12-06",
+      "implementation_status": "partial",
+      "limitations": "Optional and disabled by default. Desktop does not finalize paragraphs automatically; library callers can explicitly request finalized checks.",
+      "positive_examples": [
+        "The guard opens the heavy door"
+      ],
+      "negative_examples": [
+        "The guard opens the heavy door."
+      ]
+    },
+    {
+      "identifier": "punctuation.possession",
+      "category": "punctuation",
+      "group": "Apostrophes",
+      "name": "Possession",
+      "explanation": "Singular/plural, joint/separate possession and invented names need semantic evidence.",
+      "conditions": [],
+      "exceptions": [],
+      "classification": "conditional",
+      "default_enabled": false,
+      "default_severity": "suggestion",
+      "confidence_requirements": "Insufficient evidence",
+      "source_title": "The Blue Book of Grammar and Punctuation — Apostrophes",
+      "source_url": "https://www.grammarbook.com/punctuation/apostro.asp",
+      "source_section": "Rules 1–4",
+      "source_verified": "2026-12-06",
+      "implementation_status": "deferred",
+      "limitations": "Singular/plural, joint/separate possession and invented names need semantic evidence."
+    },
+    {
+      "identifier": "punctuation.quote_nesting",
+      "category": "punctuation",
+      "group": "Quotation marks",
+      "name": "Quote Nesting",
+      "explanation": "General single-quote versus apostrophe disambiguation is deferred.",
+      "conditions": [],
+      "exceptions": [],
+      "classification": "conditional",
+      "default_enabled": false,
+      "default_severity": "suggestion",
+      "confidence_requirements": "Insufficient evidence",
+      "source_title": "The Blue Book of Grammar and Punctuation — Quotation Marks",
+      "source_url": "https://www.grammarbook.com/punctuation/quotes.asp",
+      "source_section": "Rule 7",
+      "source_verified": "2026-12-06",
+      "implementation_status": "deferred",
+      "limitations": "General single-quote versus apostrophe disambiguation is deferred."
+    },
+    {
+      "identifier": "punctuation.lexical_hyphens",
+      "category": "punctuation",
+      "group": "Hyphens",
+      "name": "Lexical Hyphens",
+      "explanation": "Lexical and semantic compound interpretation is deferred.",
+      "conditions": [],
+      "exceptions": [],
+      "classification": "conditional",
+      "default_enabled": false,
+      "default_severity": "suggestion",
+      "confidence_requirements": "Insufficient evidence",
+      "source_title": "The Blue Book of Grammar and Punctuation — Hyphens",
+      "source_url": "https://www.grammarbook.com/punctuation/hyphens.asp",
+      "source_section": "Hyphens Between Words Rules 1a, 11, 12",
+      "source_verified": "2026-12-06",
+      "implementation_status": "deferred",
+      "limitations": "Lexical and semantic compound interpretation is deferred."
+    },
+    {
+      "identifier": "punctuation.slashes",
+      "category": "punctuation",
+      "group": "Other punctuation",
+      "name": "Slashes",
+      "explanation": "Slash replacement is editorial and may change meaning.",
+      "conditions": [],
+      "exceptions": [],
+      "classification": "conditional",
+      "default_enabled": false,
+      "default_severity": "suggestion",
+      "confidence_requirements": "Insufficient evidence",
+      "source_title": "The Blue Book of Grammar and Punctuation — Slashes",
+      "source_url": "https://www.grammarbook.com/punctuation/slashes.asp",
+      "source_section": "Slashes discussion",
+      "source_verified": "2026-12-06",
+      "implementation_status": "deferred",
+      "limitations": "Slash replacement is editorial and may change meaning."
+    },
+    {
+      "identifier": "punctuation.colon_capitalization",
+      "category": "punctuation",
+      "group": "Colons",
+      "name": "Colon Capitalization",
+      "explanation": "Capitalization depends on syntax, proper names and editorial convention.",
+      "conditions": [],
+      "exceptions": [],
+      "classification": "conditional",
+      "default_enabled": false,
+      "default_severity": "suggestion",
+      "confidence_requirements": "Insufficient evidence",
+      "source_title": "The Blue Book of Grammar and Punctuation — Colons",
+      "source_url": "https://www.grammarbook.com/punctuation/colons.asp",
+      "source_section": "Rules 1b, 4–6",
+      "source_verified": "2026-12-06",
+      "implementation_status": "deferred",
+      "limitations": "Capitalization depends on syntax, proper names and editorial convention."
+    },
+    {
+      "identifier": "punctuation.quote_scope",
+      "category": "punctuation",
+      "group": "Quotation marks",
+      "name": "Quote Scope",
+      "explanation": "Question/exclamation scope depends on meaning; semicolon/colon relocation also deferred.",
+      "conditions": [],
+      "exceptions": [],
+      "classification": "conditional",
+      "default_enabled": false,
+      "default_severity": "suggestion",
+      "confidence_requirements": "Insufficient evidence",
+      "source_title": "The Blue Book of Grammar and Punctuation — Quotation Marks",
+      "source_url": "https://www.grammarbook.com/punctuation/quotes.asp",
+      "source_section": "Rule 5a",
+      "source_verified": "2026-12-06",
+      "implementation_status": "deferred",
+      "limitations": "Question/exclamation scope depends on meaning; semicolon/colon relocation also deferred."
+    },
+    {
+      "identifier": "punctuation.dash_pairing",
+      "category": "punctuation",
+      "group": "Dashes",
+      "name": "Dash Pairing",
+      "explanation": "Single em dashes can legitimately interrupt or introduce supplementary text.",
+      "conditions": [],
+      "exceptions": [],
+      "classification": "conditional",
+      "default_enabled": false,
+      "default_severity": "suggestion",
+      "confidence_requirements": "Insufficient evidence",
+      "source_title": "The Blue Book of Grammar and Punctuation — Dashes",
+      "source_url": "https://www.grammarbook.com/punctuation/dashes.asp",
+      "source_section": "Opening discussion",
+      "source_verified": "2026-12-06",
+      "implementation_status": "deferred",
+      "limitations": "Single em dashes can legitimately interrupt or introduce supplementary text."
+    }
+  ]
+}

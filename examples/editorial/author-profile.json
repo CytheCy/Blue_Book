@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "name": "Custom Author Profile",
+  "rules": {
+    "style.filter": true,
+    "style.weasel": true,
+    "style.filler": true,
+    "style.passive": true,
+    "style.fragment": true,
+    "style.tense": true,
+    "dialogue.tags_after": true,
+    "dialogue.tags_interrupt": true,
+    "dialogue.repeated_tags": true,
+    "dialogue.beats_before": true
+  },
+  "options": {
+    "narration_tense": "present",
+    "style_suggestions": true,
+    "style_observations": true
+  },
+  "custom_rules": [
+    {
+      "identifier": "custom.author.woman",
+      "phrase": "woman",
+      "name": "Preferred vocabulary",
+      "explanation": "Custom Author Profile — Preferred Vocabulary",
+      "replacement": "Fem",
+      "case_sensitive": false,
+      "whole_word": true,
+      "inflections": [],
+      "narration": true,
+      "dialogue": false,
+      "enabled": true,
+      "severity": "suggestion",
+      "exceptions": [],
+      "group": "Custom vocabulary",
+      "capitalization": "explicit"
+    }
+  ]
+}

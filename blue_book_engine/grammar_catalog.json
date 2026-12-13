@@ -1,0 +1,708 @@
+{
+  "schema_version": 1,
+  "catalog_version": "5.0.0",
+  "rules": [
+    {
+      "identifier": "grammar.agreement",
+      "category": "grammar",
+      "group": "Subject-verb agreement",
+      "name": "Subject and finite verb number",
+      "explanation": "A finite verb agrees with its grammatical subject, rather than a noun inside a describing phrase.",
+      "conditions": [
+        "Dependency subject plus bounded known nouns or explicit pronouns; be/have/do and verified present inflections."
+      ],
+      "exceptions": [
+        "Intentional voice, quoted language, ambiguous parser output and unknown fictional vocabulary are suppressed."
+      ],
+      "obligation": "conditional",
+      "default_enabled": true,
+      "default_severity": "warning",
+      "confidence_requirements": "Corroborated lexical and syntactic evidence; qualitative confidence is not a probability.",
+      "source_title": "The Blue Book of Grammar and Punctuation \u2014 Subject-Verb Agreement",
+      "source_url": "https://www.grammarbook.com/grammar/subjectVerbAgree.asp",
+      "source_section": "Basic Rule; Rules 1\u20136, 8b",
+      "source_verified": "2026-12-06",
+      "implementation_status": "partial",
+      "limitations": [
+        "Restricted pattern coverage; no semantic or cross-sentence resolution.",
+        "See grammar-source-inventory.md for deferred source coverage."
+      ]
+    },
+    {
+      "identifier": "grammar.existential",
+      "category": "grammar",
+      "group": "Subject-verb agreement",
+      "name": "There is / there are",
+      "explanation": "In an existential construction the following noun phrase determines the number of be.",
+      "conditions": [
+        "There plus be plus a numeral and known plural count noun; no lists or units."
+      ],
+      "exceptions": [
+        "Intentional voice, quoted language, ambiguous parser output and unknown fictional vocabulary are suppressed."
+      ],
+      "obligation": "conditional",
+      "default_enabled": true,
+      "default_severity": "warning",
+      "confidence_requirements": "Corroborated lexical and syntactic evidence; qualitative confidence is not a probability.",
+      "source_title": "The Blue Book of Grammar and Punctuation \u2014 Subject-Verb Agreement",
+      "source_url": "https://www.grammarbook.com/grammar/subjectVerbAgree.asp",
+      "source_section": "Basic Rule; Rules 1\u20136, 8b",
+      "source_verified": "2026-12-06",
+      "implementation_status": "partial",
+      "limitations": [
+        "Restricted pattern coverage; no semantic or cross-sentence resolution.",
+        "See grammar-source-inventory.md for deferred source coverage."
+      ]
+    },
+    {
+      "identifier": "grammar.participle",
+      "category": "grammar",
+      "group": "Verb forms",
+      "name": "Perfect auxiliary and participle",
+      "explanation": "Have, has, and had take a past participle to build a perfect verb phrase.",
+      "conditions": [
+        "Parsed auxiliary attached to a listed irregular past form."
+      ],
+      "exceptions": [
+        "Intentional voice, quoted language, ambiguous parser output and unknown fictional vocabulary are suppressed."
+      ],
+      "obligation": "conditional",
+      "default_enabled": true,
+      "default_severity": "warning",
+      "confidence_requirements": "Corroborated lexical and syntactic evidence; qualitative confidence is not a probability.",
+      "source_title": "The Blue Book of Grammar and Punctuation \u2014 Irregular Verbs",
+      "source_url": "https://www.grammarbook.com/blog/verbs/irregular-verbs/",
+      "source_section": "Present, past, and participle discussion",
+      "source_verified": "2026-12-06",
+      "implementation_status": "partial",
+      "limitations": [
+        "Restricted pattern coverage; no semantic or cross-sentence resolution.",
+        "See grammar-source-inventory.md for deferred source coverage."
+      ]
+    },
+    {
+      "identifier": "grammar.modal_base",
+      "category": "grammar",
+      "group": "Verb forms",
+      "name": "Base form after a modal",
+      "explanation": "A modal auxiliary takes the base form of the following verb.",
+      "conditions": [
+        "Adjacent modal and a verified inflected verb with an auxiliary dependency."
+      ],
+      "exceptions": [
+        "Intentional voice, quoted language, ambiguous parser output and unknown fictional vocabulary are suppressed."
+      ],
+      "obligation": "conditional",
+      "default_enabled": true,
+      "default_severity": "warning",
+      "confidence_requirements": "Corroborated lexical and syntactic evidence; qualitative confidence is not a probability.",
+      "source_title": "The Blue Book of Grammar and Punctuation \u2014 Irregular Verbs",
+      "source_url": "https://www.grammarbook.com/blog/verbs/irregular-verbs/",
+      "source_section": "Present, past, and participle discussion",
+      "source_verified": "2026-12-06",
+      "implementation_status": "partial",
+      "limitations": [
+        "Restricted pattern coverage; no semantic or cross-sentence resolution.",
+        "See grammar-source-inventory.md for deferred source coverage."
+      ]
+    },
+    {
+      "identifier": "grammar.do_base",
+      "category": "grammar",
+      "group": "Verb forms",
+      "name": "Base form after do",
+      "explanation": "An auxiliary form of do carries tense; its lexical verb uses the base form.",
+      "conditions": [
+        "Do auxiliary with a verified inflected main verb, allowing not."
+      ],
+      "exceptions": [
+        "Intentional voice, quoted language, ambiguous parser output and unknown fictional vocabulary are suppressed."
+      ],
+      "obligation": "conditional",
+      "default_enabled": true,
+      "default_severity": "warning",
+      "confidence_requirements": "Corroborated lexical and syntactic evidence; qualitative confidence is not a probability.",
+      "source_title": "The Blue Book of Grammar and Punctuation \u2014 Irregular Verbs",
+      "source_url": "https://www.grammarbook.com/blog/verbs/irregular-verbs/",
+      "source_section": "Present, past, and participle discussion",
+      "source_verified": "2026-12-06",
+      "implementation_status": "partial",
+      "limitations": [
+        "Restricted pattern coverage; no semantic or cross-sentence resolution.",
+        "See grammar-source-inventory.md for deferred source coverage."
+      ]
+    },
+    {
+      "identifier": "grammar.progressive",
+      "category": "grammar",
+      "group": "Verb forms",
+      "name": "Progressive participle",
+      "explanation": "Be needs an appropriate participle when it acts as an auxiliary to an action verb.",
+      "conditions": [
+        "Be followed by a bounded base action verb and a directional phrase; suppress passive ambiguity."
+      ],
+      "exceptions": [
+        "Intentional voice, quoted language, ambiguous parser output and unknown fictional vocabulary are suppressed."
+      ],
+      "obligation": "conditional",
+      "default_enabled": true,
+      "default_severity": "warning",
+      "confidence_requirements": "Corroborated lexical and syntactic evidence; qualitative confidence is not a probability.",
+      "source_title": "The Blue Book of Grammar and Punctuation \u2014 Irregular Verbs",
+      "source_url": "https://www.grammarbook.com/blog/verbs/irregular-verbs/",
+      "source_section": "Present, past, and participle discussion",
+      "source_verified": "2026-12-06",
+      "implementation_status": "partial",
+      "limitations": [
+        "Restricted pattern coverage; no semantic or cross-sentence resolution.",
+        "See grammar-source-inventory.md for deferred source coverage."
+      ]
+    },
+    {
+      "identifier": "grammar.subject_case",
+      "category": "grammar",
+      "group": "Pronoun case",
+      "name": "Subject pronoun case",
+      "explanation": "Subject pronouns identify the actor of a finite clause.",
+      "conditions": [
+        "Parsed subject or coordinated subject using me/him/us/them; exclude her ambiguity."
+      ],
+      "exceptions": [
+        "Intentional voice, quoted language, ambiguous parser output and unknown fictional vocabulary are suppressed."
+      ],
+      "obligation": "conditional",
+      "default_enabled": true,
+      "default_severity": "warning",
+      "confidence_requirements": "Corroborated lexical and syntactic evidence; qualitative confidence is not a probability.",
+      "source_title": "The Blue Book of Grammar and Punctuation \u2014 Pronouns",
+      "source_url": "https://www.grammarbook.com/grammar/pronoun.asp",
+      "source_section": "Rules 1, 4, 10",
+      "source_verified": "2026-12-06",
+      "implementation_status": "partial",
+      "limitations": [
+        "Restricted pattern coverage; no semantic or cross-sentence resolution.",
+        "See grammar-source-inventory.md for deferred source coverage."
+      ]
+    },
+    {
+      "identifier": "grammar.object_case",
+      "category": "grammar",
+      "group": "Pronoun case",
+      "name": "Object pronoun case",
+      "explanation": "Objects of verbs and prepositions use object case, including coordinated objects.",
+      "conditions": [
+        "Parsed object or coordinated object using I/he/she/we/they; exclude predicate complements."
+      ],
+      "exceptions": [
+        "Intentional voice, quoted language, ambiguous parser output and unknown fictional vocabulary are suppressed."
+      ],
+      "obligation": "conditional",
+      "default_enabled": true,
+      "default_severity": "warning",
+      "confidence_requirements": "Corroborated lexical and syntactic evidence; qualitative confidence is not a probability.",
+      "source_title": "The Blue Book of Grammar and Punctuation \u2014 Pronouns",
+      "source_url": "https://www.grammarbook.com/grammar/pronoun.asp",
+      "source_section": "Rules 1, 4, 10",
+      "source_verified": "2026-12-06",
+      "implementation_status": "partial",
+      "limitations": [
+        "Restricted pattern coverage; no semantic or cross-sentence resolution.",
+        "See grammar-source-inventory.md for deferred source coverage."
+      ]
+    },
+    {
+      "identifier": "grammar.reflexive",
+      "category": "grammar",
+      "group": "Pronoun agreement",
+      "name": "Local reflexive agreement",
+      "explanation": "A reflexive object refers back to the subject of its own clause.",
+      "conditions": [
+        "Explicit I/we/he/she/it subject and direct reflexive object; accept singular they variants."
+      ],
+      "exceptions": [
+        "Intentional voice, quoted language, ambiguous parser output and unknown fictional vocabulary are suppressed."
+      ],
+      "obligation": "conditional",
+      "default_enabled": true,
+      "default_severity": "warning",
+      "confidence_requirements": "Corroborated lexical and syntactic evidence; qualitative confidence is not a probability.",
+      "source_title": "The Blue Book of Grammar and Punctuation \u2014 Pronouns",
+      "source_url": "https://www.grammarbook.com/grammar/pronoun.asp",
+      "source_section": "Rules 1, 4, 10",
+      "source_verified": "2026-12-06",
+      "implementation_status": "partial",
+      "limitations": [
+        "Restricted pattern coverage; no semantic or cross-sentence resolution.",
+        "See grammar-source-inventory.md for deferred source coverage."
+      ]
+    },
+    {
+      "identifier": "grammar.who_subject",
+      "category": "grammar",
+      "group": "Pronoun case",
+      "name": "Who and whoever as subjects",
+      "explanation": "Choose who or whoever when the pronoun is the subject inside its own clause.",
+      "conditions": [
+        "Whom or whomever parsed as subject immediately before a finite predicate."
+      ],
+      "exceptions": [
+        "Intentional voice, quoted language, ambiguous parser output and unknown fictional vocabulary are suppressed."
+      ],
+      "obligation": "conditional",
+      "default_enabled": true,
+      "default_severity": "warning",
+      "confidence_requirements": "Corroborated lexical and syntactic evidence; qualitative confidence is not a probability.",
+      "source_title": "The Blue Book of Grammar and Punctuation \u2014 Whoever vs. Whomever",
+      "source_url": "https://www.grammarbook.com/blog/whowhomwhoeverwhomever/whoever-vs-whomever/",
+      "source_section": "Rules 1\u20132",
+      "source_verified": "2026-12-06",
+      "implementation_status": "partial",
+      "limitations": [
+        "Restricted pattern coverage; no semantic or cross-sentence resolution.",
+        "See grammar-source-inventory.md for deferred source coverage."
+      ]
+    },
+    {
+      "identifier": "grammar.whom_formal",
+      "category": "grammar",
+      "group": "Pronoun case",
+      "name": "Formal whom after a preposition",
+      "explanation": "Formal object case uses whom after a preposition when the pronoun itself is its object.",
+      "conditions": [
+        "Preposition plus who followed by a question auxiliary; optional formality review."
+      ],
+      "exceptions": [
+        "Intentional voice, quoted language, ambiguous parser output and unknown fictional vocabulary are suppressed."
+      ],
+      "obligation": "stylistic",
+      "default_enabled": false,
+      "default_severity": "suggestion",
+      "confidence_requirements": "Corroborated lexical and syntactic evidence; qualitative confidence is not a probability.",
+      "source_title": "The Blue Book of Grammar and Punctuation \u2014 Who vs. Whom",
+      "source_url": "https://www.grammarbook.com/grammar/whoVwhom.asp",
+      "source_section": "Subject and object discussion",
+      "source_verified": "2026-12-06",
+      "implementation_status": "partial",
+      "limitations": [
+        "Restricted pattern coverage; no semantic or cross-sentence resolution.",
+        "See grammar-source-inventory.md for deferred source coverage."
+      ]
+    },
+    {
+      "identifier": "grammar.comparison",
+      "category": "grammar",
+      "group": "Adjectives and adverbs",
+      "name": "Double comparison",
+      "explanation": "Use one comparative or superlative form for a single comparison.",
+      "conditions": [
+        "More/most immediately before bounded comparative/superlative adjectives."
+      ],
+      "exceptions": [
+        "Intentional voice, quoted language, ambiguous parser output and unknown fictional vocabulary are suppressed."
+      ],
+      "obligation": "conditional",
+      "default_enabled": true,
+      "default_severity": "warning",
+      "confidence_requirements": "Corroborated lexical and syntactic evidence; qualitative confidence is not a probability.",
+      "source_title": "The Blue Book of Grammar and Punctuation \u2014 Adjectives and Adverbs",
+      "source_url": "https://www.grammarbook.com/grammar/adjAdv.asp",
+      "source_section": "Rule 5: comparative and superlative degrees",
+      "source_verified": "2026-12-06",
+      "implementation_status": "partial",
+      "limitations": [
+        "Restricted pattern coverage; no semantic or cross-sentence resolution.",
+        "See grammar-source-inventory.md for deferred source coverage."
+      ]
+    },
+    {
+      "identifier": "grammar.article",
+      "category": "grammar",
+      "group": "Articles and determiners",
+      "name": "A or an by sound",
+      "explanation": "The indefinite article follows the initial sound of the next spoken word.",
+      "conditions": [
+        "Small pronunciation lexicon and unambiguous initialisms only."
+      ],
+      "exceptions": [
+        "Intentional voice, quoted language, ambiguous parser output and unknown fictional vocabulary are suppressed."
+      ],
+      "obligation": "conditional",
+      "default_enabled": true,
+      "default_severity": "warning",
+      "confidence_requirements": "Corroborated lexical and syntactic evidence; qualitative confidence is not a probability.",
+      "source_title": "The Blue Book of Grammar and Punctuation \u2014 In Print Is Forever",
+      "source_url": "https://www.grammarbook.com/blog/pronouns/in-print-is-forever/",
+      "source_section": "A versus an: sound discussion",
+      "source_verified": "2026-12-06",
+      "implementation_status": "partial",
+      "limitations": [
+        "Restricted pattern coverage; no semantic or cross-sentence resolution.",
+        "See grammar-source-inventory.md for deferred source coverage."
+      ]
+    },
+    {
+      "identifier": "grammar.demonstrative",
+      "category": "grammar",
+      "group": "Articles and determiners",
+      "name": "Demonstrative number",
+      "explanation": "This and that indicate one; these and those indicate more than one.",
+      "conditions": [
+        "Adjacent demonstrative and known count noun; exclude noun compounds."
+      ],
+      "exceptions": [
+        "Intentional voice, quoted language, ambiguous parser output and unknown fictional vocabulary are suppressed."
+      ],
+      "obligation": "conditional",
+      "default_enabled": true,
+      "default_severity": "warning",
+      "confidence_requirements": "Corroborated lexical and syntactic evidence; qualitative confidence is not a probability.",
+      "source_title": "The Blue Book of Grammar and Punctuation \u2014 This/That/These/Those",
+      "source_url": "https://www.grammarbook.com/blog/adjectives-adverbs/thisthatthesethose-demonstrative-adjectives/",
+      "source_section": "Singular and plural demonstratives",
+      "source_verified": "2026-12-06",
+      "implementation_status": "partial",
+      "limitations": [
+        "Restricted pattern coverage; no semantic or cross-sentence resolution.",
+        "See grammar-source-inventory.md for deferred source coverage."
+      ]
+    },
+    {
+      "identifier": "grammar.could_have",
+      "category": "grammar",
+      "group": "Commonly confused words",
+      "name": "Could have, not could of",
+      "explanation": "Could takes have when introducing a perfect verb phrase.",
+      "conditions": [
+        "Could of followed by a verified participle."
+      ],
+      "exceptions": [
+        "Intentional voice, quoted language, ambiguous parser output and unknown fictional vocabulary are suppressed."
+      ],
+      "obligation": "conditional",
+      "default_enabled": true,
+      "default_severity": "warning",
+      "confidence_requirements": "Corroborated lexical and syntactic evidence; qualitative confidence is not a probability.",
+      "source_title": "The Blue Book of Grammar and Punctuation \u2014 Prepositions",
+      "source_url": "https://www.grammarbook.com/grammar/probPrep.asp",
+      "source_section": "Rules 1, 3",
+      "source_verified": "2026-12-06",
+      "implementation_status": "partial",
+      "limitations": [
+        "Restricted pattern coverage; no semantic or cross-sentence resolution.",
+        "See grammar-source-inventory.md for deferred source coverage."
+      ]
+    },
+    {
+      "identifier": "grammar.should_have",
+      "category": "grammar",
+      "group": "Commonly confused words",
+      "name": "Should have, not should of",
+      "explanation": "Should takes have when introducing a perfect verb phrase.",
+      "conditions": [
+        "Should of followed by a verified participle."
+      ],
+      "exceptions": [
+        "Intentional voice, quoted language, ambiguous parser output and unknown fictional vocabulary are suppressed."
+      ],
+      "obligation": "conditional",
+      "default_enabled": true,
+      "default_severity": "warning",
+      "confidence_requirements": "Corroborated lexical and syntactic evidence; qualitative confidence is not a probability.",
+      "source_title": "The Blue Book of Grammar and Punctuation \u2014 Prepositions",
+      "source_url": "https://www.grammarbook.com/grammar/probPrep.asp",
+      "source_section": "Rules 1, 3",
+      "source_verified": "2026-12-06",
+      "implementation_status": "partial",
+      "limitations": [
+        "Restricted pattern coverage; no semantic or cross-sentence resolution.",
+        "See grammar-source-inventory.md for deferred source coverage."
+      ]
+    },
+    {
+      "identifier": "grammar.would_have",
+      "category": "grammar",
+      "group": "Commonly confused words",
+      "name": "Would have, not would of",
+      "explanation": "Would takes have when introducing a perfect verb phrase.",
+      "conditions": [
+        "Would of followed by a verified participle."
+      ],
+      "exceptions": [
+        "Intentional voice, quoted language, ambiguous parser output and unknown fictional vocabulary are suppressed."
+      ],
+      "obligation": "conditional",
+      "default_enabled": true,
+      "default_severity": "warning",
+      "confidence_requirements": "Corroborated lexical and syntactic evidence; qualitative confidence is not a probability.",
+      "source_title": "The Blue Book of Grammar and Punctuation \u2014 Prepositions",
+      "source_url": "https://www.grammarbook.com/grammar/probPrep.asp",
+      "source_section": "Rules 1, 3",
+      "source_verified": "2026-12-06",
+      "implementation_status": "partial",
+      "limitations": [
+        "Restricted pattern coverage; no semantic or cross-sentence resolution.",
+        "See grammar-source-inventory.md for deferred source coverage."
+      ]
+    },
+    {
+      "identifier": "grammar.parallel",
+      "category": "grammar",
+      "group": "Parallel structure",
+      "name": "Gerund list parallelism",
+      "explanation": "Elements sharing a grammatical role generally keep a compatible form.",
+      "conditions": [
+        "Two gerunds followed by and to plus base verb; explanation only because intent may differ."
+      ],
+      "exceptions": [
+        "Intentional voice, quoted language, ambiguous parser output and unknown fictional vocabulary are suppressed."
+      ],
+      "obligation": "stylistic",
+      "default_enabled": false,
+      "default_severity": "suggestion",
+      "confidence_requirements": "Corroborated lexical and syntactic evidence; qualitative confidence is not a probability.",
+      "source_title": "The Blue Book of Grammar and Punctuation \u2014 Effective Writing",
+      "source_url": "https://www.grammarbook.com/grammar/effWrite.asp",
+      "source_section": "Rule 5",
+      "source_verified": "2026-12-06",
+      "implementation_status": "partial",
+      "limitations": [
+        "Restricted pattern coverage; no semantic or cross-sentence resolution.",
+        "See grammar-source-inventory.md for deferred source coverage."
+      ]
+    },
+    {
+      "identifier": "grammar.double_negative",
+      "category": "grammar",
+      "group": "Negation",
+      "name": "Review negative concord",
+      "explanation": "Negative concord can be intentional voice or dialect; standard edited narration may use a single negative.",
+      "conditions": [
+        "Do not have no plus a known plural noun; optional, dialogue separately opt-in."
+      ],
+      "exceptions": [
+        "Intentional voice, quoted language, ambiguous parser output and unknown fictional vocabulary are suppressed."
+      ],
+      "obligation": "stylistic",
+      "default_enabled": false,
+      "default_severity": "suggestion",
+      "confidence_requirements": "Corroborated lexical and syntactic evidence; qualitative confidence is not a probability.",
+      "source_title": "The Blue Book of Grammar and Punctuation \u2014 I Can\u2019t Not Write This",
+      "source_url": "https://www.grammarbook.com/blog/definitions/i-cant-not-write-this/",
+      "source_section": "Negative concord and deliberate negation discussion",
+      "source_verified": "2026-12-06",
+      "implementation_status": "partial",
+      "limitations": [
+        "Restricted pattern coverage; no semantic or cross-sentence resolution.",
+        "See grammar-source-inventory.md for deferred source coverage."
+      ]
+    },
+    {
+      "identifier": "grammar.fragment",
+      "category": "grammar",
+      "group": "Sentence fragments",
+      "name": "Review dependent-clause fragment",
+      "explanation": "A standalone dependent clause can be an intentional fiction fragment; review only if a complete statement was intended.",
+      "conditions": [
+        "Completed sentence beginning because/although/unless with finite clause and no main clause."
+      ],
+      "exceptions": [
+        "Intentional voice, quoted language, ambiguous parser output and unknown fictional vocabulary are suppressed."
+      ],
+      "obligation": "stylistic",
+      "default_enabled": false,
+      "default_severity": "suggestion",
+      "confidence_requirements": "Corroborated lexical and syntactic evidence; qualitative confidence is not a probability.",
+      "source_title": "The Blue Book of Grammar and Punctuation \u2014 Effective Writing",
+      "source_url": "https://www.grammarbook.com/grammar/effWrite.asp",
+      "source_section": "Rule 8",
+      "source_verified": "2026-12-06",
+      "implementation_status": "partial",
+      "limitations": [
+        "Restricted pattern coverage; no semantic or cross-sentence resolution.",
+        "See grammar-source-inventory.md for deferred source coverage."
+      ]
+    },
+    {
+      "identifier": "grammar.redundant_at",
+      "category": "grammar",
+      "group": "Other grammar rules",
+      "name": "Redundant final at",
+      "explanation": "A final location preposition may be unnecessary when where already supplies that role.",
+      "conditions": [
+        "Where is/are pronoun at question only; optional voice-sensitive suggestion."
+      ],
+      "exceptions": [
+        "Intentional voice, quoted language, ambiguous parser output and unknown fictional vocabulary are suppressed."
+      ],
+      "obligation": "stylistic",
+      "default_enabled": false,
+      "default_severity": "suggestion",
+      "confidence_requirements": "Corroborated lexical and syntactic evidence; qualitative confidence is not a probability.",
+      "source_title": "The Blue Book of Grammar and Punctuation \u2014 Prepositions",
+      "source_url": "https://www.grammarbook.com/grammar/probPrep.asp",
+      "source_section": "Rules 1, 3",
+      "source_verified": "2026-12-06",
+      "implementation_status": "partial",
+      "limitations": [
+        "Restricted pattern coverage; no semantic or cross-sentence resolution.",
+        "See grammar-source-inventory.md for deferred source coverage."
+      ]
+    },
+    {
+      "identifier": "grammar.their",
+      "category": "grammar",
+      "group": "Commonly confused words",
+      "name": "Their / there / they're",
+      "explanation": "Their expresses possession; they\u2019re supplies the subject and finite verb they are.",
+      "conditions": [
+        "Sentence opening Their/There going/coming followed by to and a bare destination determiner; excludes gerund subjects."
+      ],
+      "exceptions": [
+        "Intentional voice, quoted language, ambiguous parser output and unknown fictional vocabulary are suppressed."
+      ],
+      "obligation": "conditional",
+      "default_enabled": true,
+      "default_severity": "warning",
+      "confidence_requirements": "Corroborated lexical and syntactic evidence; qualitative confidence is not a probability.",
+      "source_title": "The Blue Book of Grammar and Punctuation \u2014 Their / there / they're",
+      "source_url": "https://www.grammarbook.com/blog/pronouns/their-there-theyre/",
+      "source_section": "Meaning and Usage sections",
+      "source_verified": "2026-12-06",
+      "implementation_status": "partial",
+      "limitations": [
+        "Restricted pattern coverage; no semantic or cross-sentence resolution.",
+        "See grammar-source-inventory.md for deferred source coverage."
+      ]
+    },
+    {
+      "identifier": "grammar.your",
+      "category": "grammar",
+      "group": "Commonly confused words",
+      "name": "Your / you're",
+      "explanation": "Your marks possession; you\u2019re supplies the subject and finite verb you are.",
+      "conditions": [
+        "Sentence opening Your holding/carrying followed by the/a and an object; require a full stop and exclude an additional finite predicate."
+      ],
+      "exceptions": [
+        "Intentional voice, quoted language, ambiguous parser output and unknown fictional vocabulary are suppressed."
+      ],
+      "obligation": "conditional",
+      "default_enabled": true,
+      "default_severity": "warning",
+      "confidence_requirements": "Corroborated lexical and syntactic evidence; qualitative confidence is not a probability.",
+      "source_title": "The Blue Book of Grammar and Punctuation \u2014 Your / you're",
+      "source_url": "https://www.grammarbook.com/homonyms/youre-your.asp",
+      "source_section": "You're, Your",
+      "source_verified": "2026-12-06",
+      "implementation_status": "partial",
+      "limitations": [
+        "Restricted pattern coverage; no semantic or cross-sentence resolution.",
+        "See grammar-source-inventory.md for deferred source coverage."
+      ]
+    },
+    {
+      "identifier": "grammar.then_than",
+      "category": "grammar",
+      "group": "Commonly confused words",
+      "name": "Then / than",
+      "explanation": "Than introduces a comparison; then locates an event in sequence.",
+      "conditions": [
+        "Bounded comparative adjective followed by then the/any/another."
+      ],
+      "exceptions": [
+        "Intentional voice, quoted language, ambiguous parser output and unknown fictional vocabulary are suppressed."
+      ],
+      "obligation": "conditional",
+      "default_enabled": true,
+      "default_severity": "warning",
+      "confidence_requirements": "Corroborated lexical and syntactic evidence; qualitative confidence is not a probability.",
+      "source_title": "The Blue Book of Grammar and Punctuation \u2014 Then / than",
+      "source_url": "https://www.grammarbook.com/homonyms/than-then.asp",
+      "source_section": "Than, Then",
+      "source_verified": "2026-12-06",
+      "implementation_status": "partial",
+      "limitations": [
+        "Restricted pattern coverage; no semantic or cross-sentence resolution.",
+        "See grammar-source-inventory.md for deferred source coverage."
+      ]
+    },
+    {
+      "identifier": "grammar.to_too",
+      "category": "grammar",
+      "group": "Commonly confused words",
+      "name": "To / too / two",
+      "explanation": "Too marks excess; to can introduce an infinitive or a prepositional object.",
+      "conditions": [
+        "Be followed by to plus a bounded adjective plus to infinitive."
+      ],
+      "exceptions": [
+        "Intentional voice, quoted language, ambiguous parser output and unknown fictional vocabulary are suppressed."
+      ],
+      "obligation": "conditional",
+      "default_enabled": true,
+      "default_severity": "warning",
+      "confidence_requirements": "Corroborated lexical and syntactic evidence; qualitative confidence is not a probability.",
+      "source_title": "The Blue Book of Grammar and Punctuation \u2014 To / too / two",
+      "source_url": "https://www.grammarbook.com/blog/spelling/to-vs-too-vs-two/",
+      "source_section": "Difference Between To and Too",
+      "source_verified": "2026-12-06",
+      "implementation_status": "partial",
+      "limitations": [
+        "Restricted pattern coverage; no semantic or cross-sentence resolution.",
+        "See grammar-source-inventory.md for deferred source coverage."
+      ]
+    },
+    {
+      "identifier": "grammar.reflexive_case",
+      "category": "grammar",
+      "group": "Pronoun case",
+      "name": "Reflexive without a local antecedent",
+      "explanation": "Use an object pronoun when a reflexive has no matching local subject.",
+      "conditions": [
+        "Please give/send/bring ... to myself imperative only."
+      ],
+      "exceptions": [
+        "Intentional voice, quoted language, ambiguous parser output and unknown fictional vocabulary are suppressed."
+      ],
+      "obligation": "conditional",
+      "default_enabled": true,
+      "default_severity": "warning",
+      "confidence_requirements": "Corroborated lexical and syntactic evidence; qualitative confidence is not a probability.",
+      "source_title": "The Blue Book of Grammar and Punctuation \u2014 Reflexive without a local antecedent",
+      "source_url": "https://www.grammarbook.com/grammar/pronoun.asp",
+      "source_section": "Rule 10",
+      "source_verified": "2026-12-06",
+      "implementation_status": "partial",
+      "limitations": [
+        "Restricted pattern coverage; no semantic or cross-sentence resolution.",
+        "See grammar-source-inventory.md for deferred source coverage."
+      ]
+    },
+    {
+      "identifier": "grammar.fused",
+      "category": "grammar",
+      "group": "Run-on sentences",
+      "name": "Fused independent clauses",
+      "explanation": "Independent statements need a boundary when no conjunction joins them.",
+      "conditions": [
+        "Known intransitive root followed by a pronoun-led finite ccomp without punctuation or complementizer; no speech/thought verbs."
+      ],
+      "exceptions": [
+        "Intentional voice, quoted language, ambiguous parser output and unknown fictional vocabulary are suppressed."
+      ],
+      "obligation": "conditional",
+      "default_enabled": true,
+      "default_severity": "warning",
+      "confidence_requirements": "Corroborated lexical and syntactic evidence; qualitative confidence is not a probability.",
+      "source_title": "The Blue Book of Grammar and Punctuation \u2014 Fused independent clauses",
+      "source_url": "https://www.grammarbook.com/grammar/clause-phrase.asp",
+      "source_section": "Independent clause definition",
+      "source_verified": "2026-12-06",
+      "implementation_status": "partial",
+      "limitations": [
+        "Restricted pattern coverage; no semantic or cross-sentence resolution.",
+        "See grammar-source-inventory.md for deferred source coverage."
+      ]
+    }
+  ]
+}

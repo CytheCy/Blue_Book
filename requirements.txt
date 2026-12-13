@@ -1,0 +1,6 @@
+# QtCore, QtGui and QtWidgets only; no browser or WebEngine dependency.
+PySide6-Essentials==6.12.1
+shiboken6==6.12.1
+
+spacy==3.8.18
+en-core-web-sm @ https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.8.0/en_core_web_sm-3.8.0-py3-none-any.whl

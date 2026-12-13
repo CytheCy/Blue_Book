@@ -1,0 +1,150 @@
+"""Reproducible Stage 2 measurements; real event processing, no compositor latency claim."""
+import json
+import os
+from pathlib import Path
+import statistics
+import sys
+import tempfile
+import time
+import platform
+import subprocess
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT))
+import psutil
+from PySide6.QtCore import QSettings
+from PySide6.QtGui import QTextCursor
+from PySide6.QtWidgets import QApplication
+from PySide6.QtTest import QTest
+from blue_book.gui.window import MainWindow
+from blue_book.settings import Settings
+from blue_book.files import LoadedFile
+from blue_book_engine import Category
+
+
+def summary(samples):
+    ordered = sorted(samples)
+    return dict(median=statistics.median(samples), p95=ordered[min(len(ordered)-1,int(len(ordered)*.95))],
+                p99=ordered[min(len(ordered)-1,int(len(ordered)*.99))], max=max(samples), samples=len(samples))
+
+
+def child(size, enabled):
+    started = time.perf_counter()
+    app = QApplication(['Blue_Book'])
+    with tempfile.TemporaryDirectory() as temp:
+        settings = Settings(QSettings(temp+'/settings.ini', QSettings.IniFormat))
+        settings.store.setValue('spelling/personal_path', temp+'/personal.json')
+        settings.set_category(Category.SPELLING, enabled)
+        settings.set_category(Category.COMMAS, False)
+        window = MainWindow(settings)
+        window.show()
+        app.processEvents()
+        process = psutil.Process()
+        result = dict(words=size, enabled=enabled, qt_platform=app.platformName(),
+            inside_startup_ms=(time.perf_counter()-started)*1000)
+        def pump_until(predicate, timeout=60):
+            limit = time.perf_counter()+timeout
+            while not predicate():
+                assert time.perf_counter()<limit, 'measurement timed out'
+                app.processEvents()
+                time.sleep(.001)
+        c = window.checking
+        def settled():
+            return not c.active and not c.dirty and not c.timer.isActive()
+        pump_until(settled)
+        rss = lambda: process.memory_info().rss/1024**2
+        cpu = lambda: sum(process.cpu_times()[:2])
+        result['idle_rss_mib'] = rss()
+        start, cpu_start = time.perf_counter(), cpu()
+        while time.perf_counter()-start < 2:
+            app.processEvents()
+            time.sleep(.01)
+        result['idle_cpu_percent'] = (cpu()-cpu_start)/(time.perf_counter()-start)*100
+        # Exactly 25 whitespace-delimited fiction-like words per paragraph.
+        paragraph = '“The quiet forest seemed strange tonight,” she whispered. John watched the distant window, wondering whether his freind would return before the rain began again today.\n'
+        assert len(paragraph.split()) == 25
+        text = paragraph*(size//25)
+        first = []
+        c.findingsChanged.connect(lambda: first.append(time.perf_counter()) if not first and any(c.findings()) else None)
+        start, cpu_start = time.perf_counter(), cpu()
+        window.editor.load(LoadedFile(text, ()))
+        result['load_ms'] = (time.perf_counter()-start)*1000
+        peak = rss()
+        while not settled():
+            app.processEvents()
+            peak = max(peak, rss())
+            assert time.perf_counter()-start < 90
+            time.sleep(.001)
+        elapsed = time.perf_counter()-start
+        result.update(initial_analysis_including_load_ms=elapsed*1000,
+            first_visible_ms=(first[0]-start)*1000 if first else None,
+            analysis_cpu_percent=(cpu()-cpu_start)/elapsed*100,
+            analysis_peak_rss_mib=peak, loaded_rss_mib=rss(), findings=sum(1 for _ in c.findings()))
+        # Dirty one block; include configured debounce in end-to-end measurement.
+        window.editor.moveCursor(QTextCursor.MoveOperation.Start)
+        start = time.perf_counter()
+        QTest.keyClicks(window.editor, 'mispelled ')
+        dispatched = []
+        while not settled():
+            if c.active and not dispatched:
+                dispatched.append(time.perf_counter())
+            app.processEvents()
+            time.sleep(.001)
+        result['incremental_including_debounce_ms'] = (time.perf_counter()-start)*1000
+        result['incremental_after_dispatch_ms'] = (time.perf_counter()-dispatched[0])*1000 if dispatched else None
+        times = []
+        # Trigger a fresh background pass and type during it. Revisions must supersede it.
+        c.configure()
+        app.processEvents()
+        for i in range(100):
+            t = time.perf_counter()
+            QTest.keyClicks(window.editor, 'x')
+            app.processEvents()
+            times.append((time.perf_counter()-t)*1000)
+            time.sleep(.005)
+        result['typing_during_analysis_ms'] = summary(times)
+        pump_until(settled)
+        times = []
+        bar = window.editor.verticalScrollBar()
+        for i in range(60):
+            t = time.perf_counter()
+            bar.setValue(int(bar.maximum()*i/59))
+            app.processEvents()
+            times.append((time.perf_counter()-t)*1000)
+        result['scroll_ms'] = summary(times)
+        if enabled:
+            block, finding = next(c.findings())
+            t = time.perf_counter()
+            menu = c.show_finding(block, finding)
+            app.processEvents()
+            result['popup_shell_ms'] = (time.perf_counter()-t)*1000
+            pump_until(lambda: not any(a.text() == 'Loading suggestions…' for a in menu.actions()))
+            result['popup_with_suggestions_ms'] = (time.perf_counter()-t)*1000
+            menu.close()
+        before = c.jobs_started
+        settings.set_category(Category.SPELLING, False)
+        c.configure()
+        QTest.keyClicks(window.editor, 'hello')
+        t = time.perf_counter()
+        while time.perf_counter()-t<.4:
+            app.processEvents()
+            time.sleep(.01)
+        result['jobs_while_disabled'] = c.jobs_started-before
+        window.editor.document().setModified(False)
+        window.close()
+        print(json.dumps(result), flush=True)
+
+if __name__ == '__main__':
+    if '--child' in sys.argv:
+        child(int(sys.argv[2]), sys.argv[3]=='on')
+    else:
+        results = []
+        for size in (1000,10000,50000,100000):
+            for enabled in ('on','off'):
+                output = subprocess.check_output([sys.executable,__file__,'--child',str(size),enabled], text=True)
+                results.append(json.loads(output))
+                print(size, enabled, flush=True)
+        target = ROOT/'artifacts/performance-spelling.json'
+        target.write_text(json.dumps(dict(platform=platform.platform(), python=platform.python_version(),
+            cpu=subprocess.check_output(['lscpu'], text=True), ram_gib=psutil.virtual_memory().total/1024**3,
+            measurements=results), indent=2)+'\n')
+        print(target)

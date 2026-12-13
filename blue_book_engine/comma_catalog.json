@@ -1,0 +1,784 @@
+{
+  "schema_version": 1,
+  "catalog_version": "3.1.0",
+  "rules": [
+    {
+      "identifier": "commas.compound",
+      "category": "commas",
+      "group": "Compound sentences",
+      "name": "Independent clauses joined by a coordinator",
+      "explanation": "Two clauses with their own subjects and finite predicates need separation before their joining conjunction.",
+      "principle": "Two clauses with their own subjects and finite predicates need separation before their joining conjunction.",
+      "conditions": [
+        "Require coordinated finite predicates with distinct parsed subjects. Suppress when either clause is four words or fewer.",
+        "Exact snapshot boundaries remain valid; category, rule and fiction filters allow this finding."
+      ],
+      "exceptions": [
+        "Short closely related clauses may omit the comma."
+      ],
+      "obligation": "conditional",
+      "default_enabled": true,
+      "default_severity": "warning",
+      "confidence_requirements": "Structural evidence plus lexical guards; uncalibrated qualitative classification only.",
+      "source_title": "The Blue Book of Grammar and Punctuation \u2014 Commas",
+      "source_url": "https://www.grammarbook.com/punctuation/commas.asp",
+      "source_section": "Rule 3b",
+      "source_verified": "2026-12-06",
+      "implementation_status": "partial",
+      "limitations": [
+        "Restricted patterns only; context and author intent can override syntax.",
+        "No claim of full source-rule coverage."
+      ]
+    },
+    {
+      "identifier": "commas.splice",
+      "category": "commas",
+      "group": "Comma splices",
+      "name": "Comma between independent statements",
+      "explanation": "A comma alone usually cannot join two independent statements.",
+      "principle": "A comma alone usually cannot join two independent statements.",
+      "conditions": [
+        "For a single comma, parse both candidate statements through the shared cache. Require independent roots and subjects with no subordinators. Suggest only a semicolon; no invented conjunction.",
+        "Exact snapshot boundaries remain valid; category, rule and fiction filters allow this finding."
+      ],
+      "exceptions": [
+        "Deliberate rhetoric and dialogue may use splices."
+      ],
+      "obligation": "conditional",
+      "default_enabled": false,
+      "default_severity": "warning",
+      "confidence_requirements": "Structural evidence plus lexical guards; uncalibrated qualitative classification only.",
+      "source_title": "The Blue Book of Grammar and Punctuation \u2014 Commas",
+      "source_url": "https://www.grammarbook.com/punctuation/commas.asp",
+      "source_section": "Rule 3a",
+      "source_verified": "2026-12-06",
+      "implementation_status": "partial",
+      "limitations": [
+        "Restricted patterns only; context and author intent can override syntax.",
+        "No claim of full source-rule coverage."
+      ]
+    },
+    {
+      "identifier": "commas.intro_clause",
+      "category": "commas",
+      "group": "Introductory elements",
+      "name": "Introductory dependent clause",
+      "explanation": "Separate a preceding dependent clause from the main statement.",
+      "principle": "Separate a preceding dependent clause from the main statement.",
+      "conditions": [
+        "Require an initial marked adverbial clause, its own subject, a later main subject and a finite main predicate.",
+        "Exact snapshot boundaries remain valid; category, rule and fiction filters allow this finding."
+      ],
+      "exceptions": [
+        "Trailing dependent clauses generally need no separating comma."
+      ],
+      "obligation": "conditional",
+      "default_enabled": true,
+      "default_severity": "warning",
+      "confidence_requirements": "Structural evidence plus lexical guards; uncalibrated qualitative classification only.",
+      "source_title": "The Blue Book of Grammar and Punctuation \u2014 Commas",
+      "source_url": "https://www.grammarbook.com/punctuation/commas.asp",
+      "source_section": "Rule 4a",
+      "source_verified": "2026-12-06",
+      "implementation_status": "partial",
+      "limitations": [
+        "Restricted patterns only; context and author intent can override syntax.",
+        "No claim of full source-rule coverage."
+      ]
+    },
+    {
+      "identifier": "commas.intro_phrase",
+      "category": "commas",
+      "group": "Introductory elements",
+      "name": "Introductory participial phrase",
+      "explanation": "A substantial introductory modifier can be separated from the main clause.",
+      "principle": "A substantial introductory modifier can be separated from the main clause.",
+      "conditions": [
+        "Require a parsed initial participial modifier of at least five tokens, followed by the main subject. Optional only.",
+        "Exact snapshot boundaries remain valid; category, rule and fiction filters allow this finding."
+      ],
+      "exceptions": [
+        "Brief phrases and many prepositional openings permit omission."
+      ],
+      "obligation": "conditional",
+      "default_enabled": false,
+      "default_severity": "warning",
+      "confidence_requirements": "Structural evidence plus lexical guards; uncalibrated qualitative classification only.",
+      "source_title": "The Blue Book of Grammar and Punctuation \u2014 Commas",
+      "source_url": "https://www.grammarbook.com/punctuation/commas.asp",
+      "source_section": "Rule 4a",
+      "source_verified": "2026-12-06",
+      "implementation_status": "partial",
+      "limitations": [
+        "Restricted patterns only; context and author intent can override syntax.",
+        "No claim of full source-rule coverage."
+      ]
+    },
+    {
+      "identifier": "commas.serial",
+      "category": "commas",
+      "group": "Lists",
+      "name": "Serial comma convention",
+      "explanation": "A final list separator may follow the selected manuscript convention.",
+      "principle": "A final list separator may follow the selected manuscript convention.",
+      "conditions": [
+        "Require noun coordination with an earlier comma. Apply only the selected convention and show as optional. No missing internal list separator inference.",
+        "Exact snapshot boundaries remain valid; category, rule and fiction filters allow this finding."
+      ],
+      "exceptions": [
+        "Either convention is accepted by default; complex grouped items need interpretation."
+      ],
+      "obligation": "stylistic",
+      "default_enabled": true,
+      "default_severity": "suggestion",
+      "confidence_requirements": "Structural evidence plus lexical guards; uncalibrated qualitative classification only.",
+      "source_title": "The Blue Book of Grammar and Punctuation \u2014 Commas",
+      "source_url": "https://www.grammarbook.com/punctuation/commas.asp",
+      "source_section": "Rule 1",
+      "source_verified": "2026-12-06",
+      "implementation_status": "partial",
+      "limitations": [
+        "Restricted patterns only; context and author intent can override syntax.",
+        "No claim of full source-rule coverage."
+      ]
+    },
+    {
+      "identifier": "commas.series",
+      "category": "commas",
+      "group": "Lists",
+      "name": "Missing list separators",
+      "explanation": "Three parallel items need boundaries that make their grouping clear.",
+      "principle": "Three parallel items need boundaries that make their grouping clear.",
+      "conditions": [
+        "Recognized restricted syntactic or lexical pattern",
+        "No conflicting punctuation or uncertain boundary"
+      ],
+      "exceptions": [
+        "Compound expressions and unmarked noun groups can be ambiguous."
+      ],
+      "obligation": "conditional",
+      "default_enabled": false,
+      "default_severity": "warning",
+      "confidence_requirements": "Structural evidence plus lexical guards; uncalibrated qualitative classification only.",
+      "source_title": "The Blue Book of Grammar and Punctuation \u2014 Commas",
+      "source_url": "https://www.grammarbook.com/punctuation/commas.asp",
+      "source_section": "Rule 1",
+      "source_verified": "2026-12-06",
+      "implementation_status": "deferred",
+      "limitations": [
+        "Restricted patterns only; context and author intent can override syntax.",
+        "No claim of full source-rule coverage."
+      ]
+    },
+    {
+      "identifier": "commas.adjectives",
+      "category": "commas",
+      "group": "Adjectives",
+      "name": "Coordinate adjectives",
+      "explanation": "Adjectives independently describing a noun may need a separator.",
+      "principle": "Adjectives independently describing a noun may need a separator.",
+      "conditions": [
+        "Recognized restricted syntactic or lexical pattern",
+        "No conflicting punctuation or uncertain boundary"
+      ],
+      "exceptions": [
+        "Cumulative modifiers have an ordered relationship."
+      ],
+      "obligation": "conditional",
+      "default_enabled": false,
+      "default_severity": "warning",
+      "confidence_requirements": "Structural evidence plus lexical guards; uncalibrated qualitative classification only.",
+      "source_title": "The Blue Book of Grammar and Punctuation \u2014 Commas",
+      "source_url": "https://www.grammarbook.com/punctuation/commas.asp",
+      "source_section": "Rule 2",
+      "source_verified": "2026-12-06",
+      "implementation_status": "deferred",
+      "limitations": [
+        "Restricted patterns only; context and author intent can override syntax.",
+        "No claim of full source-rule coverage."
+      ]
+    },
+    {
+      "identifier": "commas.supplement",
+      "category": "commas",
+      "group": "Nonessential information",
+      "name": "Closing supplementary comma",
+      "explanation": "An explicitly opened supplementary relative clause needs a closing boundary.",
+      "principle": "An explicitly opened supplementary relative clause needs a closing boundary.",
+      "conditions": [
+        "Require an existing opening comma, a parsed who/which relative clause and a later finite predicate. Supply only the closing comma.",
+        "Exact snapshot boundaries remain valid; category, rule and fiction filters allow this finding."
+      ],
+      "exceptions": [
+        "Essential relative clauses must retain their meaning."
+      ],
+      "obligation": "conditional",
+      "default_enabled": true,
+      "default_severity": "warning",
+      "confidence_requirements": "Structural evidence plus lexical guards; uncalibrated qualitative classification only.",
+      "source_title": "The Blue Book of Grammar and Punctuation \u2014 Commas",
+      "source_url": "https://www.grammarbook.com/punctuation/commas.asp",
+      "source_section": "Rule 5a",
+      "source_verified": "2026-12-06",
+      "implementation_status": "partial",
+      "limitations": [
+        "Restricted patterns only; context and author intent can override syntax.",
+        "No claim of full source-rule coverage."
+      ]
+    },
+    {
+      "identifier": "commas.appositive",
+      "category": "commas",
+      "group": "Appositives",
+      "name": "Supplementary appositives",
+      "explanation": "Supplementary noun descriptions are enclosed by paired boundaries.",
+      "principle": "Supplementary noun descriptions are enclosed by paired boundaries.",
+      "conditions": [
+        "Recognized restricted syntactic or lexical pattern",
+        "No conflicting punctuation or uncertain boundary"
+      ],
+      "exceptions": [
+        "Identification depends on author knowledge and context."
+      ],
+      "obligation": "conditional",
+      "default_enabled": false,
+      "default_severity": "warning",
+      "confidence_requirements": "Structural evidence plus lexical guards; uncalibrated qualitative classification only.",
+      "source_title": "The Blue Book of Grammar and Punctuation \u2014 Commas",
+      "source_url": "https://www.grammarbook.com/punctuation/commas.asp",
+      "source_section": "Rule 5b",
+      "source_verified": "2026-12-06",
+      "implementation_status": "deferred",
+      "limitations": [
+        "Restricted patterns only; context and author intent can override syntax.",
+        "No claim of full source-rule coverage."
+      ]
+    },
+    {
+      "identifier": "commas.address",
+      "category": "commas",
+      "group": "Direct address",
+      "name": "Direct address boundary",
+      "explanation": "A clearly addressed person is separated from the surrounding statement.",
+      "principle": "A clearly addressed person is separated from the surrounding statement.",
+      "conditions": [
+        "Suggest a terminal proper name attached as an adverbial to a subjectless imperative, or an explicit vocative dependency. Never infer address from capitalization alone.",
+        "Exact snapshot boundaries remain valid; category, rule and fiction filters allow this finding."
+      ],
+      "exceptions": [
+        "Names can instead be subjects, objects, or labels."
+      ],
+      "obligation": "conditional",
+      "default_enabled": false,
+      "default_severity": "warning",
+      "confidence_requirements": "Structural evidence plus lexical guards; uncalibrated qualitative classification only.",
+      "source_title": "The Blue Book of Grammar and Punctuation \u2014 Commas",
+      "source_url": "https://www.grammarbook.com/punctuation/commas.asp",
+      "source_section": "Rule 7",
+      "source_verified": "2026-12-06",
+      "implementation_status": "partial",
+      "limitations": [
+        "Restricted patterns only; context and author intent can override syntax.",
+        "No claim of full source-rule coverage."
+      ]
+    },
+    {
+      "identifier": "commas.response",
+      "category": "commas",
+      "group": "Interjections",
+      "name": "Introductory response word",
+      "explanation": "Separate an independent opening response from the statement that follows.",
+      "principle": "Separate an independent opening response from the statement that follows.",
+      "conditions": [
+        "Recognize a small set of opening response words followed by a personal pronoun. No standalone word or noun-determiner inference.",
+        "Exact snapshot boundaries remain valid; category, rule and fiction filters allow this finding."
+      ],
+      "exceptions": [
+        "No can determine a noun; well can describe an action; punctuation affects rhythm."
+      ],
+      "obligation": "conditional",
+      "default_enabled": true,
+      "default_severity": "warning",
+      "confidence_requirements": "Structural evidence plus lexical guards; uncalibrated qualitative classification only.",
+      "source_title": "The Blue Book of Grammar and Punctuation \u2014 Commas",
+      "source_url": "https://www.grammarbook.com/punctuation/commas.asp",
+      "source_section": "Rule 6a",
+      "source_verified": "2026-12-06",
+      "implementation_status": "partial",
+      "limitations": [
+        "Restricted patterns only; context and author intent can override syntax.",
+        "No claim of full source-rule coverage."
+      ]
+    },
+    {
+      "identifier": "commas.transition",
+      "category": "commas",
+      "group": "Introductory elements",
+      "name": "Introductory transition",
+      "explanation": "Separate a clear sentence transition from the following statement.",
+      "principle": "Separate a clear sentence transition from the following statement.",
+      "conditions": [
+        "Recognize a small set of initial transitions followed by a pronoun or article. Suppress degree however.",
+        "Exact snapshot boundaries remain valid; category, rule and fiction filters allow this finding."
+      ],
+      "exceptions": [
+        "However can introduce a degree construction."
+      ],
+      "obligation": "conditional",
+      "default_enabled": true,
+      "default_severity": "warning",
+      "confidence_requirements": "Structural evidence plus lexical guards; uncalibrated qualitative classification only.",
+      "source_title": "The Blue Book of Grammar and Punctuation \u2014 Commas",
+      "source_url": "https://www.grammarbook.com/punctuation/commas.asp",
+      "source_section": "Rule 6b",
+      "source_verified": "2026-12-06",
+      "implementation_status": "partial",
+      "limitations": [
+        "Restricted patterns only; context and author intent can override syntax.",
+        "No claim of full source-rule coverage."
+      ]
+    },
+    {
+      "identifier": "commas.tag_before",
+      "category": "commas",
+      "group": "Dialogue commas",
+      "name": "Quotation before speech attribution",
+      "explanation": "A declarative quotation preceding an attribution takes a comma inside its closing quotation mark.",
+      "principle": "A declarative quotation preceding an attribution takes a comma inside its closing quotation mark.",
+      "conditions": [
+        "Recognize matched straight/curly quotation plus a restricted pronoun/name and speech verb. Insert or replace a final period with a comma; preserve question, exclamation, dash and ellipsis endings.",
+        "Exact snapshot boundaries remain valid; category, rule and fiction filters allow this finding."
+      ],
+      "exceptions": [
+        "Questions and exclamations retain their marks; action beats form separate statements."
+      ],
+      "obligation": "conditional",
+      "default_enabled": true,
+      "default_severity": "warning",
+      "confidence_requirements": "Structural evidence plus lexical guards; uncalibrated qualitative classification only.",
+      "source_title": "The Blue Book of Grammar and Punctuation \u2014 Commas",
+      "source_url": "https://www.grammarbook.com/punctuation/commas.asp",
+      "source_section": "Rule 12b",
+      "source_verified": "2026-12-06",
+      "implementation_status": "partial",
+      "limitations": [
+        "Restricted patterns only; context and author intent can override syntax.",
+        "No claim of full source-rule coverage."
+      ]
+    },
+    {
+      "identifier": "commas.tag_after",
+      "category": "commas",
+      "group": "Dialogue commas",
+      "name": "Speech attribution before quotation",
+      "explanation": "A speech attribution introducing a multiword direct quotation takes a comma.",
+      "principle": "A speech attribution introducing a multiword direct quotation takes a comma.",
+      "conditions": [
+        "Recognize a restricted subject and speech verb immediately introducing a matched quotation of at least two words.",
+        "Exact snapshot boundaries remain valid; category, rule and fiction filters allow this finding."
+      ],
+      "exceptions": [
+        "One-word quotations permit omission; embedded quotations and titles differ."
+      ],
+      "obligation": "conditional",
+      "default_enabled": true,
+      "default_severity": "warning",
+      "confidence_requirements": "Structural evidence plus lexical guards; uncalibrated qualitative classification only.",
+      "source_title": "The Blue Book of Grammar and Punctuation \u2014 Commas",
+      "source_url": "https://www.grammarbook.com/punctuation/commas.asp",
+      "source_section": "Rule 12a",
+      "source_verified": "2026-12-06",
+      "implementation_status": "partial",
+      "limitations": [
+        "Restricted patterns only; context and author intent can override syntax.",
+        "No claim of full source-rule coverage."
+      ]
+    },
+    {
+      "identifier": "commas.subject",
+      "category": "commas",
+      "group": "Unnecessary commas",
+      "name": "Comma between simple subject and predicate",
+      "explanation": "Keep a simple subject directly attached to its predicate unless an intervening construction needs boundaries.",
+      "principle": "Keep a simple subject directly attached to its predicate unless an intervening construction needs boundaries.",
+      "conditions": [
+        "A parsed simple or possessive subject is immediately separated from its finite predicate or auxiliary.",
+        "No intervening relative, appositive, parenthetical or other supplementary expression."
+      ],
+      "exceptions": [
+        "Parentheticals, supplements and deliberate pauses can justify punctuation."
+      ],
+      "obligation": "conditional",
+      "default_enabled": true,
+      "default_severity": "warning",
+      "confidence_requirements": "Structural evidence plus lexical guards; uncalibrated qualitative classification only.",
+      "source_title": "HyperGrammar 2 \u2014 The comma (supplementary reference)",
+      "source_url": "https://our-languages.canada.ca/en/hypergrammar-2/the-comma",
+      "source_section": "Superfluous Commas, item 1",
+      "source_verified": "2026-12-06",
+      "implementation_status": "partial",
+      "limitations": [
+        "Restricted patterns only; context and author intent can override syntax.",
+        "No claim of full source-rule coverage."
+      ]
+    },
+    {
+      "identifier": "commas.date",
+      "category": "commas",
+      "group": "Other comma rules",
+      "name": "Month-day-year boundaries",
+      "explanation": "Separate the year in a full month-day-year date and close it within a continuing sentence.",
+      "principle": "Separate the year in a full month-day-year date and close it within a continuing sentence.",
+      "conditions": [
+        "Recognize spelled-out English month, day digits and four-digit year. Add missing year boundaries in one transaction when lowercase prose follows.",
+        "Exact snapshot boundaries remain valid; category, rule and fiction filters allow this finding."
+      ],
+      "exceptions": [
+        "Month-year and day-month-year dates follow different conventions."
+      ],
+      "obligation": "conditional",
+      "default_enabled": true,
+      "default_severity": "warning",
+      "confidence_requirements": "Structural evidence plus lexical guards; uncalibrated qualitative classification only.",
+      "source_title": "The Blue Book of Grammar and Punctuation \u2014 Commas",
+      "source_url": "https://www.grammarbook.com/punctuation/commas.asp",
+      "source_section": "Rule 8",
+      "source_verified": "2026-12-06",
+      "implementation_status": "partial",
+      "limitations": [
+        "Restricted patterns only; context and author intent can override syntax.",
+        "No claim of full source-rule coverage."
+      ]
+    },
+    {
+      "identifier": "commas.suffix",
+      "category": "commas",
+      "group": "Other comma rules",
+      "name": "Closing name-suffix comma",
+      "explanation": "When a name suffix has an opening comma, close it before the statement continues.",
+      "principle": "When a name suffix has an opening comma, close it before the statement continues.",
+      "conditions": [
+        "Require an opening comma before Jr./Sr., then a short allowlist of continuing predicates. Add the closing comma.",
+        "Exact snapshot boundaries remain valid; category, rule and fiction filters allow this finding."
+      ],
+      "exceptions": [
+        "A name with no comma before Jr. or Sr. is acceptable."
+      ],
+      "obligation": "conditional",
+      "default_enabled": true,
+      "default_severity": "warning",
+      "confidence_requirements": "Structural evidence plus lexical guards; uncalibrated qualitative classification only.",
+      "source_title": "The Blue Book of Grammar and Punctuation \u2014 Commas",
+      "source_url": "https://www.grammarbook.com/punctuation/commas.asp",
+      "source_section": "Rule 10",
+      "source_verified": "2026-12-06",
+      "implementation_status": "partial",
+      "limitations": [
+        "Restricted patterns only; context and author intent can override syntax.",
+        "No claim of full source-rule coverage."
+      ]
+    },
+    {
+      "identifier": "commas.geography",
+      "category": "commas",
+      "group": "Other comma rules",
+      "name": "City and state boundaries",
+      "explanation": "Geographical names may require paired separation.",
+      "principle": "Geographical names may require paired separation.",
+      "conditions": [
+        "Recognized restricted syntactic or lexical pattern",
+        "No conflicting punctuation or uncertain boundary"
+      ],
+      "exceptions": [
+        "Reliable geographic identification requires a location lexicon."
+      ],
+      "obligation": "conditional",
+      "default_enabled": false,
+      "default_severity": "warning",
+      "confidence_requirements": "Structural evidence plus lexical guards; uncalibrated qualitative classification only.",
+      "source_title": "The Blue Book of Grammar and Punctuation \u2014 Commas",
+      "source_url": "https://www.grammarbook.com/punctuation/commas.asp",
+      "source_section": "Rule 9",
+      "source_verified": "2026-12-06",
+      "implementation_status": "deferred",
+      "limitations": [
+        "Restricted patterns only; context and author intent can override syntax.",
+        "No claim of full source-rule coverage."
+      ]
+    },
+    {
+      "identifier": "commas.degree",
+      "category": "commas",
+      "group": "Other comma rules",
+      "name": "Degrees following names",
+      "explanation": "Separate a following professional degree from surrounding prose.",
+      "principle": "Separate a following professional degree from surrounding prose.",
+      "conditions": [
+        "Recognized restricted syntactic or lexical pattern",
+        "No conflicting punctuation or uncertain boundary"
+      ],
+      "exceptions": [
+        "Abbreviations and titles need reliable name recognition."
+      ],
+      "obligation": "conditional",
+      "default_enabled": false,
+      "default_severity": "warning",
+      "confidence_requirements": "Structural evidence plus lexical guards; uncalibrated qualitative classification only.",
+      "source_title": "The Blue Book of Grammar and Punctuation \u2014 Commas",
+      "source_url": "https://www.grammarbook.com/punctuation/commas.asp",
+      "source_section": "Rule 11",
+      "source_verified": "2026-12-06",
+      "implementation_status": "deferred",
+      "limitations": [
+        "Restricted patterns only; context and author intent can override syntax.",
+        "No claim of full source-rule coverage."
+      ]
+    },
+    {
+      "identifier": "commas.contrast",
+      "category": "commas",
+      "group": "Other comma rules",
+      "name": "Contrasting expressions",
+      "explanation": "A supplementary contrast may need a separating boundary.",
+      "principle": "A supplementary contrast may need a separating boundary.",
+      "conditions": [
+        "Recognized restricted syntactic or lexical pattern",
+        "No conflicting punctuation or uncertain boundary"
+      ],
+      "exceptions": [
+        "Ordinary negation and connected predicates are different constructions."
+      ],
+      "obligation": "conditional",
+      "default_enabled": false,
+      "default_severity": "warning",
+      "confidence_requirements": "Structural evidence plus lexical guards; uncalibrated qualitative classification only.",
+      "source_title": "The Blue Book of Grammar and Punctuation \u2014 Commas",
+      "source_url": "https://www.grammarbook.com/punctuation/commas.asp",
+      "source_section": "Rule 14",
+      "source_verified": "2026-12-06",
+      "implementation_status": "deferred",
+      "limitations": [
+        "Restricted patterns only; context and author intent can override syntax.",
+        "No claim of full source-rule coverage."
+      ]
+    },
+    {
+      "identifier": "commas.tag_question",
+      "category": "commas",
+      "group": "Other comma rules",
+      "name": "Statement followed by tag question",
+      "explanation": "Separate a statement from its appended confirmation question.",
+      "principle": "Separate a statement from its appended confirmation question.",
+      "conditions": [
+        "Recognize a contracted negative auxiliary plus pronoun and question mark. Probable only, disabled by default.",
+        "Exact snapshot boundaries remain valid; category, rule and fiction filters allow this finding."
+      ],
+      "exceptions": [
+        "Embedded questions and elliptical dialogue can be ambiguous."
+      ],
+      "obligation": "conditional",
+      "default_enabled": false,
+      "default_severity": "warning",
+      "confidence_requirements": "Structural evidence plus lexical guards; uncalibrated qualitative classification only.",
+      "source_title": "The Blue Book of Grammar and Punctuation \u2014 Commas",
+      "source_url": "https://www.grammarbook.com/punctuation/commas.asp",
+      "source_section": "Rule 13",
+      "source_verified": "2026-12-06",
+      "implementation_status": "partial",
+      "limitations": [
+        "Restricted patterns only; context and author intent can override syntax.",
+        "No claim of full source-rule coverage."
+      ]
+    },
+    {
+      "identifier": "commas.because",
+      "category": "commas",
+      "group": "Other comma rules",
+      "name": "Meaning-sensitive because clauses",
+      "explanation": "A comma can clarify the scope of a reason.",
+      "principle": "A comma can clarify the scope of a reason.",
+      "conditions": [
+        "Recognized restricted syntactic or lexical pattern",
+        "No conflicting punctuation or uncertain boundary"
+      ],
+      "exceptions": [
+        "Syntax does not resolve intended negation or motivation."
+      ],
+      "obligation": "conditional",
+      "default_enabled": false,
+      "default_severity": "warning",
+      "confidence_requirements": "Structural evidence plus lexical guards; uncalibrated qualitative classification only.",
+      "source_title": "The Blue Book of Grammar and Punctuation \u2014 Commas",
+      "source_url": "https://www.grammarbook.com/punctuation/commas.asp",
+      "source_section": "Rule 3d",
+      "source_verified": "2026-12-06",
+      "implementation_status": "deferred",
+      "limitations": [
+        "Restricted patterns only; context and author intent can override syntax.",
+        "No claim of full source-rule coverage."
+      ]
+    },
+    {
+      "identifier": "commas.too",
+      "category": "commas",
+      "group": "Other comma rules",
+      "name": "Supplementary too",
+      "explanation": "Midstatement too can be set off as a supplement.",
+      "principle": "Midstatement too can be set off as a supplement.",
+      "conditions": [
+        "Recognized restricted syntactic or lexical pattern",
+        "No conflicting punctuation or uncertain boundary"
+      ],
+      "exceptions": [
+        "Sentence-final too generally needs no comma."
+      ],
+      "obligation": "stylistic",
+      "default_enabled": false,
+      "default_severity": "suggestion",
+      "confidence_requirements": "Structural evidence plus lexical guards; uncalibrated qualitative classification only.",
+      "source_title": "The Blue Book of Grammar and Punctuation \u2014 Commas",
+      "source_url": "https://www.grammarbook.com/punctuation/commas.asp",
+      "source_section": "Rule 6c",
+      "source_verified": "2026-12-06",
+      "implementation_status": "deferred",
+      "limitations": [
+        "Restricted patterns only; context and author intent can override syntax.",
+        "No claim of full source-rule coverage."
+      ]
+    },
+    {
+      "identifier": "commas.examples",
+      "category": "commas",
+      "group": "Other comma rules",
+      "name": "Terms introducing examples",
+      "explanation": "Terms introducing a series can need surrounding boundaries.",
+      "principle": "Terms introducing a series can need surrounding boundaries.",
+      "conditions": [
+        "Recognized restricted syntactic or lexical pattern",
+        "No conflicting punctuation or uncertain boundary"
+      ],
+      "exceptions": [
+        "Including is often integrated rather than supplementary."
+      ],
+      "obligation": "conditional",
+      "default_enabled": false,
+      "default_severity": "warning",
+      "confidence_requirements": "Structural evidence plus lexical guards; uncalibrated qualitative classification only.",
+      "source_title": "The Blue Book of Grammar and Punctuation \u2014 Commas",
+      "source_url": "https://www.grammarbook.com/punctuation/commas.asp",
+      "source_section": "Rule 15a",
+      "source_verified": "2026-12-06",
+      "implementation_status": "deferred",
+      "limitations": [
+        "Restricted patterns only; context and author intent can override syntax.",
+        "No claim of full source-rule coverage."
+      ]
+    },
+    {
+      "identifier": "commas.etc",
+      "category": "commas",
+      "group": "Other comma rules",
+      "name": "Et cetera boundaries",
+      "explanation": "An abbreviated list continuation takes a preceding and sometimes following boundary.",
+      "principle": "An abbreviated list continuation takes a preceding and sometimes following boundary.",
+      "conditions": [
+        "Recognized restricted syntactic or lexical pattern",
+        "No conflicting punctuation or uncertain boundary"
+      ],
+      "exceptions": [
+        "Sentence boundaries and abbreviation parsing need special handling."
+      ],
+      "obligation": "conditional",
+      "default_enabled": false,
+      "default_severity": "warning",
+      "confidence_requirements": "Structural evidence plus lexical guards; uncalibrated qualitative classification only.",
+      "source_title": "The Blue Book of Grammar and Punctuation \u2014 Commas",
+      "source_url": "https://www.grammarbook.com/punctuation/commas.asp",
+      "source_section": "Rule 15b",
+      "source_verified": "2026-12-06",
+      "implementation_status": "deferred",
+      "limitations": [
+        "Restricted patterns only; context and author intent can override syntax.",
+        "No claim of full source-rule coverage."
+      ]
+    },
+    {
+      "identifier": "commas.verb_object",
+      "category": "commas",
+      "group": "Unnecessary commas",
+      "name": "Comma between verb and object",
+      "explanation": "Keep a verb connected to its directly following object or subject complement.",
+      "principle": "Keep a verb connected to its directly following object or subject complement.",
+      "conditions": [
+        "Direct dependency and adjacent phrase boundary agree; no intervening supplementary material."
+      ],
+      "exceptions": [
+        "Parenthetical interruptions, appositives, coordinate adjectives and direct quotation boundaries are preserved."
+      ],
+      "obligation": "conditional",
+      "default_enabled": true,
+      "default_severity": "warning",
+      "confidence_requirements": "Structural evidence plus lexical guards; uncalibrated qualitative classification only.",
+      "source_title": "HyperGrammar 2 \u2014 The comma (supplementary reference)",
+      "source_url": "https://our-languages.canada.ca/en/hypergrammar-2/the-comma",
+      "source_section": "Superfluous Commas, item 2",
+      "source_verified": "2026-12-06",
+      "implementation_status": "partial",
+      "limitations": [
+        "Restricted direct dependency patterns; malformed prose can still confuse parsing."
+      ]
+    },
+    {
+      "identifier": "commas.preposition_object",
+      "category": "commas",
+      "group": "Unnecessary commas",
+      "name": "Comma between preposition and object",
+      "explanation": "Keep a preposition connected to its directly following object phrase.",
+      "principle": "Keep a preposition connected to its directly following object phrase.",
+      "conditions": [
+        "Direct dependency and adjacent phrase boundary agree; no intervening supplementary material."
+      ],
+      "exceptions": [
+        "Parenthetical interruptions, appositives, coordinate adjectives and direct quotation boundaries are preserved."
+      ],
+      "obligation": "conditional",
+      "default_enabled": true,
+      "default_severity": "warning",
+      "confidence_requirements": "Structural evidence plus lexical guards; uncalibrated qualitative classification only.",
+      "source_title": "HyperGrammar 2 \u2014 The comma (supplementary reference)",
+      "source_url": "https://our-languages.canada.ca/en/hypergrammar-2/the-comma",
+      "source_section": "Superfluous Commas, item 2",
+      "source_verified": "2026-12-06",
+      "implementation_status": "partial",
+      "limitations": [
+        "Restricted direct dependency patterns; malformed prose can still confuse parsing."
+      ]
+    },
+    {
+      "identifier": "commas.modifier",
+      "category": "commas",
+      "group": "Unnecessary commas",
+      "name": "Comma between adjective and noun",
+      "explanation": "Keep a descriptive adjective connected to the noun it directly modifies.",
+      "principle": "Keep a descriptive adjective connected to the noun it directly modifies.",
+      "conditions": [
+        "Direct dependency and adjacent phrase boundary agree; no intervening supplementary material."
+      ],
+      "exceptions": [
+        "Parenthetical interruptions, appositives, coordinate adjectives and direct quotation boundaries are preserved."
+      ],
+      "obligation": "conditional",
+      "default_enabled": true,
+      "default_severity": "warning",
+      "confidence_requirements": "Structural evidence plus lexical guards; uncalibrated qualitative classification only.",
+      "source_title": "Soka University of America \u2014 Fixing Errors and Commas (supplementary reference)",
+      "source_url": "https://www.soka.edu/writing-center/fixing-errors-commas",
+      "source_section": "Unnecessary Commas",
+      "source_verified": "2026-12-06",
+      "implementation_status": "partial",
+      "limitations": [
+        "Restricted direct dependency patterns; malformed prose can still confuse parsing."
+      ]
+    }
+  ]
+}

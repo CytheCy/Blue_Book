@@ -1,0 +1,512 @@
+{
+  "version": 1,
+  "license": "CC0-1.0",
+  "annotation": "Author-created expected rule labels, frozen before first execution. No independent human adjudication.",
+  "cases": [
+    {
+      "id": "h001",
+      "text": "The courier carried a parcel across the bridge and the old watchman followed her through the rain.",
+      "expected": [
+        "commas.compound"
+      ],
+      "mode": "narration"
+    },
+    {
+      "id": "h002",
+      "text": "Although we knew the route we lost our way.",
+      "expected": [
+        "commas.intro_clause"
+      ],
+      "mode": "narration"
+    },
+    {
+      "id": "h003",
+      "text": "While I was sleeping she repaired the radio.",
+      "expected": [
+        "commas.intro_clause"
+      ],
+      "mode": "narration"
+    },
+    {
+      "id": "h004",
+      "text": "The singer was exhausted, her voice was hoarse.",
+      "expected": [
+        "commas.splice"
+      ],
+      "mode": "narration"
+    },
+    {
+      "id": "h005",
+      "text": "The bridge was narrow, the river was deep.",
+      "expected": [
+        "commas.splice"
+      ],
+      "mode": "narration"
+    },
+    {
+      "id": "h006",
+      "text": "Staring at the empty platform he counted the hours.",
+      "expected": [
+        "commas.intro_phrase"
+      ],
+      "mode": "narration"
+    },
+    {
+      "id": "h007",
+      "text": "The engine, which had failed started.",
+      "expected": [
+        "commas.supplement"
+      ],
+      "mode": "narration"
+    },
+    {
+      "id": "h008",
+      "text": "She packed bread, cheese and apples.",
+      "expected": [
+        "commas.serial"
+      ],
+      "mode": "narration"
+    },
+    {
+      "id": "h009",
+      "text": "He bought rope, candles and matches.",
+      "expected": [
+        "commas.serial"
+      ],
+      "mode": "narration"
+    },
+    {
+      "id": "h010",
+      "text": "Come here Selene.",
+      "expected": [
+        "commas.address"
+      ],
+      "mode": "dialogue"
+    },
+    {
+      "id": "h011",
+      "text": "Yes we found the missing prism.",
+      "expected": [
+        "commas.response"
+      ],
+      "mode": "dialogue"
+    },
+    {
+      "id": "h012",
+      "text": "No they cannot enter the vault.",
+      "expected": [
+        "commas.response"
+      ],
+      "mode": "dialogue"
+    },
+    {
+      "id": "h013",
+      "text": "Well I never expected a welcome.",
+      "expected": [
+        "commas.response"
+      ],
+      "mode": "dialogue"
+    },
+    {
+      "id": "h014",
+      "text": "Meanwhile the snow covered their tracks.",
+      "expected": [
+        "commas.transition"
+      ],
+      "mode": "narration"
+    },
+    {
+      "id": "h015",
+      "text": "Nevertheless she kept her promise.",
+      "expected": [
+        "commas.transition"
+      ],
+      "mode": "narration"
+    },
+    {
+      "id": "h016",
+      "text": "\u201cThe storm is passing\u201d he said.",
+      "expected": [
+        "commas.tag_before"
+      ],
+      "mode": "dialogue"
+    },
+    {
+      "id": "h017",
+      "text": "\"We have enough fuel.\" they replied.",
+      "expected": [
+        "commas.tag_before"
+      ],
+      "mode": "dialogue"
+    },
+    {
+      "id": "h018",
+      "text": "\u201cGo\u201d she whispered.",
+      "expected": [
+        "commas.tag_before"
+      ],
+      "mode": "dialogue"
+    },
+    {
+      "id": "h019",
+      "text": "He asked \u201cCan we trust the ferryman?\u201d",
+      "expected": [
+        "commas.tag_after"
+      ],
+      "mode": "dialogue"
+    },
+    {
+      "id": "h020",
+      "text": "Selene said \"The map is wrong.\"",
+      "expected": [
+        "commas.tag_after"
+      ],
+      "mode": "dialogue"
+    },
+    {
+      "id": "h021",
+      "text": "The captain, waited by the window.",
+      "expected": [
+        "commas.subject"
+      ],
+      "mode": "narration"
+    },
+    {
+      "id": "h022",
+      "text": "On October 24 2091 we returned.",
+      "expected": [
+        "commas.date"
+      ],
+      "mode": "narration"
+    },
+    {
+      "id": "h023",
+      "text": "The September 3, 2088 voyage was canceled.",
+      "expected": [
+        "commas.date"
+      ],
+      "mode": "narration"
+    },
+    {
+      "id": "h024",
+      "text": "February 8 2177 was the final day.",
+      "expected": [
+        "commas.date"
+      ],
+      "mode": "narration"
+    },
+    {
+      "id": "h025",
+      "text": "Orin Hale, Sr. was waiting.",
+      "expected": [
+        "commas.suffix"
+      ],
+      "mode": "narration"
+    },
+    {
+      "id": "h026",
+      "text": "She can see us can\u2019t she?",
+      "expected": [
+        "commas.tag_question"
+      ],
+      "mode": "dialogue"
+    },
+    {
+      "id": "h027",
+      "text": "The door opened and closed.",
+      "expected": [],
+      "mode": "narration"
+    },
+    {
+      "id": "h028",
+      "text": "I sang and she danced.",
+      "expected": [],
+      "mode": "narration"
+    },
+    {
+      "id": "h029",
+      "text": "She touched the wall and listened.",
+      "expected": [],
+      "mode": "narration"
+    },
+    {
+      "id": "h030",
+      "text": "They stayed because the river flooded.",
+      "expected": [],
+      "mode": "narration"
+    },
+    {
+      "id": "h031",
+      "text": "The metal that glowed was dangerous.",
+      "expected": [],
+      "mode": "narration"
+    },
+    {
+      "id": "h032",
+      "text": "The ship which carried the medicine returned.",
+      "expected": [],
+      "mode": "narration"
+    },
+    {
+      "id": "h033",
+      "text": "The scout, who knew the mountain, guided them.",
+      "expected": [],
+      "mode": "narration"
+    },
+    {
+      "id": "h034",
+      "text": "Her friend Selene was waiting.",
+      "expected": [],
+      "mode": "narration"
+    },
+    {
+      "id": "h035",
+      "text": "Captain Orin Hale was waiting.",
+      "expected": [],
+      "mode": "narration"
+    },
+    {
+      "id": "h036",
+      "text": "Three tiny bronze bells rang.",
+      "expected": [],
+      "mode": "narration"
+    },
+    {
+      "id": "h037",
+      "text": "A cold blue light filled the chamber.",
+      "expected": [],
+      "mode": "narration"
+    },
+    {
+      "id": "h038",
+      "text": "Into the still water she gazed.",
+      "expected": [],
+      "mode": "narration"
+    },
+    {
+      "id": "h039",
+      "text": "After sunset we waited.",
+      "expected": [],
+      "mode": "narration"
+    },
+    {
+      "id": "h040",
+      "text": "In the house beyond the dark pine forest she slept.",
+      "expected": [],
+      "mode": "narration"
+    },
+    {
+      "id": "h041",
+      "text": "No stars tonight.",
+      "expected": [],
+      "mode": "dialogue"
+    },
+    {
+      "id": "h042",
+      "text": "Well chosen, captain.",
+      "expected": [],
+      "mode": "dialogue"
+    },
+    {
+      "id": "h043",
+      "text": "Oh, I remember.",
+      "expected": [],
+      "mode": "dialogue"
+    },
+    {
+      "id": "h044",
+      "text": "\u201cWho goes there?\u201d he asked.",
+      "expected": [],
+      "mode": "dialogue"
+    },
+    {
+      "id": "h045",
+      "text": "\u201cLeave!\u201d she shouted.",
+      "expected": [],
+      "mode": "dialogue"
+    },
+    {
+      "id": "h046",
+      "text": "\u201cThe moon is gone.\u201d He closed the curtain.",
+      "expected": [],
+      "mode": "dialogue"
+    },
+    {
+      "id": "h047",
+      "text": "He said \"Wait.\"",
+      "expected": [],
+      "mode": "dialogue"
+    },
+    {
+      "id": "h048",
+      "text": "She wondered whether \"enough\" meant three or four.",
+      "expected": [],
+      "mode": "narration"
+    },
+    {
+      "id": "h049",
+      "text": "\u201cI don't\u2014\u201d",
+      "expected": [],
+      "mode": "dialogue"
+    },
+    {
+      "id": "h050",
+      "text": "A shiver. A whisper. Gone.",
+      "expected": [],
+      "mode": "narration"
+    },
+    {
+      "id": "h051",
+      "text": "\u201cMe? Ain\u2019t seen him.\u201d",
+      "expected": [],
+      "mode": "dialogue"
+    },
+    {
+      "id": "h052",
+      "text": "He called her Selene.",
+      "expected": [],
+      "mode": "narration"
+    },
+    {
+      "id": "h053",
+      "text": "Selene brought the tools.",
+      "expected": [],
+      "mode": "narration"
+    },
+    {
+      "id": "h054",
+      "text": "Hale Jr. was waiting.",
+      "expected": [],
+      "mode": "narration"
+    },
+    {
+      "id": "h055",
+      "text": "Orin Hale, Jr., had returned.",
+      "expected": [],
+      "mode": "narration"
+    },
+    {
+      "id": "h056",
+      "text": "In October 2091 the ship returned.",
+      "expected": [],
+      "mode": "narration"
+    },
+    {
+      "id": "h057",
+      "text": "On 24 October 2091 the ship returned.",
+      "expected": [],
+      "mode": "narration"
+    },
+    {
+      "id": "h058",
+      "text": "On October 24, 2091, the ship returned.",
+      "expected": [],
+      "mode": "narration"
+    },
+    {
+      "id": "h059",
+      "text": "She bought apples, pears, and plums.",
+      "expected": [],
+      "mode": "narration"
+    },
+    {
+      "id": "h060",
+      "text": "She bought salt and pepper and bread.",
+      "expected": [],
+      "mode": "narration"
+    },
+    {
+      "id": "h061",
+      "text": "She waited, listening to the wind.",
+      "expected": [],
+      "mode": "narration"
+    },
+    {
+      "id": "h062",
+      "text": "The voice was low, almost inaudible.",
+      "expected": [],
+      "mode": "narration"
+    },
+    {
+      "id": "h063",
+      "text": "The sentinel stood motionless; the children passed.",
+      "expected": [],
+      "mode": "narration"
+    },
+    {
+      "id": "h064",
+      "text": "\u201cI know, I know,\u201d she murmured.",
+      "expected": [],
+      "mode": "dialogue"
+    },
+    {
+      "id": "h065",
+      "text": "A zyralon coiled around Xyrr\u2019s wrist.",
+      "expected": [],
+      "mode": "narration"
+    },
+    {
+      "id": "h066",
+      "text": "\u201cThe zyralon\u2019s hungry\u2026\u201d",
+      "expected": [],
+      "mode": "dialogue"
+    },
+    {
+      "id": "h067",
+      "text": "The pale light, not the noise, woke him.",
+      "expected": [],
+      "mode": "narration"
+    },
+    {
+      "id": "h068",
+      "text": "She, too, wanted answers.",
+      "expected": [],
+      "mode": "narration"
+    },
+    {
+      "id": "h069",
+      "text": "However far we walked, the lights stayed distant.",
+      "expected": [],
+      "mode": "narration"
+    },
+    {
+      "id": "h070",
+      "text": "\u201cYes, we can.\u201d",
+      "expected": [],
+      "mode": "dialogue"
+    },
+    {
+      "id": "h071",
+      "text": "\u201cAre you ready?\u201d Selene asked.",
+      "expected": [],
+      "mode": "dialogue"
+    },
+    {
+      "id": "h072",
+      "text": "He read the chapter titled \"The Empty Shore.\"",
+      "expected": [],
+      "mode": "narration"
+    },
+    {
+      "id": "h073",
+      "text": "When the rain stopped, he opened the shutters.",
+      "expected": [],
+      "mode": "narration"
+    },
+    {
+      "id": "h074",
+      "text": "The ship hummed, and the crew prepared for landing.",
+      "expected": [],
+      "mode": "narration"
+    },
+    {
+      "id": "h075",
+      "text": "Yes we arrived on November 6 2182.",
+      "expected": [
+        "commas.response",
+        "commas.date"
+      ],
+      "mode": "dialogue"
+    }
+  ]
+}

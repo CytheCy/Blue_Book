@@ -1,0 +1,1189 @@
+{
+  "version": 1,
+  "rules": [
+    {
+      "identifier": "dialogue.tag_punctuation",
+      "category": "dialogue",
+      "subcategory": "Dialogue tags",
+      "group": "Dialogue tags",
+      "name": "Comma before a following speech tag",
+      "explanation": "A following speech attribution connects to the quotation with a comma rather than a period.",
+      "conditions": [
+        "Restricted local syntactic or explicit configured pattern; see fiction.py."
+      ],
+      "exceptions": [
+        "Non-prose excluded; ambiguous semantics are not resolved."
+      ],
+      "classification": "definite",
+      "default_enabled": true,
+      "default_severity": "warning",
+      "confidence_requirements": "Explicit local evidence; observations do not assert prose quality.",
+      "source_type": "verified convention",
+      "source_url": "https://www.grammarbook.com/punctuation/quotes.asp",
+      "source_title": "Quotation and dialogue conventions",
+      "source_section": "Dialogue tags",
+      "source_verified": "2026-12-06",
+      "implementation_status": "partial",
+      "limitations": [
+        "Local patterns only; semantic interpretation deferred."
+      ],
+      "applicable_regions": [
+        "narration",
+        "dialogue",
+        "quoted"
+      ]
+    },
+    {
+      "identifier": "dialogue.tag_capitalization",
+      "category": "dialogue",
+      "subcategory": "Dialogue capitalization",
+      "group": "Dialogue capitalization",
+      "name": "Lowercase pronoun in a speech tag",
+      "explanation": "A pronoun in a continuing speech attribution stays lowercase after a question, exclamation or comma.",
+      "conditions": [
+        "Restricted local syntactic or explicit configured pattern; see fiction.py."
+      ],
+      "exceptions": [
+        "Non-prose excluded; ambiguous semantics are not resolved."
+      ],
+      "classification": "definite",
+      "default_enabled": true,
+      "default_severity": "warning",
+      "confidence_requirements": "Explicit local evidence; observations do not assert prose quality.",
+      "source_type": "verified convention",
+      "source_url": "https://jenniadlima.naiwe.org/dialogue-and-action-tags/",
+      "source_title": "Quotation and dialogue conventions",
+      "source_section": "Dialogue capitalization",
+      "source_verified": "2026-12-06",
+      "implementation_status": "partial",
+      "limitations": [
+        "Local patterns only; semantic interpretation deferred."
+      ],
+      "applicable_regions": [
+        "narration",
+        "dialogue",
+        "quoted"
+      ]
+    },
+    {
+      "identifier": "dialogue.beat_punctuation",
+      "category": "dialogue",
+      "subcategory": "Action beats",
+      "group": "Action beats",
+      "name": "Separate an independent action beat",
+      "explanation": "An independent physical action is a separate sentence, not a speech attribution.",
+      "conditions": [
+        "Restricted local syntactic or explicit configured pattern; see fiction.py."
+      ],
+      "exceptions": [
+        "Non-prose excluded; ambiguous semantics are not resolved."
+      ],
+      "classification": "definite",
+      "default_enabled": true,
+      "default_severity": "warning",
+      "confidence_requirements": "Explicit local evidence; observations do not assert prose quality.",
+      "source_type": "verified convention",
+      "source_url": "https://jenniadlima.naiwe.org/dialogue-and-action-tags/",
+      "source_title": "Quotation and dialogue conventions",
+      "source_section": "Action beats",
+      "source_verified": "2026-12-06",
+      "implementation_status": "partial",
+      "limitations": [
+        "Local patterns only; semantic interpretation deferred."
+      ],
+      "applicable_regions": [
+        "narration",
+        "dialogue",
+        "quoted"
+      ]
+    },
+    {
+      "identifier": "dialogue.beat_capitalization",
+      "category": "dialogue",
+      "subcategory": "Action beats",
+      "group": "Action beats",
+      "name": "Capitalize an independent action beat",
+      "explanation": "A new action sentence begins with a capital letter.",
+      "conditions": [
+        "Restricted local syntactic or explicit configured pattern; see fiction.py."
+      ],
+      "exceptions": [
+        "Non-prose excluded; ambiguous semantics are not resolved."
+      ],
+      "classification": "definite",
+      "default_enabled": true,
+      "default_severity": "warning",
+      "confidence_requirements": "Explicit local evidence; observations do not assert prose quality.",
+      "source_type": "verified convention",
+      "source_url": "https://jenniadlima.naiwe.org/dialogue-and-action-tags/",
+      "source_title": "Quotation and dialogue conventions",
+      "source_section": "Action beats",
+      "source_verified": "2026-12-06",
+      "implementation_status": "partial",
+      "limitations": [
+        "Local patterns only; semantic interpretation deferred."
+      ],
+      "applicable_regions": [
+        "narration",
+        "dialogue",
+        "quoted"
+      ]
+    },
+    {
+      "identifier": "dialogue.opening",
+      "category": "dialogue",
+      "subcategory": "Dialogue capitalization",
+      "group": "Dialogue capitalization",
+      "name": "Capitalize an attributed full quotation",
+      "explanation": "A complete attributed quotation starts with a capital letter; mid-sentence excerpts are accepted.",
+      "conditions": [
+        "Restricted local syntactic or explicit configured pattern; see fiction.py."
+      ],
+      "exceptions": [
+        "Non-prose excluded; ambiguous semantics are not resolved."
+      ],
+      "classification": "definite",
+      "default_enabled": true,
+      "default_severity": "warning",
+      "confidence_requirements": "Explicit local evidence; observations do not assert prose quality.",
+      "source_type": "verified convention",
+      "source_url": "https://www.grammarbook.com/punctuation/quotes.asp",
+      "source_title": "Quotation and dialogue conventions",
+      "source_section": "Dialogue capitalization",
+      "source_verified": "2026-12-06",
+      "implementation_status": "partial",
+      "limitations": [
+        "Local patterns only; semantic interpretation deferred."
+      ],
+      "applicable_regions": [
+        "narration",
+        "dialogue",
+        "quoted"
+      ]
+    },
+    {
+      "identifier": "dialogue.resumption",
+      "category": "dialogue",
+      "subcategory": "Interrupted dialogue",
+      "group": "Interrupted dialogue",
+      "name": "Continued dialogue capitalization",
+      "explanation": "A quotation continuing after a comma-delimited speech tag normally continues the same sentence.",
+      "conditions": [
+        "Restricted local syntactic or explicit configured pattern; see fiction.py."
+      ],
+      "exceptions": [
+        "Non-prose excluded; ambiguous semantics are not resolved."
+      ],
+      "classification": "definite",
+      "default_enabled": true,
+      "default_severity": "warning",
+      "confidence_requirements": "Explicit local evidence; observations do not assert prose quality.",
+      "source_type": "verified convention",
+      "source_url": "https://www.grammarbook.com/punctuation/quotes.asp",
+      "source_title": "Quotation and dialogue conventions",
+      "source_section": "Interrupted dialogue",
+      "source_verified": "2026-12-06",
+      "implementation_status": "partial",
+      "limitations": [
+        "Local patterns only; semantic interpretation deferred."
+      ],
+      "applicable_regions": [
+        "narration",
+        "dialogue",
+        "quoted"
+      ]
+    },
+    {
+      "identifier": "dialogue.tags_after",
+      "category": "dialogue",
+      "subcategory": "Dialogue-specific preferences",
+      "group": "Dialogue-specific preferences",
+      "name": "Review tags after dialogue",
+      "explanation": "Author-selected convention; conventional tags and paragraph structures can be valid. Review without inventing actions.",
+      "conditions": [
+        "Restricted local syntactic or explicit configured pattern; see fiction.py."
+      ],
+      "exceptions": [
+        "Non-prose excluded; ambiguous semantics are not resolved."
+      ],
+      "classification": "preference",
+      "default_enabled": false,
+      "default_severity": "suggestion",
+      "confidence_requirements": "Explicit local evidence; observations do not assert prose quality.",
+      "source_type": "editorial rationale",
+      "source_url": null,
+      "source_title": "Optional author-selected editorial observation",
+      "source_section": "Dialogue-specific preferences",
+      "source_verified": null,
+      "implementation_status": "partial",
+      "limitations": [
+        "Local patterns only; semantic interpretation deferred."
+      ],
+      "applicable_regions": [
+        "narration",
+        "dialogue",
+        "quoted"
+      ]
+    },
+    {
+      "identifier": "dialogue.tags_before",
+      "category": "dialogue",
+      "subcategory": "Dialogue-specific preferences",
+      "group": "Dialogue-specific preferences",
+      "name": "Review tags before dialogue",
+      "explanation": "Author-selected convention; conventional tags and paragraph structures can be valid. Review without inventing actions.",
+      "conditions": [
+        "Restricted local syntactic or explicit configured pattern; see fiction.py."
+      ],
+      "exceptions": [
+        "Non-prose excluded; ambiguous semantics are not resolved."
+      ],
+      "classification": "preference",
+      "default_enabled": false,
+      "default_severity": "suggestion",
+      "confidence_requirements": "Explicit local evidence; observations do not assert prose quality.",
+      "source_type": "editorial rationale",
+      "source_url": null,
+      "source_title": "Optional author-selected editorial observation",
+      "source_section": "Dialogue-specific preferences",
+      "source_verified": null,
+      "implementation_status": "partial",
+      "limitations": [
+        "Local patterns only; semantic interpretation deferred."
+      ],
+      "applicable_regions": [
+        "narration",
+        "dialogue",
+        "quoted"
+      ]
+    },
+    {
+      "identifier": "dialogue.tags_interrupt",
+      "category": "dialogue",
+      "subcategory": "Interrupted dialogue",
+      "group": "Interrupted dialogue",
+      "name": "Preserve uninterrupted speech",
+      "explanation": "Author-selected convention; conventional tags and paragraph structures can be valid. Review without inventing actions.",
+      "conditions": [
+        "Restricted local syntactic or explicit configured pattern; see fiction.py."
+      ],
+      "exceptions": [
+        "Non-prose excluded; ambiguous semantics are not resolved."
+      ],
+      "classification": "preference",
+      "default_enabled": false,
+      "default_severity": "suggestion",
+      "confidence_requirements": "Explicit local evidence; observations do not assert prose quality.",
+      "source_type": "editorial rationale",
+      "source_url": null,
+      "source_title": "Optional author-selected editorial observation",
+      "source_section": "Interrupted dialogue",
+      "source_verified": null,
+      "implementation_status": "partial",
+      "limitations": [
+        "Local patterns only; semantic interpretation deferred."
+      ],
+      "applicable_regions": [
+        "narration",
+        "dialogue",
+        "quoted"
+      ]
+    },
+    {
+      "identifier": "dialogue.repeated_tags",
+      "category": "dialogue",
+      "subcategory": "Dialogue tags",
+      "group": "Dialogue tags",
+      "name": "Repeated speech tags",
+      "explanation": "Author-selected convention; conventional tags and paragraph structures can be valid. Review without inventing actions.",
+      "conditions": [
+        "Restricted local syntactic or explicit configured pattern; see fiction.py."
+      ],
+      "exceptions": [
+        "Non-prose excluded; ambiguous semantics are not resolved."
+      ],
+      "classification": "preference",
+      "default_enabled": false,
+      "default_severity": "suggestion",
+      "confidence_requirements": "Explicit local evidence; observations do not assert prose quality.",
+      "source_type": "editorial rationale",
+      "source_url": null,
+      "source_title": "Optional author-selected editorial observation",
+      "source_section": "Dialogue tags",
+      "source_verified": null,
+      "implementation_status": "partial",
+      "limitations": [
+        "Local patterns only; semantic interpretation deferred."
+      ],
+      "applicable_regions": [
+        "narration",
+        "dialogue",
+        "quoted"
+      ]
+    },
+    {
+      "identifier": "dialogue.beats_before",
+      "category": "dialogue",
+      "subcategory": "Dialogue-specific preferences",
+      "group": "Dialogue-specific preferences",
+      "name": "Prefer action before dialogue",
+      "explanation": "Author-selected convention; conventional tags and paragraph structures can be valid. Review without inventing actions.",
+      "conditions": [
+        "Restricted local syntactic or explicit configured pattern; see fiction.py."
+      ],
+      "exceptions": [
+        "Non-prose excluded; ambiguous semantics are not resolved."
+      ],
+      "classification": "preference",
+      "default_enabled": false,
+      "default_severity": "suggestion",
+      "confidence_requirements": "Explicit local evidence; observations do not assert prose quality.",
+      "source_type": "editorial rationale",
+      "source_url": null,
+      "source_title": "Optional author-selected editorial observation",
+      "source_section": "Dialogue-specific preferences",
+      "source_verified": null,
+      "implementation_status": "partial",
+      "limitations": [
+        "Local patterns only; semantic interpretation deferred."
+      ],
+      "applicable_regions": [
+        "narration",
+        "dialogue",
+        "quoted"
+      ]
+    },
+    {
+      "identifier": "dialogue.speakers",
+      "category": "dialogue",
+      "subcategory": "Dialogue paragraph structure",
+      "group": "Dialogue paragraph structure",
+      "name": "Review explicit speaker changes",
+      "explanation": "Author-selected convention; conventional tags and paragraph structures can be valid. Review without inventing actions.",
+      "conditions": [
+        "Restricted local syntactic or explicit configured pattern; see fiction.py."
+      ],
+      "exceptions": [
+        "Non-prose excluded; ambiguous semantics are not resolved."
+      ],
+      "classification": "informational",
+      "default_enabled": false,
+      "default_severity": "suggestion",
+      "confidence_requirements": "Explicit local evidence; observations do not assert prose quality.",
+      "source_type": "editorial rationale",
+      "source_url": null,
+      "source_title": "Optional author-selected editorial observation",
+      "source_section": "Dialogue paragraph structure",
+      "source_verified": null,
+      "implementation_status": "partial",
+      "limitations": [
+        "Local patterns only; semantic interpretation deferred."
+      ],
+      "applicable_regions": [
+        "narration",
+        "dialogue",
+        "quoted"
+      ]
+    },
+    {
+      "identifier": "style.filter",
+      "category": "style",
+      "subcategory": "Filter words",
+      "group": "Filter words",
+      "name": "Filter words",
+      "explanation": "Perception or thought attribution may distance a reader. Literal meanings and character voice may justify it.",
+      "conditions": [
+        "Restricted local syntactic or explicit configured pattern; see fiction.py."
+      ],
+      "exceptions": [
+        "Non-prose excluded; ambiguous semantics are not resolved."
+      ],
+      "classification": "editorial",
+      "default_enabled": false,
+      "default_severity": "suggestion",
+      "confidence_requirements": "Explicit local evidence; observations do not assert prose quality.",
+      "source_type": "editorial rationale",
+      "source_url": null,
+      "source_title": "Optional author-selected editorial observation",
+      "source_section": "Filter words",
+      "source_verified": null,
+      "implementation_status": "partial",
+      "limitations": [
+        "Local patterns only; semantic interpretation deferred."
+      ],
+      "applicable_regions": [
+        "narration",
+        "dialogue",
+        "quoted"
+      ]
+    },
+    {
+      "identifier": "style.weasel",
+      "category": "style",
+      "subcategory": "Weasel words",
+      "group": "Weasel words",
+      "name": "Hedges and uncertainty",
+      "explanation": "A qualifying expression marks uncertainty. Retain it when uncertainty is meaningful.",
+      "conditions": [
+        "Restricted local syntactic or explicit configured pattern; see fiction.py."
+      ],
+      "exceptions": [
+        "Non-prose excluded; ambiguous semantics are not resolved."
+      ],
+      "classification": "editorial",
+      "default_enabled": false,
+      "default_severity": "suggestion",
+      "confidence_requirements": "Explicit local evidence; observations do not assert prose quality.",
+      "source_type": "editorial rationale",
+      "source_url": null,
+      "source_title": "Optional author-selected editorial observation",
+      "source_section": "Weasel words",
+      "source_verified": null,
+      "implementation_status": "partial",
+      "limitations": [
+        "Local patterns only; semantic interpretation deferred."
+      ],
+      "applicable_regions": [
+        "narration",
+        "dialogue",
+        "quoted"
+      ]
+    },
+    {
+      "identifier": "style.filler",
+      "category": "style",
+      "subcategory": "Filler words",
+      "group": "Filler words",
+      "name": "Qualifiers",
+      "explanation": "This qualifier may be intentional. Review its contribution rather than automatically deleting it.",
+      "conditions": [
+        "Restricted local syntactic or explicit configured pattern; see fiction.py."
+      ],
+      "exceptions": [
+        "Non-prose excluded; ambiguous semantics are not resolved."
+      ],
+      "classification": "editorial",
+      "default_enabled": false,
+      "default_severity": "suggestion",
+      "confidence_requirements": "Explicit local evidence; observations do not assert prose quality.",
+      "source_type": "editorial rationale",
+      "source_url": null,
+      "source_title": "Optional author-selected editorial observation",
+      "source_section": "Filler words",
+      "source_verified": null,
+      "implementation_status": "partial",
+      "limitations": [
+        "Local patterns only; semantic interpretation deferred."
+      ],
+      "applicable_regions": [
+        "narration",
+        "dialogue",
+        "quoted"
+      ]
+    },
+    {
+      "identifier": "style.passive",
+      "category": "style",
+      "subcategory": "Passive voice",
+      "group": "Passive voice",
+      "name": "Passive voice",
+      "explanation": "A parsed passive presents the recipient of an action. Passive voice is grammatical and may be appropriate.",
+      "conditions": [
+        "Restricted local syntactic or explicit configured pattern; see fiction.py."
+      ],
+      "exceptions": [
+        "Non-prose excluded; ambiguous semantics are not resolved."
+      ],
+      "classification": "informational",
+      "default_enabled": false,
+      "default_severity": "suggestion",
+      "confidence_requirements": "Explicit local evidence; observations do not assert prose quality.",
+      "source_type": "editorial rationale",
+      "source_url": null,
+      "source_title": "Optional author-selected editorial observation",
+      "source_section": "Passive voice",
+      "source_verified": null,
+      "implementation_status": "partial",
+      "limitations": [
+        "Local patterns only; semantic interpretation deferred."
+      ],
+      "applicable_regions": [
+        "narration",
+        "dialogue",
+        "quoted"
+      ]
+    },
+    {
+      "identifier": "style.speech_adverb",
+      "category": "style",
+      "subcategory": "Adverbs",
+      "group": "Adverbs",
+      "name": "Speech-tag adverbs",
+      "explanation": "This adverb modifies a speech tag. Review whether the emotional description is useful.",
+      "conditions": [
+        "Restricted local syntactic or explicit configured pattern; see fiction.py."
+      ],
+      "exceptions": [
+        "Non-prose excluded; ambiguous semantics are not resolved."
+      ],
+      "classification": "editorial",
+      "default_enabled": false,
+      "default_severity": "suggestion",
+      "confidence_requirements": "Explicit local evidence; observations do not assert prose quality.",
+      "source_type": "editorial rationale",
+      "source_url": null,
+      "source_title": "Optional author-selected editorial observation",
+      "source_section": "Adverbs",
+      "source_verified": null,
+      "implementation_status": "partial",
+      "limitations": [
+        "Local patterns only; semantic interpretation deferred."
+      ],
+      "applicable_regions": [
+        "narration",
+        "dialogue",
+        "quoted"
+      ]
+    },
+    {
+      "identifier": "style.action_adverb",
+      "category": "style",
+      "subcategory": "Adverbs",
+      "group": "Adverbs",
+      "name": "Action-verb adverbs",
+      "explanation": "This parsed adverb modifies an action verb; it may convey essential information.",
+      "conditions": [
+        "Restricted local syntactic or explicit configured pattern; see fiction.py."
+      ],
+      "exceptions": [
+        "Non-prose excluded; ambiguous semantics are not resolved."
+      ],
+      "classification": "editorial",
+      "default_enabled": false,
+      "default_severity": "suggestion",
+      "confidence_requirements": "Explicit local evidence; observations do not assert prose quality.",
+      "source_type": "editorial rationale",
+      "source_url": null,
+      "source_title": "Optional author-selected editorial observation",
+      "source_section": "Adverbs",
+      "source_verified": null,
+      "implementation_status": "partial",
+      "limitations": [
+        "Local patterns only; semantic interpretation deferred."
+      ],
+      "applicable_regions": [
+        "narration",
+        "dialogue",
+        "quoted"
+      ]
+    },
+    {
+      "identifier": "style.ly_adverb",
+      "category": "style",
+      "subcategory": "Adverbs",
+      "group": "Adverbs",
+      "name": "Adverbs ending in -ly",
+      "explanation": "A parsed adverb ends in -ly. Adverbs are legitimate parts of speech.",
+      "conditions": [
+        "Restricted local syntactic or explicit configured pattern; see fiction.py."
+      ],
+      "exceptions": [
+        "Non-prose excluded; ambiguous semantics are not resolved."
+      ],
+      "classification": "informational",
+      "default_enabled": false,
+      "default_severity": "suggestion",
+      "confidence_requirements": "Explicit local evidence; observations do not assert prose quality.",
+      "source_type": "editorial rationale",
+      "source_url": null,
+      "source_title": "Optional author-selected editorial observation",
+      "source_section": "Adverbs",
+      "source_verified": null,
+      "implementation_status": "partial",
+      "limitations": [
+        "Local patterns only; semantic interpretation deferred."
+      ],
+      "applicable_regions": [
+        "narration",
+        "dialogue",
+        "quoted"
+      ]
+    },
+    {
+      "identifier": "style.stacked_adverbs",
+      "category": "style",
+      "subcategory": "Adverbs",
+      "group": "Adverbs",
+      "name": "Consecutive adverbs",
+      "explanation": "Several parsed adverbs occur consecutively. Review their combined meaning.",
+      "conditions": [
+        "Restricted local syntactic or explicit configured pattern; see fiction.py."
+      ],
+      "exceptions": [
+        "Non-prose excluded; ambiguous semantics are not resolved."
+      ],
+      "classification": "editorial",
+      "default_enabled": false,
+      "default_severity": "suggestion",
+      "confidence_requirements": "Explicit local evidence; observations do not assert prose quality.",
+      "source_type": "editorial rationale",
+      "source_url": null,
+      "source_title": "Optional author-selected editorial observation",
+      "source_section": "Adverbs",
+      "source_verified": null,
+      "implementation_status": "partial",
+      "limitations": [
+        "Local patterns only; semantic interpretation deferred."
+      ],
+      "applicable_regions": [
+        "narration",
+        "dialogue",
+        "quoted"
+      ]
+    },
+    {
+      "identifier": "style.intensifier",
+      "category": "style",
+      "subcategory": "Adverbs",
+      "group": "Adverbs",
+      "name": "Intensifying adverbs",
+      "explanation": "An intensifier increases degree; retain it if that degree matters.",
+      "conditions": [
+        "Restricted local syntactic or explicit configured pattern; see fiction.py."
+      ],
+      "exceptions": [
+        "Non-prose excluded; ambiguous semantics are not resolved."
+      ],
+      "classification": "editorial",
+      "default_enabled": false,
+      "default_severity": "suggestion",
+      "confidence_requirements": "Explicit local evidence; observations do not assert prose quality.",
+      "source_type": "editorial rationale",
+      "source_url": null,
+      "source_title": "Optional author-selected editorial observation",
+      "source_section": "Adverbs",
+      "source_verified": null,
+      "implementation_status": "partial",
+      "limitations": [
+        "Local patterns only; semantic interpretation deferred."
+      ],
+      "applicable_regions": [
+        "narration",
+        "dialogue",
+        "quoted"
+      ]
+    },
+    {
+      "identifier": "style.redundant_adverb",
+      "category": "style",
+      "subcategory": "Adverbs",
+      "group": "Adverbs",
+      "name": "Potentially redundant adverbs",
+      "explanation": "This configured verb/adverb pair may repeat meaning; emphasis may be intentional.",
+      "conditions": [
+        "Restricted local syntactic or explicit configured pattern; see fiction.py."
+      ],
+      "exceptions": [
+        "Non-prose excluded; ambiguous semantics are not resolved."
+      ],
+      "classification": "editorial",
+      "default_enabled": false,
+      "default_severity": "suggestion",
+      "confidence_requirements": "Explicit local evidence; observations do not assert prose quality.",
+      "source_type": "editorial rationale",
+      "source_url": null,
+      "source_title": "Optional author-selected editorial observation",
+      "source_section": "Adverbs",
+      "source_verified": null,
+      "implementation_status": "partial",
+      "limitations": [
+        "Local patterns only; semantic interpretation deferred."
+      ],
+      "applicable_regions": [
+        "narration",
+        "dialogue",
+        "quoted"
+      ]
+    },
+    {
+      "identifier": "style.redundancy",
+      "category": "style",
+      "subcategory": "Redundancy",
+      "group": "Redundancy",
+      "name": "Redundant expressions",
+      "explanation": "This configured phrase repeats part of its meaning. Context and emphasis may justify it.",
+      "conditions": [
+        "Restricted local syntactic or explicit configured pattern; see fiction.py."
+      ],
+      "exceptions": [
+        "Non-prose excluded; ambiguous semantics are not resolved."
+      ],
+      "classification": "editorial",
+      "default_enabled": false,
+      "default_severity": "suggestion",
+      "confidence_requirements": "Explicit local evidence; observations do not assert prose quality.",
+      "source_type": "editorial rationale",
+      "source_url": null,
+      "source_title": "Optional author-selected editorial observation",
+      "source_section": "Redundancy",
+      "source_verified": null,
+      "implementation_status": "partial",
+      "limitations": [
+        "Local patterns only; semantic interpretation deferred."
+      ],
+      "applicable_regions": [
+        "narration",
+        "dialogue",
+        "quoted"
+      ]
+    },
+    {
+      "identifier": "style.duplicate",
+      "category": "style",
+      "subcategory": "Repetition",
+      "group": "Repetition",
+      "name": "Consecutive duplicate words",
+      "explanation": "Adjacent duplicate words may be accidental; deliberate repetition and grammatical had had or that that are accepted.",
+      "conditions": [
+        "Restricted local syntactic or explicit configured pattern; see fiction.py."
+      ],
+      "exceptions": [
+        "Non-prose excluded; ambiguous semantics are not resolved."
+      ],
+      "classification": "editorial",
+      "default_enabled": false,
+      "default_severity": "suggestion",
+      "confidence_requirements": "Explicit local evidence; observations do not assert prose quality.",
+      "source_type": "editorial rationale",
+      "source_url": null,
+      "source_title": "Optional author-selected editorial observation",
+      "source_section": "Repetition",
+      "source_verified": null,
+      "implementation_status": "partial",
+      "limitations": [
+        "Local patterns only; semantic interpretation deferred."
+      ],
+      "applicable_regions": [
+        "narration",
+        "dialogue",
+        "quoted"
+      ]
+    },
+    {
+      "identifier": "style.repetition",
+      "category": "style",
+      "subcategory": "Repetition",
+      "group": "Repetition",
+      "name": "Nearby distinctive words",
+      "explanation": "A distinctive word repeats within the configured local window. Repetition can be deliberate.",
+      "conditions": [
+        "Restricted local syntactic or explicit configured pattern; see fiction.py."
+      ],
+      "exceptions": [
+        "Non-prose excluded; ambiguous semantics are not resolved."
+      ],
+      "classification": "informational",
+      "default_enabled": false,
+      "default_severity": "suggestion",
+      "confidence_requirements": "Explicit local evidence; observations do not assert prose quality.",
+      "source_type": "editorial rationale",
+      "source_url": null,
+      "source_title": "Optional author-selected editorial observation",
+      "source_section": "Repetition",
+      "source_verified": null,
+      "implementation_status": "partial",
+      "limitations": [
+        "Local patterns only; semantic interpretation deferred."
+      ],
+      "applicable_regions": [
+        "narration",
+        "dialogue",
+        "quoted"
+      ]
+    },
+    {
+      "identifier": "style.phrase_repetition",
+      "category": "style",
+      "subcategory": "Repetition",
+      "group": "Repetition",
+      "name": "Repeated phrases",
+      "explanation": "The same three-word phrase occurs more than once in this paragraph.",
+      "conditions": [
+        "Restricted local syntactic or explicit configured pattern; see fiction.py."
+      ],
+      "exceptions": [
+        "Non-prose excluded; ambiguous semantics are not resolved."
+      ],
+      "classification": "editorial",
+      "default_enabled": false,
+      "default_severity": "suggestion",
+      "confidence_requirements": "Explicit local evidence; observations do not assert prose quality.",
+      "source_type": "editorial rationale",
+      "source_url": null,
+      "source_title": "Optional author-selected editorial observation",
+      "source_section": "Repetition",
+      "source_verified": null,
+      "implementation_status": "partial",
+      "limitations": [
+        "Local patterns only; semantic interpretation deferred."
+      ],
+      "applicable_regions": [
+        "narration",
+        "dialogue",
+        "quoted"
+      ]
+    },
+    {
+      "identifier": "style.openings",
+      "category": "style",
+      "subcategory": "Repetition",
+      "group": "Repetition",
+      "name": "Repeated sentence openings",
+      "explanation": "Several sentences start with the same two words. Parallel structure may be intentional.",
+      "conditions": [
+        "Restricted local syntactic or explicit configured pattern; see fiction.py."
+      ],
+      "exceptions": [
+        "Non-prose excluded; ambiguous semantics are not resolved."
+      ],
+      "classification": "editorial",
+      "default_enabled": false,
+      "default_severity": "suggestion",
+      "confidence_requirements": "Explicit local evidence; observations do not assert prose quality.",
+      "source_type": "editorial rationale",
+      "source_url": null,
+      "source_title": "Optional author-selected editorial observation",
+      "source_section": "Repetition",
+      "source_verified": null,
+      "implementation_status": "partial",
+      "limitations": [
+        "Local patterns only; semantic interpretation deferred."
+      ],
+      "applicable_regions": [
+        "narration",
+        "dialogue",
+        "quoted"
+      ]
+    },
+    {
+      "identifier": "style.weak",
+      "category": "style",
+      "subcategory": "Weak verbs",
+      "group": "Weak verbs",
+      "name": "Indirect verb constructions",
+      "explanation": "This construction marks onset, attempt or ability. Removing it could change the event.",
+      "conditions": [
+        "Restricted local syntactic or explicit configured pattern; see fiction.py."
+      ],
+      "exceptions": [
+        "Non-prose excluded; ambiguous semantics are not resolved."
+      ],
+      "classification": "editorial",
+      "default_enabled": false,
+      "default_severity": "suggestion",
+      "confidence_requirements": "Explicit local evidence; observations do not assert prose quality.",
+      "source_type": "editorial rationale",
+      "source_url": null,
+      "source_title": "Optional author-selected editorial observation",
+      "source_section": "Weak verbs",
+      "source_verified": null,
+      "implementation_status": "partial",
+      "limitations": [
+        "Local patterns only; semantic interpretation deferred."
+      ],
+      "applicable_regions": [
+        "narration",
+        "dialogue",
+        "quoted"
+      ]
+    },
+    {
+      "identifier": "style.length",
+      "category": "style",
+      "subcategory": "Sentence length",
+      "group": "Sentence length",
+      "name": "Sentence length and complexity",
+      "explanation": "A measured sentence exceeds a configured recommendation; length is not a grammatical error.",
+      "conditions": [
+        "Restricted local syntactic or explicit configured pattern; see fiction.py."
+      ],
+      "exceptions": [
+        "Non-prose excluded; ambiguous semantics are not resolved."
+      ],
+      "classification": "informational",
+      "default_enabled": false,
+      "default_severity": "suggestion",
+      "confidence_requirements": "Explicit local evidence; observations do not assert prose quality.",
+      "source_type": "editorial rationale",
+      "source_url": null,
+      "source_title": "Optional author-selected editorial observation",
+      "source_section": "Sentence length",
+      "source_verified": null,
+      "implementation_status": "partial",
+      "limitations": [
+        "Local patterns only; semantic interpretation deferred."
+      ],
+      "applicable_regions": [
+        "narration",
+        "dialogue",
+        "quoted"
+      ]
+    },
+    {
+      "identifier": "style.fragment",
+      "category": "style",
+      "subcategory": "Sentence fragments",
+      "group": "Sentence fragments",
+      "name": "Complete narration preference",
+      "explanation": "This completed narration lacks a parsed finite independent clause. Fragments can be deliberate.",
+      "conditions": [
+        "Restricted local syntactic or explicit configured pattern; see fiction.py."
+      ],
+      "exceptions": [
+        "Non-prose excluded; ambiguous semantics are not resolved."
+      ],
+      "classification": "preference",
+      "default_enabled": false,
+      "default_severity": "suggestion",
+      "confidence_requirements": "Explicit local evidence; observations do not assert prose quality.",
+      "source_type": "editorial rationale",
+      "source_url": null,
+      "source_title": "Optional author-selected editorial observation",
+      "source_section": "Sentence fragments",
+      "source_verified": null,
+      "implementation_status": "partial",
+      "limitations": [
+        "Local patterns only; semantic interpretation deferred."
+      ],
+      "applicable_regions": [
+        "narration",
+        "dialogue",
+        "quoted"
+      ]
+    },
+    {
+      "identifier": "style.contractions",
+      "category": "style",
+      "subcategory": "Contractions",
+      "group": "Contractions",
+      "name": "Contraction opportunities",
+      "explanation": "An author-selected contraction convention applies. Emphasis can justify an expanded form.",
+      "conditions": [
+        "Restricted local syntactic or explicit configured pattern; see fiction.py."
+      ],
+      "exceptions": [
+        "Non-prose excluded; ambiguous semantics are not resolved."
+      ],
+      "classification": "preference",
+      "default_enabled": false,
+      "default_severity": "suggestion",
+      "confidence_requirements": "Explicit local evidence; observations do not assert prose quality.",
+      "source_type": "editorial rationale",
+      "source_url": null,
+      "source_title": "Optional author-selected editorial observation",
+      "source_section": "Contractions",
+      "source_verified": null,
+      "implementation_status": "partial",
+      "limitations": [
+        "Local patterns only; semantic interpretation deferred."
+      ],
+      "applicable_regions": [
+        "narration",
+        "dialogue",
+        "quoted"
+      ]
+    },
+    {
+      "identifier": "style.avoid_contractions",
+      "category": "style",
+      "subcategory": "Contractions",
+      "group": "Contractions",
+      "name": "Expanded forms preferred",
+      "explanation": "An author-selected convention prefers the expanded form.",
+      "conditions": [
+        "Restricted local syntactic or explicit configured pattern; see fiction.py."
+      ],
+      "exceptions": [
+        "Non-prose excluded; ambiguous semantics are not resolved."
+      ],
+      "classification": "preference",
+      "default_enabled": false,
+      "default_severity": "suggestion",
+      "confidence_requirements": "Explicit local evidence; observations do not assert prose quality.",
+      "source_type": "editorial rationale",
+      "source_url": null,
+      "source_title": "Optional author-selected editorial observation",
+      "source_section": "Contractions",
+      "source_verified": null,
+      "implementation_status": "partial",
+      "limitations": [
+        "Local patterns only; semantic interpretation deferred."
+      ],
+      "applicable_regions": [
+        "narration",
+        "dialogue",
+        "quoted"
+      ]
+    },
+    {
+      "identifier": "style.tense",
+      "category": "style",
+      "subcategory": "Narrative tense",
+      "group": "Narrative tense",
+      "name": "Local coordinated tense",
+      "explanation": "A locally coordinated verb differs from the explicitly selected narration tense; memories and conditionals are excluded.",
+      "conditions": [
+        "Restricted local syntactic or explicit configured pattern; see fiction.py."
+      ],
+      "exceptions": [
+        "Non-prose excluded; ambiguous semantics are not resolved."
+      ],
+      "classification": "preference",
+      "default_enabled": false,
+      "default_severity": "suggestion",
+      "confidence_requirements": "Explicit local evidence; observations do not assert prose quality.",
+      "source_type": "editorial rationale",
+      "source_url": null,
+      "source_title": "Optional author-selected editorial observation",
+      "source_section": "Narrative tense",
+      "source_verified": null,
+      "implementation_status": "partial",
+      "limitations": [
+        "Local patterns only; semantic interpretation deferred."
+      ],
+      "applicable_regions": [
+        "narration",
+        "dialogue",
+        "quoted"
+      ]
+    },
+    {
+      "identifier": "style.emotion",
+      "category": "style",
+      "subcategory": "Show-don’t-tell observations",
+      "group": "Show-don’t-tell observations",
+      "name": "Direct emotional descriptions",
+      "explanation": "Directly naming emotion can be useful. An author may instead choose actions or dialogue; no replacement is invented.",
+      "conditions": [
+        "Restricted local syntactic or explicit configured pattern; see fiction.py."
+      ],
+      "exceptions": [
+        "Non-prose excluded; ambiguous semantics are not resolved."
+      ],
+      "classification": "informational",
+      "default_enabled": false,
+      "default_severity": "suggestion",
+      "confidence_requirements": "Explicit local evidence; observations do not assert prose quality.",
+      "source_type": "editorial rationale",
+      "source_url": null,
+      "source_title": "Optional author-selected editorial observation",
+      "source_section": "Show-don’t-tell observations",
+      "source_verified": null,
+      "implementation_status": "partial",
+      "limitations": [
+        "Local patterns only; semantic interpretation deferred."
+      ],
+      "applicable_regions": [
+        "narration",
+        "dialogue",
+        "quoted"
+      ]
+    },
+    {
+      "identifier": "style.cliche",
+      "category": "style",
+      "subcategory": "Additional observations",
+      "group": "Additional observations",
+      "name": "Configured clichés",
+      "explanation": "A configured familiar expression occurs. Familiar language can be intentional.",
+      "conditions": [
+        "Restricted local syntactic or explicit configured pattern; see fiction.py."
+      ],
+      "exceptions": [
+        "Non-prose excluded; ambiguous semantics are not resolved."
+      ],
+      "classification": "editorial",
+      "default_enabled": false,
+      "default_severity": "suggestion",
+      "confidence_requirements": "Explicit local evidence; observations do not assert prose quality.",
+      "source_type": "editorial rationale",
+      "source_url": null,
+      "source_title": "Optional author-selected editorial observation",
+      "source_section": "Additional observations",
+      "source_verified": null,
+      "implementation_status": "partial",
+      "limitations": [
+        "Local patterns only; semantic interpretation deferred."
+      ],
+      "applicable_regions": [
+        "narration",
+        "dialogue",
+        "quoted"
+      ]
+    },
+    {
+      "identifier": "style.wordiness",
+      "category": "style",
+      "subcategory": "Additional observations",
+      "group": "Additional observations",
+      "name": "Potentially wordy phrases",
+      "explanation": "A configured indirect phrase occurs. Review it in context.",
+      "conditions": [
+        "Restricted local syntactic or explicit configured pattern; see fiction.py."
+      ],
+      "exceptions": [
+        "Non-prose excluded; ambiguous semantics are not resolved."
+      ],
+      "classification": "editorial",
+      "default_enabled": false,
+      "default_severity": "suggestion",
+      "confidence_requirements": "Explicit local evidence; observations do not assert prose quality.",
+      "source_type": "editorial rationale",
+      "source_url": null,
+      "source_title": "Optional author-selected editorial observation",
+      "source_section": "Additional observations",
+      "source_verified": null,
+      "implementation_status": "partial",
+      "limitations": [
+        "Local patterns only; semantic interpretation deferred."
+      ],
+      "applicable_regions": [
+        "narration",
+        "dialogue",
+        "quoted"
+      ]
+    },
+    {
+      "identifier": "style.exclamations",
+      "category": "style",
+      "subcategory": "Additional observations",
+      "group": "Additional observations",
+      "name": "Repeated exclamation marks",
+      "explanation": "Repeated exclamation marks create emphasis; review under the selected convention.",
+      "conditions": [
+        "Restricted local syntactic or explicit configured pattern; see fiction.py."
+      ],
+      "exceptions": [
+        "Non-prose excluded; ambiguous semantics are not resolved."
+      ],
+      "classification": "editorial",
+      "default_enabled": false,
+      "default_severity": "suggestion",
+      "confidence_requirements": "Explicit local evidence; observations do not assert prose quality.",
+      "source_type": "editorial rationale",
+      "source_url": null,
+      "source_title": "Optional author-selected editorial observation",
+      "source_section": "Additional observations",
+      "source_verified": null,
+      "implementation_status": "partial",
+      "limitations": [
+        "Local patterns only; semantic interpretation deferred."
+      ],
+      "applicable_regions": [
+        "narration",
+        "dialogue",
+        "quoted"
+      ]
+    }
+  ]
+}

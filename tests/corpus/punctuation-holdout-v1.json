@@ -1,0 +1,565 @@
+{
+  "version": 1,
+  "methodology": "Original fiction snippets, author annotated, frozen before first evaluation. No independent human adjudication. Difficult and deferred labels retained. Correct prose permits all accepted editorial conventions; preference findings count as optional false alarms where no requested preference is annotated.",
+  "cases": [
+    {
+      "text": "The doctor signed the note as W. H. Greaves, M.D.",
+      "mode": "narration",
+      "expected": [],
+      "classification": "correct"
+    },
+    {
+      "text": "The gauge dropped to 0.25 before Dr. Lorne noticed.",
+      "mode": "narration",
+      "expected": [],
+      "classification": "correct"
+    },
+    {
+      "text": "An empty corridor. A breath. Nothing more.",
+      "mode": "narration",
+      "expected": [],
+      "classification": "correct"
+    },
+    {
+      "text": "Chapter Seven",
+      "mode": "narration",
+      "expected": [],
+      "classification": "correct"
+    },
+    {
+      "text": "## Beneath the ice",
+      "mode": "narration",
+      "expected": [],
+      "classification": "correct"
+    },
+    {
+      "text": "* * *",
+      "mode": "narration",
+      "expected": [],
+      "classification": "correct"
+    },
+    {
+      "text": "“Are we alone?” he whispered.",
+      "mode": "dialogue",
+      "expected": [],
+      "classification": "correct"
+    },
+    {
+      "text": "“Go!” She reached for the lever.",
+      "mode": "dialogue",
+      "expected": [],
+      "classification": "correct"
+    },
+    {
+      "text": "“I can’t… not yet.”",
+      "mode": "dialogue",
+      "expected": [],
+      "classification": "correct"
+    },
+    {
+      "text": "“But I was—”",
+      "mode": "dialogue",
+      "expected": [],
+      "classification": "correct"
+    },
+    {
+      "text": "“You truly believe...?”",
+      "mode": "dialogue",
+      "expected": [],
+      "classification": "correct"
+    },
+    {
+      "text": "“I told him, ‘Keep the lantern burning.’”",
+      "mode": "dialogue",
+      "expected": [],
+      "classification": "correct"
+    },
+    {
+      "text": "“There were nine of us.\n\n“Only three returned.”",
+      "mode": "dialogue",
+      "expected": [],
+      "classification": "correct"
+    },
+    {
+      "text": "“The children’s sky-wyrm has lost its wing,” she said.",
+      "mode": "dialogue",
+      "expected": [],
+      "classification": "correct"
+    },
+    {
+      "text": "Its blue wing lay under the table.",
+      "mode": "narration",
+      "expected": [],
+      "classification": "correct"
+    },
+    {
+      "text": "It’s been a long winter.",
+      "mode": "narration",
+      "expected": [],
+      "classification": "correct"
+    },
+    {
+      "text": "The ship raised its sails.",
+      "mode": "narration",
+      "expected": [],
+      "classification": "correct"
+    },
+    {
+      "text": "The room was theirs.",
+      "mode": "narration",
+      "expected": [],
+      "classification": "correct"
+    },
+    {
+      "text": "The captain's quarters were empty.",
+      "mode": "narration",
+      "expected": [],
+      "classification": "correct"
+    },
+    {
+      "text": "The captains’ quarters were empty.",
+      "mode": "narration",
+      "expected": [],
+      "classification": "correct"
+    },
+    {
+      "text": "Hastings' coat was wet.",
+      "mode": "narration",
+      "expected": [],
+      "classification": "correct"
+    },
+    {
+      "text": "Hastings’s coat was wet.",
+      "mode": "narration",
+      "expected": [],
+      "classification": "correct"
+    },
+    {
+      "text": "The nine-year-old robot hummed.",
+      "mode": "narration",
+      "expected": [],
+      "classification": "correct"
+    },
+    {
+      "text": "The robot was nine years old.",
+      "mode": "narration",
+      "expected": [],
+      "classification": "correct"
+    },
+    {
+      "text": "A friendly-looking stranger offered a family-owned map.",
+      "mode": "narration",
+      "expected": [],
+      "classification": "correct"
+    },
+    {
+      "text": "His freshly painted zyralon waited.",
+      "mode": "narration",
+      "expected": [],
+      "classification": "correct"
+    },
+    {
+      "text": "The moon was well known.",
+      "mode": "narration",
+      "expected": [],
+      "classification": "correct"
+    },
+    {
+      "text": "Seventy-eight birds circled the tower.",
+      "mode": "narration",
+      "expected": [],
+      "classification": "correct"
+    },
+    {
+      "text": "The year was 2200–2209.",
+      "mode": "narration",
+      "expected": [],
+      "classification": "correct"
+    },
+    {
+      "text": "She touched the glass — still warm — and waited.",
+      "mode": "narration",
+      "expected": [],
+      "classification": "correct"
+    },
+    {
+      "text": "She touched the glass—still warm—and waited.",
+      "mode": "narration",
+      "expected": [],
+      "classification": "correct"
+    },
+    {
+      "text": "The party visited Lima, Peru; Quito, Ecuador; and a town without a name.",
+      "mode": "narration",
+      "expected": [],
+      "classification": "correct"
+    },
+    {
+      "text": "The hatch was locked; the guard had the key.",
+      "mode": "narration",
+      "expected": [],
+      "classification": "correct"
+    },
+    {
+      "text": "The hatch was locked; therefore, we waited.",
+      "mode": "narration",
+      "expected": [],
+      "classification": "correct"
+    },
+    {
+      "text": "These were her tools: a needle, thread, and wax.",
+      "mode": "narration",
+      "expected": [],
+      "classification": "correct"
+    },
+    {
+      "text": "The reason was plain: nobody trusted him.",
+      "mode": "narration",
+      "expected": [],
+      "classification": "correct"
+    },
+    {
+      "text": "Opening time: 09:45",
+      "mode": "narration",
+      "expected": [],
+      "classification": "correct"
+    },
+    {
+      "text": "The ratio was 4:3.",
+      "mode": "narration",
+      "expected": [],
+      "classification": "correct"
+    },
+    {
+      "text": "The book was called The Watch: A Winter Tale.",
+      "mode": "narration",
+      "expected": [],
+      "classification": "correct"
+    },
+    {
+      "text": "He came home (after midnight).",
+      "mode": "narration",
+      "expected": [],
+      "classification": "correct"
+    },
+    {
+      "text": "He came home. (The door was unlocked.)",
+      "mode": "narration",
+      "expected": [],
+      "classification": "correct"
+    },
+    {
+      "text": "He came home (didn’t he?).",
+      "mode": "narration",
+      "expected": [],
+      "classification": "correct"
+    },
+    {
+      "text": "“They brought [three] lamps.”",
+      "mode": "dialogue",
+      "expected": [],
+      "classification": "correct"
+    },
+    {
+      "text": "[Draft](https://example.org/chapter)",
+      "mode": "narration",
+      "expected": [],
+      "classification": "correct"
+    },
+    {
+      "text": "`call([a, b])`",
+      "mode": "narration",
+      "expected": [],
+      "classification": "correct"
+    },
+    {
+      "text": "The path was /home/rowan/book.txt.",
+      "mode": "narration",
+      "expected": [],
+      "classification": "correct"
+    },
+    {
+      "text": "Read https://example.org/a?.",
+      "mode": "narration",
+      "expected": [],
+      "classification": "correct"
+    },
+    {
+      "text": "We saw 1990-1999 on the sign.",
+      "mode": "narration",
+      "expected": [],
+      "classification": "correct"
+    },
+    {
+      "text": "She paused.... Then she left.",
+      "mode": "narration",
+      "expected": [],
+      "classification": "correct"
+    },
+    {
+      "text": "“No!!”",
+      "mode": "dialogue",
+      "expected": [],
+      "classification": "correct"
+    },
+    {
+      "text": "Did he whisper “come closer”?",
+      "mode": "dialogue",
+      "expected": [],
+      "classification": "correct"
+    },
+    {
+      "text": "The poem read, “Stone / Water / Sky.”",
+      "mode": "dialogue",
+      "expected": [],
+      "classification": "correct"
+    },
+    {
+      "text": "The notes said w/o a key.",
+      "mode": "narration",
+      "expected": [],
+      "classification": "correct"
+    },
+    {
+      "text": "The physician was Dr.. Nera.",
+      "mode": "narration",
+      "expected": [
+        "punctuation.period_abbreviation"
+      ],
+      "classification": "definite"
+    },
+    {
+      "text": "Is the lamp still burning?.",
+      "mode": "narration",
+      "expected": [
+        "punctuation.question_period"
+      ],
+      "classification": "definite"
+    },
+    {
+      "text": "“Stay here!.”",
+      "mode": "dialogue",
+      "expected": [
+        "punctuation.exclamation_period"
+      ],
+      "classification": "definite"
+    },
+    {
+      "text": "“Stay!,” he cried.",
+      "mode": "dialogue",
+      "expected": [
+        "punctuation.exclamation_comma"
+      ],
+      "classification": "definite"
+    },
+    {
+      "text": "The guard waits; because the river is flooding.",
+      "mode": "narration",
+      "expected": [
+        "punctuation.semicolon_dependent"
+      ],
+      "classification": "definite"
+    },
+    {
+      "text": "The guard waits; therefore we wait.",
+      "mode": "narration",
+      "expected": [
+        "punctuation.semicolon_transition"
+      ],
+      "classification": "optional"
+    },
+    {
+      "text": "He carries: rope, bread, and water.",
+      "mode": "narration",
+      "expected": [
+        "punctuation.colon_object"
+      ],
+      "classification": "optional"
+    },
+    {
+      "text": "Its snowing beyond the wall.",
+      "mode": "narration",
+      "expected": [
+        "punctuation.its_contraction"
+      ],
+      "classification": "definite"
+    },
+    {
+      "text": "The vessel raised it's wings.",
+      "mode": "narration",
+      "expected": [
+        "punctuation.its_possessive"
+      ],
+      "classification": "definite"
+    },
+    {
+      "text": "The room is their's.",
+      "mode": "narration",
+      "expected": [
+        "punctuation.pronoun_possessive"
+      ],
+      "classification": "definite"
+    },
+    {
+      "text": "“We returned”.",
+      "mode": "dialogue",
+      "expected": [
+        "punctuation.quote_period"
+      ],
+      "classification": "definite"
+    },
+    {
+      "text": "“Come closer”, he said.",
+      "mode": "dialogue",
+      "expected": [
+        "punctuation.quote_comma"
+      ],
+      "classification": "definite"
+    },
+    {
+      "text": "“Are you sure?”, he asked.",
+      "mode": "dialogue",
+      "expected": [
+        "punctuation.question_comma"
+      ],
+      "classification": "definite"
+    },
+    {
+      "text": "“Nobody came.",
+      "mode": "dialogue",
+      "expected": [
+        "punctuation.quote_unmatched"
+      ],
+      "classification": "optional"
+    },
+    {
+      "text": "She hid (behind the screen].",
+      "mode": "narration",
+      "expected": [
+        "punctuation.delimiter"
+      ],
+      "classification": "definite"
+    },
+    {
+      "text": "He waited (near the window.)",
+      "mode": "narration",
+      "expected": [
+        "punctuation.parenthesis_period"
+      ],
+      "classification": "definite"
+    },
+    {
+      "text": "An extremely-bright lamp glowed.",
+      "mode": "narration",
+      "expected": [
+        "punctuation.hyphen_adverb"
+      ],
+      "classification": "definite"
+    },
+    {
+      "text": "A nine year old robot waited.",
+      "mode": "narration",
+      "expected": [
+        "punctuation.hyphen_age"
+      ],
+      "classification": "definite"
+    },
+    {
+      "text": "There were sixty seven birds.",
+      "mode": "narration",
+      "expected": [
+        "punctuation.hyphen_number"
+      ],
+      "classification": "definite"
+    },
+    {
+      "text": "The hall was cold — bitterly cold.",
+      "mode": "narration",
+      "expected": [
+        "punctuation.dash_spacing"
+      ],
+      "classification": "optional"
+    },
+    {
+      "text": "The watch ran from 2300-2305.",
+      "mode": "narration",
+      "expected": [
+        "punctuation.range_dash"
+      ],
+      "classification": "optional"
+    },
+    {
+      "text": "“Wait..... wait.”",
+      "mode": "dialogue",
+      "expected": [
+        "punctuation.ellipsis_count"
+      ],
+      "classification": "optional"
+    },
+    {
+      "text": "“No... perhaps.”",
+      "mode": "dialogue",
+      "expected": [
+        "punctuation.ellipsis_form"
+      ],
+      "classification": "optional"
+    },
+    {
+      "text": "The watch stopped.  Dawn came.",
+      "mode": "narration",
+      "expected": [
+        "punctuation.spacing"
+      ],
+      "classification": "optional"
+    },
+    {
+      "text": "When will they return.",
+      "mode": "narration",
+      "expected": [
+        "punctuation.direct_question"
+      ],
+      "classification": "optional"
+    },
+    {
+      "text": "He wonders whether we survived?",
+      "mode": "narration",
+      "expected": [
+        "punctuation.indirect_question"
+      ],
+      "classification": "optional"
+    },
+    {
+      "text": "Its raining. “Hide!.”",
+      "mode": "dialogue",
+      "expected": [
+        "punctuation.its_contraction",
+        "punctuation.exclamation_period"
+      ],
+      "classification": "definite"
+    },
+    {
+      "text": "The robots battery failed.",
+      "mode": "narration",
+      "expected": [
+        "punctuation.possession"
+      ],
+      "classification": "definite"
+    },
+    {
+      "text": "The men room was empty.",
+      "mode": "narration",
+      "expected": [
+        "punctuation.possession"
+      ],
+      "classification": "definite"
+    },
+    {
+      "text": "Where are they",
+      "mode": "narration",
+      "expected": [
+        "punctuation.direct_question"
+      ],
+      "classification": "optional"
+    }
+  ]
+}

@@ -1,0 +1,1446 @@
+{
+  "version": 1,
+  "methodology": "Original agent-authored synthetic templates and explicit mutations; no independent human review; strong template correlation. Correct-fiction records repeat two passage structures. Not real-world editorial accuracy.",
+  "cases": [
+    {
+      "text": "Mara waits beside the narrow bridge. The river carries branches toward the sea. Behind her, Oren checks the straps on his pack. “We can cross at dawn,” he says. She studies the water without answering. A bell sounds from the village. Neither traveler moves until its final note fades. Beyond the bank, a lantern swings between the trees. Someone has found the old path. Mara lifts her pack and follows the light. Oren stays close behind. The bridge bends beneath their weight, but the ropes hold.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Tavi waited beside the ruined gate. Rain drifted through the broken arch. Ren held a lantern beneath his coat. “There is another entrance,” he whispered. Tavi shook her head. The map had shown only this passage, and the walls rose into darkness on both sides. From the courtyard came the sound of running water. She set her hand against the cold stone. A narrow crack opened beneath her fingers. Ren raised the lantern. Together they stepped through the wall and entered a garden where no rain fell.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Mara waits beside the narrow walkway. The river carries branches toward the sea. Behind her, Oren checks the straps on his pack. “We can cross at dawn,” he says. She studies the water without answering. A bell sounds from the village. Neither traveler moves until its final note fades. Beyond the bank, a lantern swings between the trees. Someone has found the old path. Mara lifts her pack and follows the light. Oren stays close behind. The walkway bends beneath their weight, but the ropes hold.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Tavi waited beside the ruined gate. Rain drifted through the broken arch. Ren held a lantern beneath his coat. “There is another entrance,” he whispered. Tavi shook her head. The map had shown only this passage, and the walls rose into darkness on both sides. From the courtyard came the sound of running water. She set her hand against the cold stone. A narrow crack opened beneath her fingers. Ren raised the lantern. Together they stepped through the wall and entered a garden where no rain fell.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Mara waits beside the narrow crossing. The river carries branches toward the sea. Behind her, Oren checks the straps on his pack. “We can cross at dawn,” he says. She studies the water without answering. A bell sounds from the village. Neither traveler moves until its final note fades. Beyond the bank, a lantern swings between the trees. Someone has found the old path. Mara lifts her pack and follows the light. Oren stays close behind. The crossing bends beneath their weight, but the ropes hold.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Tavi waited beside the ruined gate. Rain drifted through the broken arch. Ren held a lantern beneath his coat. “There is another entrance,” he whispered. Tavi shook her head. The map had shown only this passage, and the walls rose into darkness on both sides. From the courtyard came the sound of running water. She set her hand against the cold stone. A narrow crack opened beneath her fingers. Ren raised the lantern. Together they stepped through the wall and entered a garden where no rain fell.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Mara waits beside the narrow bridge. The river carries branches toward the sea. Behind her, Oren checks the straps on his pack. “We can cross at dawn,” he says. She studies the water without answering. A bell sounds from the village. Neither traveler moves until its final note fades. Beyond the bank, a lantern swings between the trees. Someone has found the old path. Mara lifts her pack and follows the light. Oren stays close behind. The bridge bends beneath their weight, but the ropes hold.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Tavi waited beside the ruined gate. Rain drifted through the broken arch. Ren held a lantern beneath his coat. “There is another entrance,” he whispered. Tavi shook her head. The map had shown only this passage, and the walls rose into darkness on both sides. From the courtyard came the sound of running water. She set her hand against the cold stone. A narrow crack opened beneath her fingers. Ren raised the lantern. Together they stepped through the wall and entered a garden where no rain fell.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Mara waits beside the narrow walkway. The river carries branches toward the sea. Behind her, Oren checks the straps on his pack. “We can cross at dawn,” he says. She studies the water without answering. A bell sounds from the village. Neither traveler moves until its final note fades. Beyond the bank, a lantern swings between the trees. Someone has found the old path. Mara lifts her pack and follows the light. Oren stays close behind. The walkway bends beneath their weight, but the ropes hold.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Tavi waited beside the ruined gate. Rain drifted through the broken arch. Ren held a lantern beneath his coat. “There is another entrance,” he whispered. Tavi shook her head. The map had shown only this passage, and the walls rose into darkness on both sides. From the courtyard came the sound of running water. She set her hand against the cold stone. A narrow crack opened beneath her fingers. Ren raised the lantern. Together they stepped through the wall and entered a garden where no rain fell.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Mara waits beside the narrow crossing. The river carries branches toward the sea. Behind her, Oren checks the straps on his pack. “We can cross at dawn,” he says. She studies the water without answering. A bell sounds from the village. Neither traveler moves until its final note fades. Beyond the bank, a lantern swings between the trees. Someone has found the old path. Mara lifts her pack and follows the light. Oren stays close behind. The crossing bends beneath their weight, but the ropes hold.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Tavi waited beside the ruined gate. Rain drifted through the broken arch. Ren held a lantern beneath his coat. “There is another entrance,” he whispered. Tavi shook her head. The map had shown only this passage, and the walls rose into darkness on both sides. From the courtyard came the sound of running water. She set her hand against the cold stone. A narrow crack opened beneath her fingers. Ren raised the lantern. Together they stepped through the wall and entered a garden where no rain fell.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Mara waits beside the narrow bridge. The river carries branches toward the sea. Behind her, Oren checks the straps on his pack. “We can cross at dawn,” he says. She studies the water without answering. A bell sounds from the village. Neither traveler moves until its final note fades. Beyond the bank, a lantern swings between the trees. Someone has found the old path. Mara lifts her pack and follows the light. Oren stays close behind. The bridge bends beneath their weight, but the ropes hold.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Tavi waited beside the ruined gate. Rain drifted through the broken arch. Ren held a lantern beneath his coat. “There is another entrance,” he whispered. Tavi shook her head. The map had shown only this passage, and the walls rose into darkness on both sides. From the courtyard came the sound of running water. She set her hand against the cold stone. A narrow crack opened beneath her fingers. Ren raised the lantern. Together they stepped through the wall and entered a garden where no rain fell.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Mara waits beside the narrow walkway. The river carries branches toward the sea. Behind her, Oren checks the straps on his pack. “We can cross at dawn,” he says. She studies the water without answering. A bell sounds from the village. Neither traveler moves until its final note fades. Beyond the bank, a lantern swings between the trees. Someone has found the old path. Mara lifts her pack and follows the light. Oren stays close behind. The walkway bends beneath their weight, but the ropes hold.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Tavi waited beside the ruined gate. Rain drifted through the broken arch. Ren held a lantern beneath his coat. “There is another entrance,” he whispered. Tavi shook her head. The map had shown only this passage, and the walls rose into darkness on both sides. From the courtyard came the sound of running water. She set her hand against the cold stone. A narrow crack opened beneath her fingers. Ren raised the lantern. Together they stepped through the wall and entered a garden where no rain fell.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Mara waits beside the narrow crossing. The river carries branches toward the sea. Behind her, Oren checks the straps on his pack. “We can cross at dawn,” he says. She studies the water without answering. A bell sounds from the village. Neither traveler moves until its final note fades. Beyond the bank, a lantern swings between the trees. Someone has found the old path. Mara lifts her pack and follows the light. Oren stays close behind. The crossing bends beneath their weight, but the ropes hold.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Tavi waited beside the ruined gate. Rain drifted through the broken arch. Ren held a lantern beneath his coat. “There is another entrance,” he whispered. Tavi shook her head. The map had shown only this passage, and the walls rose into darkness on both sides. From the courtyard came the sound of running water. She set her hand against the cold stone. A narrow crack opened beneath her fingers. Ren raised the lantern. Together they stepped through the wall and entered a garden where no rain fell.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Mara waits beside the narrow bridge. The river carries branches toward the sea. Behind her, Oren checks the straps on his pack. “We can cross at dawn,” he says. She studies the water without answering. A bell sounds from the village. Neither traveler moves until its final note fades. Beyond the bank, a lantern swings between the trees. Someone has found the old path. Mara lifts her pack and follows the light. Oren stays close behind. The bridge bends beneath their weight, but the ropes hold.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Tavi waited beside the ruined gate. Rain drifted through the broken arch. Ren held a lantern beneath his coat. “There is another entrance,” he whispered. Tavi shook her head. The map had shown only this passage, and the walls rose into darkness on both sides. From the courtyard came the sound of running water. She set her hand against the cold stone. A narrow crack opened beneath her fingers. Ren raised the lantern. Together they stepped through the wall and entered a garden where no rain fell.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Mara waits beside the narrow walkway. The river carries branches toward the sea. Behind her, Oren checks the straps on his pack. “We can cross at dawn,” he says. She studies the water without answering. A bell sounds from the village. Neither traveler moves until its final note fades. Beyond the bank, a lantern swings between the trees. Someone has found the old path. Mara lifts her pack and follows the light. Oren stays close behind. The walkway bends beneath their weight, but the ropes hold.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Tavi waited beside the ruined gate. Rain drifted through the broken arch. Ren held a lantern beneath his coat. “There is another entrance,” he whispered. Tavi shook her head. The map had shown only this passage, and the walls rose into darkness on both sides. From the courtyard came the sound of running water. She set her hand against the cold stone. A narrow crack opened beneath her fingers. Ren raised the lantern. Together they stepped through the wall and entered a garden where no rain fell.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Mara waits beside the narrow crossing. The river carries branches toward the sea. Behind her, Oren checks the straps on his pack. “We can cross at dawn,” he says. She studies the water without answering. A bell sounds from the village. Neither traveler moves until its final note fades. Beyond the bank, a lantern swings between the trees. Someone has found the old path. Mara lifts her pack and follows the light. Oren stays close behind. The crossing bends beneath their weight, but the ropes hold.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Tavi waited beside the ruined gate. Rain drifted through the broken arch. Ren held a lantern beneath his coat. “There is another entrance,” he whispered. Tavi shook her head. The map had shown only this passage, and the walls rose into darkness on both sides. From the courtyard came the sound of running water. She set her hand against the cold stone. A narrow crack opened beneath her fingers. Ren raised the lantern. Together they stepped through the wall and entered a garden where no rain fell.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Mara waits beside the narrow bridge. The river carries branches toward the sea. Behind her, Oren checks the straps on his pack. “We can cross at dawn,” he says. She studies the water without answering. A bell sounds from the village. Neither traveler moves until its final note fades. Beyond the bank, a lantern swings between the trees. Someone has found the old path. Mara lifts her pack and follows the light. Oren stays close behind. The bridge bends beneath their weight, but the ropes hold.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Tavi waited beside the ruined gate. Rain drifted through the broken arch. Ren held a lantern beneath his coat. “There is another entrance,” he whispered. Tavi shook her head. The map had shown only this passage, and the walls rose into darkness on both sides. From the courtyard came the sound of running water. She set her hand against the cold stone. A narrow crack opened beneath her fingers. Ren raised the lantern. Together they stepped through the wall and entered a garden where no rain fell.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Mara waits beside the narrow walkway. The river carries branches toward the sea. Behind her, Oren checks the straps on his pack. “We can cross at dawn,” he says. She studies the water without answering. A bell sounds from the village. Neither traveler moves until its final note fades. Beyond the bank, a lantern swings between the trees. Someone has found the old path. Mara lifts her pack and follows the light. Oren stays close behind. The walkway bends beneath their weight, but the ropes hold.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Tavi waited beside the ruined gate. Rain drifted through the broken arch. Ren held a lantern beneath his coat. “There is another entrance,” he whispered. Tavi shook her head. The map had shown only this passage, and the walls rose into darkness on both sides. From the courtyard came the sound of running water. She set her hand against the cold stone. A narrow crack opened beneath her fingers. Ren raised the lantern. Together they stepped through the wall and entered a garden where no rain fell.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Mara waits beside the narrow crossing. The river carries branches toward the sea. Behind her, Oren checks the straps on his pack. “We can cross at dawn,” he says. She studies the water without answering. A bell sounds from the village. Neither traveler moves until its final note fades. Beyond the bank, a lantern swings between the trees. Someone has found the old path. Mara lifts her pack and follows the light. Oren stays close behind. The crossing bends beneath their weight, but the ropes hold.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Tavi waited beside the ruined gate. Rain drifted through the broken arch. Ren held a lantern beneath his coat. “There is another entrance,” he whispered. Tavi shook her head. The map had shown only this passage, and the walls rose into darkness on both sides. From the courtyard came the sound of running water. She set her hand against the cold stone. A narrow crack opened beneath her fingers. Ren raised the lantern. Together they stepped through the wall and entered a garden where no rain fell.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Mara waits beside the narrow bridge. The river carries branches toward the sea. Behind her, Oren checks the straps on his pack. “We can cross at dawn,” he says. She studies the water without answering. A bell sounds from the village. Neither traveler moves until its final note fades. Beyond the bank, a lantern swings between the trees. Someone has found the old path. Mara lifts her pack and follows the light. Oren stays close behind. The bridge bends beneath their weight, but the ropes hold.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Tavi waited beside the ruined gate. Rain drifted through the broken arch. Ren held a lantern beneath his coat. “There is another entrance,” he whispered. Tavi shook her head. The map had shown only this passage, and the walls rose into darkness on both sides. From the courtyard came the sound of running water. She set her hand against the cold stone. A narrow crack opened beneath her fingers. Ren raised the lantern. Together they stepped through the wall and entered a garden where no rain fell.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Mara waits beside the narrow walkway. The river carries branches toward the sea. Behind her, Oren checks the straps on his pack. “We can cross at dawn,” he says. She studies the water without answering. A bell sounds from the village. Neither traveler moves until its final note fades. Beyond the bank, a lantern swings between the trees. Someone has found the old path. Mara lifts her pack and follows the light. Oren stays close behind. The walkway bends beneath their weight, but the ropes hold.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Tavi waited beside the ruined gate. Rain drifted through the broken arch. Ren held a lantern beneath his coat. “There is another entrance,” he whispered. Tavi shook her head. The map had shown only this passage, and the walls rose into darkness on both sides. From the courtyard came the sound of running water. She set her hand against the cold stone. A narrow crack opened beneath her fingers. Ren raised the lantern. Together they stepped through the wall and entered a garden where no rain fell.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Mara waits beside the narrow crossing. The river carries branches toward the sea. Behind her, Oren checks the straps on his pack. “We can cross at dawn,” he says. She studies the water without answering. A bell sounds from the village. Neither traveler moves until its final note fades. Beyond the bank, a lantern swings between the trees. Someone has found the old path. Mara lifts her pack and follows the light. Oren stays close behind. The crossing bends beneath their weight, but the ropes hold.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Tavi waited beside the ruined gate. Rain drifted through the broken arch. Ren held a lantern beneath his coat. “There is another entrance,” he whispered. Tavi shook her head. The map had shown only this passage, and the walls rose into darkness on both sides. From the courtyard came the sound of running water. She set her hand against the cold stone. A narrow crack opened beneath her fingers. Ren raised the lantern. Together they stepped through the wall and entered a garden where no rain fell.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Mara waits beside the narrow bridge. The river carries branches toward the sea. Behind her, Oren checks the straps on his pack. “We can cross at dawn,” he says. She studies the water without answering. A bell sounds from the village. Neither traveler moves until its final note fades. Beyond the bank, a lantern swings between the trees. Someone has found the old path. Mara lifts her pack and follows the light. Oren stays close behind. The bridge bends beneath their weight, but the ropes hold.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Tavi waited beside the ruined gate. Rain drifted through the broken arch. Ren held a lantern beneath his coat. “There is another entrance,” he whispered. Tavi shook her head. The map had shown only this passage, and the walls rose into darkness on both sides. From the courtyard came the sound of running water. She set her hand against the cold stone. A narrow crack opened beneath her fingers. Ren raised the lantern. Together they stepped through the wall and entered a garden where no rain fell.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Mara waits beside the narrow walkway. The river carries branches toward the sea. Behind her, Oren checks the straps on his pack. “We can cross at dawn,” he says. She studies the water without answering. A bell sounds from the village. Neither traveler moves until its final note fades. Beyond the bank, a lantern swings between the trees. Someone has found the old path. Mara lifts her pack and follows the light. Oren stays close behind. The walkway bends beneath their weight, but the ropes hold.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Tavi waited beside the ruined gate. Rain drifted through the broken arch. Ren held a lantern beneath his coat. “There is another entrance,” he whispered. Tavi shook her head. The map had shown only this passage, and the walls rose into darkness on both sides. From the courtyard came the sound of running water. She set her hand against the cold stone. A narrow crack opened beneath her fingers. Ren raised the lantern. Together they stepped through the wall and entered a garden where no rain fell.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Mara waits beside the narrow crossing. The river carries branches toward the sea. Behind her, Oren checks the straps on his pack. “We can cross at dawn,” he says. She studies the water without answering. A bell sounds from the village. Neither traveler moves until its final note fades. Beyond the bank, a lantern swings between the trees. Someone has found the old path. Mara lifts her pack and follows the light. Oren stays close behind. The crossing bends beneath their weight, but the ropes hold.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Tavi waited beside the ruined gate. Rain drifted through the broken arch. Ren held a lantern beneath his coat. “There is another entrance,” he whispered. Tavi shook her head. The map had shown only this passage, and the walls rose into darkness on both sides. From the courtyard came the sound of running water. She set her hand against the cold stone. A narrow crack opened beneath her fingers. Ren raised the lantern. Together they stepped through the wall and entered a garden where no rain fell.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Mara waits beside the narrow bridge. The river carries branches toward the sea. Behind her, Oren checks the straps on his pack. “We can cross at dawn,” he says. She studies the water without answering. A bell sounds from the village. Neither traveler moves until its final note fades. Beyond the bank, a lantern swings between the trees. Someone has found the old path. Mara lifts her pack and follows the light. Oren stays close behind. The bridge bends beneath their weight, but the ropes hold.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Tavi waited beside the ruined gate. Rain drifted through the broken arch. Ren held a lantern beneath his coat. “There is another entrance,” he whispered. Tavi shook her head. The map had shown only this passage, and the walls rose into darkness on both sides. From the courtyard came the sound of running water. She set her hand against the cold stone. A narrow crack opened beneath her fingers. Ren raised the lantern. Together they stepped through the wall and entered a garden where no rain fell.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Mara waits beside the narrow walkway. The river carries branches toward the sea. Behind her, Oren checks the straps on his pack. “We can cross at dawn,” he says. She studies the water without answering. A bell sounds from the village. Neither traveler moves until its final note fades. Beyond the bank, a lantern swings between the trees. Someone has found the old path. Mara lifts her pack and follows the light. Oren stays close behind. The walkway bends beneath their weight, but the ropes hold.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Tavi waited beside the ruined gate. Rain drifted through the broken arch. Ren held a lantern beneath his coat. “There is another entrance,” he whispered. Tavi shook her head. The map had shown only this passage, and the walls rose into darkness on both sides. From the courtyard came the sound of running water. She set her hand against the cold stone. A narrow crack opened beneath her fingers. Ren raised the lantern. Together they stepped through the wall and entered a garden where no rain fell.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Mara waits beside the narrow crossing. The river carries branches toward the sea. Behind her, Oren checks the straps on his pack. “We can cross at dawn,” he says. She studies the water without answering. A bell sounds from the village. Neither traveler moves until its final note fades. Beyond the bank, a lantern swings between the trees. Someone has found the old path. Mara lifts her pack and follows the light. Oren stays close behind. The crossing bends beneath their weight, but the ropes hold.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Tavi waited beside the ruined gate. Rain drifted through the broken arch. Ren held a lantern beneath his coat. “There is another entrance,” he whispered. Tavi shook her head. The map had shown only this passage, and the walls rose into darkness on both sides. From the courtyard came the sound of running water. She set her hand against the cold stone. A narrow crack opened beneath her fingers. Ren raised the lantern. Together they stepped through the wall and entered a garden where no rain fell.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Mara waits beside the narrow bridge. The river carries branches toward the sea. Behind her, Oren checks the straps on his pack. “We can cross at dawn,” he says. She studies the water without answering. A bell sounds from the village. Neither traveler moves until its final note fades. Beyond the bank, a lantern swings between the trees. Someone has found the old path. Mara lifts her pack and follows the light. Oren stays close behind. The bridge bends beneath their weight, but the ropes hold.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Tavi waited beside the ruined gate. Rain drifted through the broken arch. Ren held a lantern beneath his coat. “There is another entrance,” he whispered. Tavi shook her head. The map had shown only this passage, and the walls rose into darkness on both sides. From the courtyard came the sound of running water. She set her hand against the cold stone. A narrow crack opened beneath her fingers. Ren raised the lantern. Together they stepped through the wall and entered a garden where no rain fell.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Mara waits beside the narrow walkway. The river carries branches toward the sea. Behind her, Oren checks the straps on his pack. “We can cross at dawn,” he says. She studies the water without answering. A bell sounds from the village. Neither traveler moves until its final note fades. Beyond the bank, a lantern swings between the trees. Someone has found the old path. Mara lifts her pack and follows the light. Oren stays close behind. The walkway bends beneath their weight, but the ropes hold.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Tavi waited beside the ruined gate. Rain drifted through the broken arch. Ren held a lantern beneath his coat. “There is another entrance,” he whispered. Tavi shook her head. The map had shown only this passage, and the walls rose into darkness on both sides. From the courtyard came the sound of running water. She set her hand against the cold stone. A narrow crack opened beneath her fingers. Ren raised the lantern. Together they stepped through the wall and entered a garden where no rain fell.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Mara waits beside the narrow crossing. The river carries branches toward the sea. Behind her, Oren checks the straps on his pack. “We can cross at dawn,” he says. She studies the water without answering. A bell sounds from the village. Neither traveler moves until its final note fades. Beyond the bank, a lantern swings between the trees. Someone has found the old path. Mara lifts her pack and follows the light. Oren stays close behind. The crossing bends beneath their weight, but the ropes hold.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Tavi waited beside the ruined gate. Rain drifted through the broken arch. Ren held a lantern beneath his coat. “There is another entrance,” he whispered. Tavi shook her head. The map had shown only this passage, and the walls rose into darkness on both sides. From the courtyard came the sound of running water. She set her hand against the cold stone. A narrow crack opened beneath her fingers. Ren raised the lantern. Together they stepped through the wall and entered a garden where no rain fell.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Mara waits beside the narrow bridge. The river carries branches toward the sea. Behind her, Oren checks the straps on his pack. “We can cross at dawn,” he says. She studies the water without answering. A bell sounds from the village. Neither traveler moves until its final note fades. Beyond the bank, a lantern swings between the trees. Someone has found the old path. Mara lifts her pack and follows the light. Oren stays close behind. The bridge bends beneath their weight, but the ropes hold.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Tavi waited beside the ruined gate. Rain drifted through the broken arch. Ren held a lantern beneath his coat. “There is another entrance,” he whispered. Tavi shook her head. The map had shown only this passage, and the walls rose into darkness on both sides. From the courtyard came the sound of running water. She set her hand against the cold stone. A narrow crack opened beneath her fingers. Ren raised the lantern. Together they stepped through the wall and entered a garden where no rain fell.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Mara waits beside the narrow walkway. The river carries branches toward the sea. Behind her, Oren checks the straps on his pack. “We can cross at dawn,” he says. She studies the water without answering. A bell sounds from the village. Neither traveler moves until its final note fades. Beyond the bank, a lantern swings between the trees. Someone has found the old path. Mara lifts her pack and follows the light. Oren stays close behind. The walkway bends beneath their weight, but the ropes hold.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Tavi waited beside the ruined gate. Rain drifted through the broken arch. Ren held a lantern beneath his coat. “There is another entrance,” he whispered. Tavi shook her head. The map had shown only this passage, and the walls rose into darkness on both sides. From the courtyard came the sound of running water. She set her hand against the cold stone. A narrow crack opened beneath her fingers. Ren raised the lantern. Together they stepped through the wall and entered a garden where no rain fell.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Mara waits beside the narrow crossing. The river carries branches toward the sea. Behind her, Oren checks the straps on his pack. “We can cross at dawn,” he says. She studies the water without answering. A bell sounds from the village. Neither traveler moves until its final note fades. Beyond the bank, a lantern swings between the trees. Someone has found the old path. Mara lifts her pack and follows the light. Oren stays close behind. The crossing bends beneath their weight, but the ropes hold.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Tavi waited beside the ruined gate. Rain drifted through the broken arch. Ren held a lantern beneath his coat. “There is another entrance,” he whispered. Tavi shook her head. The map had shown only this passage, and the walls rose into darkness on both sides. From the courtyard came the sound of running water. She set her hand against the cold stone. A narrow crack opened beneath her fingers. Ren raised the lantern. Together they stepped through the wall and entered a garden where no rain fell.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Mara waits beside the narrow bridge. The river carries branches toward the sea. Behind her, Oren checks the straps on his pack. “We can cross at dawn,” he says. She studies the water without answering. A bell sounds from the village. Neither traveler moves until its final note fades. Beyond the bank, a lantern swings between the trees. Someone has found the old path. Mara lifts her pack and follows the light. Oren stays close behind. The bridge bends beneath their weight, but the ropes hold.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Tavi waited beside the ruined gate. Rain drifted through the broken arch. Ren held a lantern beneath his coat. “There is another entrance,” he whispered. Tavi shook her head. The map had shown only this passage, and the walls rose into darkness on both sides. From the courtyard came the sound of running water. She set her hand against the cold stone. A narrow crack opened beneath her fingers. Ren raised the lantern. Together they stepped through the wall and entered a garden where no rain fell.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Mara waits beside the narrow walkway. The river carries branches toward the sea. Behind her, Oren checks the straps on his pack. “We can cross at dawn,” he says. She studies the water without answering. A bell sounds from the village. Neither traveler moves until its final note fades. Beyond the bank, a lantern swings between the trees. Someone has found the old path. Mara lifts her pack and follows the light. Oren stays close behind. The walkway bends beneath their weight, but the ropes hold.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Tavi waited beside the ruined gate. Rain drifted through the broken arch. Ren held a lantern beneath his coat. “There is another entrance,” he whispered. Tavi shook her head. The map had shown only this passage, and the walls rose into darkness on both sides. From the courtyard came the sound of running water. She set her hand against the cold stone. A narrow crack opened beneath her fingers. Ren raised the lantern. Together they stepped through the wall and entered a garden where no rain fell.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Mara waits beside the narrow crossing. The river carries branches toward the sea. Behind her, Oren checks the straps on his pack. “We can cross at dawn,” he says. She studies the water without answering. A bell sounds from the village. Neither traveler moves until its final note fades. Beyond the bank, a lantern swings between the trees. Someone has found the old path. Mara lifts her pack and follows the light. Oren stays close behind. The crossing bends beneath their weight, but the ropes hold.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Tavi waited beside the ruined gate. Rain drifted through the broken arch. Ren held a lantern beneath his coat. “There is another entrance,” he whispered. Tavi shook her head. The map had shown only this passage, and the walls rose into darkness on both sides. From the courtyard came the sound of running water. She set her hand against the cold stone. A narrow crack opened beneath her fingers. Ren raised the lantern. Together they stepped through the wall and entered a garden where no rain fell.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Mara waits beside the narrow bridge. The river carries branches toward the sea. Behind her, Oren checks the straps on his pack. “We can cross at dawn,” he says. She studies the water without answering. A bell sounds from the village. Neither traveler moves until its final note fades. Beyond the bank, a lantern swings between the trees. Someone has found the old path. Mara lifts her pack and follows the light. Oren stays close behind. The bridge bends beneath their weight, but the ropes hold.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Tavi waited beside the ruined gate. Rain drifted through the broken arch. Ren held a lantern beneath his coat. “There is another entrance,” he whispered. Tavi shook her head. The map had shown only this passage, and the walls rose into darkness on both sides. From the courtyard came the sound of running water. She set her hand against the cold stone. A narrow crack opened beneath her fingers. Ren raised the lantern. Together they stepped through the wall and entered a garden where no rain fell.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Mara waits beside the narrow walkway. The river carries branches toward the sea. Behind her, Oren checks the straps on his pack. “We can cross at dawn,” he says. She studies the water without answering. A bell sounds from the village. Neither traveler moves until its final note fades. Beyond the bank, a lantern swings between the trees. Someone has found the old path. Mara lifts her pack and follows the light. Oren stays close behind. The walkway bends beneath their weight, but the ropes hold.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Tavi waited beside the ruined gate. Rain drifted through the broken arch. Ren held a lantern beneath his coat. “There is another entrance,” he whispered. Tavi shook her head. The map had shown only this passage, and the walls rose into darkness on both sides. From the courtyard came the sound of running water. She set her hand against the cold stone. A narrow crack opened beneath her fingers. Ren raised the lantern. Together they stepped through the wall and entered a garden where no rain fell.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Mara waits beside the narrow crossing. The river carries branches toward the sea. Behind her, Oren checks the straps on his pack. “We can cross at dawn,” he says. She studies the water without answering. A bell sounds from the village. Neither traveler moves until its final note fades. Beyond the bank, a lantern swings between the trees. Someone has found the old path. Mara lifts her pack and follows the light. Oren stays close behind. The crossing bends beneath their weight, but the ropes hold.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Tavi waited beside the ruined gate. Rain drifted through the broken arch. Ren held a lantern beneath his coat. “There is another entrance,” he whispered. Tavi shook her head. The map had shown only this passage, and the walls rose into darkness on both sides. From the courtyard came the sound of running water. She set her hand against the cold stone. A narrow crack opened beneath her fingers. Ren raised the lantern. Together they stepped through the wall and entered a garden where no rain fell.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Mara waits beside the narrow bridge. The river carries branches toward the sea. Behind her, Oren checks the straps on his pack. “We can cross at dawn,” he says. She studies the water without answering. A bell sounds from the village. Neither traveler moves until its final note fades. Beyond the bank, a lantern swings between the trees. Someone has found the old path. Mara lifts her pack and follows the light. Oren stays close behind. The bridge bends beneath their weight, but the ropes hold.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Tavi waited beside the ruined gate. Rain drifted through the broken arch. Ren held a lantern beneath his coat. “There is another entrance,” he whispered. Tavi shook her head. The map had shown only this passage, and the walls rose into darkness on both sides. From the courtyard came the sound of running water. She set her hand against the cold stone. A narrow crack opened beneath her fingers. Ren raised the lantern. Together they stepped through the wall and entered a garden where no rain fell.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Mara waits beside the narrow walkway. The river carries branches toward the sea. Behind her, Oren checks the straps on his pack. “We can cross at dawn,” he says. She studies the water without answering. A bell sounds from the village. Neither traveler moves until its final note fades. Beyond the bank, a lantern swings between the trees. Someone has found the old path. Mara lifts her pack and follows the light. Oren stays close behind. The walkway bends beneath their weight, but the ropes hold.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Tavi waited beside the ruined gate. Rain drifted through the broken arch. Ren held a lantern beneath his coat. “There is another entrance,” he whispered. Tavi shook her head. The map had shown only this passage, and the walls rose into darkness on both sides. From the courtyard came the sound of running water. She set her hand against the cold stone. A narrow crack opened beneath her fingers. Ren raised the lantern. Together they stepped through the wall and entered a garden where no rain fell.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Mara waits beside the narrow crossing. The river carries branches toward the sea. Behind her, Oren checks the straps on his pack. “We can cross at dawn,” he says. She studies the water without answering. A bell sounds from the village. Neither traveler moves until its final note fades. Beyond the bank, a lantern swings between the trees. Someone has found the old path. Mara lifts her pack and follows the light. Oren stays close behind. The crossing bends beneath their weight, but the ropes hold.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Tavi waited beside the ruined gate. Rain drifted through the broken arch. Ren held a lantern beneath his coat. “There is another entrance,” he whispered. Tavi shook her head. The map had shown only this passage, and the walls rose into darkness on both sides. From the courtyard came the sound of running water. She set her hand against the cold stone. A narrow crack opened beneath her fingers. Ren raised the lantern. Together they stepped through the wall and entered a garden where no rain fell.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Mara waits beside the narrow bridge. The river carries branches toward the sea. Behind her, Oren checks the straps on his pack. “We can cross at dawn,” he says. She studies the water without answering. A bell sounds from the village. Neither traveler moves until its final note fades. Beyond the bank, a lantern swings between the trees. Someone has found the old path. Mara lifts her pack and follows the light. Oren stays close behind. The bridge bends beneath their weight, but the ropes hold.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Tavi waited beside the ruined gate. Rain drifted through the broken arch. Ren held a lantern beneath his coat. “There is another entrance,” he whispered. Tavi shook her head. The map had shown only this passage, and the walls rose into darkness on both sides. From the courtyard came the sound of running water. She set her hand against the cold stone. A narrow crack opened beneath her fingers. Ren raised the lantern. Together they stepped through the wall and entered a garden where no rain fell.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Mara waits beside the narrow walkway. The river carries branches toward the sea. Behind her, Oren checks the straps on his pack. “We can cross at dawn,” he says. She studies the water without answering. A bell sounds from the village. Neither traveler moves until its final note fades. Beyond the bank, a lantern swings between the trees. Someone has found the old path. Mara lifts her pack and follows the light. Oren stays close behind. The walkway bends beneath their weight, but the ropes hold.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Tavi waited beside the ruined gate. Rain drifted through the broken arch. Ren held a lantern beneath his coat. “There is another entrance,” he whispered. Tavi shook her head. The map had shown only this passage, and the walls rose into darkness on both sides. From the courtyard came the sound of running water. She set her hand against the cold stone. A narrow crack opened beneath her fingers. Ren raised the lantern. Together they stepped through the wall and entered a garden where no rain fell.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Mara waits beside the narrow crossing. The river carries branches toward the sea. Behind her, Oren checks the straps on his pack. “We can cross at dawn,” he says. She studies the water without answering. A bell sounds from the village. Neither traveler moves until its final note fades. Beyond the bank, a lantern swings between the trees. Someone has found the old path. Mara lifts her pack and follows the light. Oren stays close behind. The crossing bends beneath their weight, but the ropes hold.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Tavi waited beside the ruined gate. Rain drifted through the broken arch. Ren held a lantern beneath his coat. “There is another entrance,” he whispered. Tavi shook her head. The map had shown only this passage, and the walls rose into darkness on both sides. From the courtyard came the sound of running water. She set her hand against the cold stone. A narrow crack opened beneath her fingers. Ren raised the lantern. Together they stepped through the wall and entered a garden where no rain fell.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Mara waits beside the narrow bridge. The river carries branches toward the sea. Behind her, Oren checks the straps on his pack. “We can cross at dawn,” he says. She studies the water without answering. A bell sounds from the village. Neither traveler moves until its final note fades. Beyond the bank, a lantern swings between the trees. Someone has found the old path. Mara lifts her pack and follows the light. Oren stays close behind. The bridge bends beneath their weight, but the ropes hold.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Tavi waited beside the ruined gate. Rain drifted through the broken arch. Ren held a lantern beneath his coat. “There is another entrance,” he whispered. Tavi shook her head. The map had shown only this passage, and the walls rose into darkness on both sides. From the courtyard came the sound of running water. She set her hand against the cold stone. A narrow crack opened beneath her fingers. Ren raised the lantern. Together they stepped through the wall and entered a garden where no rain fell.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Mara waits beside the narrow walkway. The river carries branches toward the sea. Behind her, Oren checks the straps on his pack. “We can cross at dawn,” he says. She studies the water without answering. A bell sounds from the village. Neither traveler moves until its final note fades. Beyond the bank, a lantern swings between the trees. Someone has found the old path. Mara lifts her pack and follows the light. Oren stays close behind. The walkway bends beneath their weight, but the ropes hold.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Tavi waited beside the ruined gate. Rain drifted through the broken arch. Ren held a lantern beneath his coat. “There is another entrance,” he whispered. Tavi shook her head. The map had shown only this passage, and the walls rose into darkness on both sides. From the courtyard came the sound of running water. She set her hand against the cold stone. A narrow crack opened beneath her fingers. Ren raised the lantern. Together they stepped through the wall and entered a garden where no rain fell.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Mara waits beside the narrow crossing. The river carries branches toward the sea. Behind her, Oren checks the straps on his pack. “We can cross at dawn,” he says. She studies the water without answering. A bell sounds from the village. Neither traveler moves until its final note fades. Beyond the bank, a lantern swings between the trees. Someone has found the old path. Mara lifts her pack and follows the light. Oren stays close behind. The crossing bends beneath their weight, but the ropes hold.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Tavi waited beside the ruined gate. Rain drifted through the broken arch. Ren held a lantern beneath his coat. “There is another entrance,” he whispered. Tavi shook her head. The map had shown only this passage, and the walls rose into darkness on both sides. From the courtyard came the sound of running water. She set her hand against the cold stone. A narrow crack opened beneath her fingers. Ren raised the lantern. Together they stepped through the wall and entered a garden where no rain fell.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Mara waits beside the narrow bridge. The river carries branches toward the sea. Behind her, Oren checks the straps on his pack. “We can cross at dawn,” he says. She studies the water without answering. A bell sounds from the village. Neither traveler moves until its final note fades. Beyond the bank, a lantern swings between the trees. Someone has found the old path. Mara lifts her pack and follows the light. Oren stays close behind. The bridge bends beneath their weight, but the ropes hold.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Tavi waited beside the ruined gate. Rain drifted through the broken arch. Ren held a lantern beneath his coat. “There is another entrance,” he whispered. Tavi shook her head. The map had shown only this passage, and the walls rose into darkness on both sides. From the courtyard came the sound of running water. She set her hand against the cold stone. A narrow crack opened beneath her fingers. Ren raised the lantern. Together they stepped through the wall and entered a garden where no rain fell.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Mara waits beside the narrow walkway. The river carries branches toward the sea. Behind her, Oren checks the straps on his pack. “We can cross at dawn,” he says. She studies the water without answering. A bell sounds from the village. Neither traveler moves until its final note fades. Beyond the bank, a lantern swings between the trees. Someone has found the old path. Mara lifts her pack and follows the light. Oren stays close behind. The walkway bends beneath their weight, but the ropes hold.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Tavi waited beside the ruined gate. Rain drifted through the broken arch. Ren held a lantern beneath his coat. “There is another entrance,” he whispered. Tavi shook her head. The map had shown only this passage, and the walls rose into darkness on both sides. From the courtyard came the sound of running water. She set her hand against the cold stone. A narrow crack opened beneath her fingers. Ren raised the lantern. Together they stepped through the wall and entered a garden where no rain fell.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Mara waits beside the narrow crossing. The river carries branches toward the sea. Behind her, Oren checks the straps on his pack. “We can cross at dawn,” he says. She studies the water without answering. A bell sounds from the village. Neither traveler moves until its final note fades. Beyond the bank, a lantern swings between the trees. Someone has found the old path. Mara lifts her pack and follows the light. Oren stays close behind. The crossing bends beneath their weight, but the ropes hold.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Tavi waited beside the ruined gate. Rain drifted through the broken arch. Ren held a lantern beneath his coat. “There is another entrance,” he whispered. Tavi shook her head. The map had shown only this passage, and the walls rose into darkness on both sides. From the courtyard came the sound of running water. She set her hand against the cold stone. A narrow crack opened beneath her fingers. Ren raised the lantern. Together they stepped through the wall and entered a garden where no rain fell.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Mara waits beside the narrow bridge. The river carries branches toward the sea. Behind her, Oren checks the straps on his pack. “We can cross at dawn,” he says. She studies the water without answering. A bell sounds from the village. Neither traveler moves until its final note fades. Beyond the bank, a lantern swings between the trees. Someone has found the old path. Mara lifts her pack and follows the light. Oren stays close behind. The bridge bends beneath their weight, but the ropes hold.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Tavi waited beside the ruined gate. Rain drifted through the broken arch. Ren held a lantern beneath his coat. “There is another entrance,” he whispered. Tavi shook her head. The map had shown only this passage, and the walls rose into darkness on both sides. From the courtyard came the sound of running water. She set her hand against the cold stone. A narrow crack opened beneath her fingers. Ren raised the lantern. Together they stepped through the wall and entered a garden where no rain fell.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Mara waits beside the narrow walkway. The river carries branches toward the sea. Behind her, Oren checks the straps on his pack. “We can cross at dawn,” he says. She studies the water without answering. A bell sounds from the village. Neither traveler moves until its final note fades. Beyond the bank, a lantern swings between the trees. Someone has found the old path. Mara lifts her pack and follows the light. Oren stays close behind. The walkway bends beneath their weight, but the ropes hold.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Tavi waited beside the ruined gate. Rain drifted through the broken arch. Ren held a lantern beneath his coat. “There is another entrance,” he whispered. Tavi shook her head. The map had shown only this passage, and the walls rose into darkness on both sides. From the courtyard came the sound of running water. She set her hand against the cold stone. A narrow crack opened beneath her fingers. Ren raised the lantern. Together they stepped through the wall and entered a garden where no rain fell.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Mara waits beside the narrow crossing. The river carries branches toward the sea. Behind her, Oren checks the straps on his pack. “We can cross at dawn,” he says. She studies the water without answering. A bell sounds from the village. Neither traveler moves until its final note fades. Beyond the bank, a lantern swings between the trees. Someone has found the old path. Mara lifts her pack and follows the light. Oren stays close behind. The crossing bends beneath their weight, but the ropes hold.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Tavi waited beside the ruined gate. Rain drifted through the broken arch. Ren held a lantern beneath his coat. “There is another entrance,” he whispered. Tavi shook her head. The map had shown only this passage, and the walls rose into darkness on both sides. From the courtyard came the sound of running water. She set her hand against the cold stone. A narrow crack opened beneath her fingers. Ren raised the lantern. Together they stepped through the wall and entered a garden where no rain fell.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Mara waits beside the narrow bridge. The river carries branches toward the sea. Behind her, Oren checks the straps on his pack. “We can cross at dawn,” he says. She studies the water without answering. A bell sounds from the village. Neither traveler moves until its final note fades. Beyond the bank, a lantern swings between the trees. Someone has found the old path. Mara lifts her pack and follows the light. Oren stays close behind. The bridge bends beneath their weight, but the ropes hold.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Tavi waited beside the ruined gate. Rain drifted through the broken arch. Ren held a lantern beneath his coat. “There is another entrance,” he whispered. Tavi shook her head. The map had shown only this passage, and the walls rose into darkness on both sides. From the courtyard came the sound of running water. She set her hand against the cold stone. A narrow crack opened beneath her fingers. Ren raised the lantern. Together they stepped through the wall and entered a garden where no rain fell.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Mara waits beside the narrow walkway. The river carries branches toward the sea. Behind her, Oren checks the straps on his pack. “We can cross at dawn,” he says. She studies the water without answering. A bell sounds from the village. Neither traveler moves until its final note fades. Beyond the bank, a lantern swings between the trees. Someone has found the old path. Mara lifts her pack and follows the light. Oren stays close behind. The walkway bends beneath their weight, but the ropes hold.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Tavi waited beside the ruined gate. Rain drifted through the broken arch. Ren held a lantern beneath his coat. “There is another entrance,” he whispered. Tavi shook her head. The map had shown only this passage, and the walls rose into darkness on both sides. From the courtyard came the sound of running water. She set her hand against the cold stone. A narrow crack opened beneath her fingers. Ren raised the lantern. Together they stepped through the wall and entered a garden where no rain fell.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Mara waits beside the narrow crossing. The river carries branches toward the sea. Behind her, Oren checks the straps on his pack. “We can cross at dawn,” he says. She studies the water without answering. A bell sounds from the village. Neither traveler moves until its final note fades. Beyond the bank, a lantern swings between the trees. Someone has found the old path. Mara lifts her pack and follows the light. Oren stays close behind. The crossing bends beneath their weight, but the ropes hold.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Tavi waited beside the ruined gate. Rain drifted through the broken arch. Ren held a lantern beneath his coat. “There is another entrance,” he whispered. Tavi shook her head. The map had shown only this passage, and the walls rose into darkness on both sides. From the courtyard came the sound of running water. She set her hand against the cold stone. A narrow crack opened beneath her fingers. Ren raised the lantern. Together they stepped through the wall and entered a garden where no rain fell.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Mara waits beside the narrow bridge. The river carries branches toward the sea. Behind her, Oren checks the straps on his pack. “We can cross at dawn,” he says. She studies the water without answering. A bell sounds from the village. Neither traveler moves until its final note fades. Beyond the bank, a lantern swings between the trees. Someone has found the old path. Mara lifts her pack and follows the light. Oren stays close behind. The bridge bends beneath their weight, but the ropes hold.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Tavi waited beside the ruined gate. Rain drifted through the broken arch. Ren held a lantern beneath his coat. “There is another entrance,” he whispered. Tavi shook her head. The map had shown only this passage, and the walls rose into darkness on both sides. From the courtyard came the sound of running water. She set her hand against the cold stone. A narrow crack opened beneath her fingers. Ren raised the lantern. Together they stepped through the wall and entered a garden where no rain fell.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Mara waits beside the narrow walkway. The river carries branches toward the sea. Behind her, Oren checks the straps on his pack. “We can cross at dawn,” he says. She studies the water without answering. A bell sounds from the village. Neither traveler moves until its final note fades. Beyond the bank, a lantern swings between the trees. Someone has found the old path. Mara lifts her pack and follows the light. Oren stays close behind. The walkway bends beneath their weight, but the ropes hold.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Tavi waited beside the ruined gate. Rain drifted through the broken arch. Ren held a lantern beneath his coat. “There is another entrance,” he whispered. Tavi shook her head. The map had shown only this passage, and the walls rose into darkness on both sides. From the courtyard came the sound of running water. She set her hand against the cold stone. A narrow crack opened beneath her fingers. Ren raised the lantern. Together they stepped through the wall and entered a garden where no rain fell.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Mara waits beside the narrow crossing. The river carries branches toward the sea. Behind her, Oren checks the straps on his pack. “We can cross at dawn,” he says. She studies the water without answering. A bell sounds from the village. Neither traveler moves until its final note fades. Beyond the bank, a lantern swings between the trees. Someone has found the old path. Mara lifts her pack and follows the light. Oren stays close behind. The crossing bends beneath their weight, but the ropes hold.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Tavi waited beside the ruined gate. Rain drifted through the broken arch. Ren held a lantern beneath his coat. “There is another entrance,” he whispered. Tavi shook her head. The map had shown only this passage, and the walls rose into darkness on both sides. From the courtyard came the sound of running water. She set her hand against the cold stone. A narrow crack opened beneath her fingers. Ren raised the lantern. Together they stepped through the wall and entered a garden where no rain fell.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Mara waits beside the narrow bridge. The river carries branches toward the sea. Behind her, Oren checks the straps on his pack. “We can cross at dawn,” he says. She studies the water without answering. A bell sounds from the village. Neither traveler moves until its final note fades. Beyond the bank, a lantern swings between the trees. Someone has found the old path. Mara lifts her pack and follows the light. Oren stays close behind. The bridge bends beneath their weight, but the ropes hold.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Tavi waited beside the ruined gate. Rain drifted through the broken arch. Ren held a lantern beneath his coat. “There is another entrance,” he whispered. Tavi shook her head. The map had shown only this passage, and the walls rose into darkness on both sides. From the courtyard came the sound of running water. She set her hand against the cold stone. A narrow crack opened beneath her fingers. Ren raised the lantern. Together they stepped through the wall and entered a garden where no rain fell.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Mara waits beside the narrow walkway. The river carries branches toward the sea. Behind her, Oren checks the straps on his pack. “We can cross at dawn,” he says. She studies the water without answering. A bell sounds from the village. Neither traveler moves until its final note fades. Beyond the bank, a lantern swings between the trees. Someone has found the old path. Mara lifts her pack and follows the light. Oren stays close behind. The walkway bends beneath their weight, but the ropes hold.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Tavi waited beside the ruined gate. Rain drifted through the broken arch. Ren held a lantern beneath his coat. “There is another entrance,” he whispered. Tavi shook her head. The map had shown only this passage, and the walls rose into darkness on both sides. From the courtyard came the sound of running water. She set her hand against the cold stone. A narrow crack opened beneath her fingers. Ren raised the lantern. Together they stepped through the wall and entered a garden where no rain fell.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Mara waits beside the narrow crossing. The river carries branches toward the sea. Behind her, Oren checks the straps on his pack. “We can cross at dawn,” he says. She studies the water without answering. A bell sounds from the village. Neither traveler moves until its final note fades. Beyond the bank, a lantern swings between the trees. Someone has found the old path. Mara lifts her pack and follows the light. Oren stays close behind. The crossing bends beneath their weight, but the ropes hold.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Tavi waited beside the ruined gate. Rain drifted through the broken arch. Ren held a lantern beneath his coat. “There is another entrance,” he whispered. Tavi shook her head. The map had shown only this passage, and the walls rose into darkness on both sides. From the courtyard came the sound of running water. She set her hand against the cold stone. A narrow crack opened beneath her fingers. Ren raised the lantern. Together they stepped through the wall and entered a garden where no rain fell.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Mara waits beside the narrow bridge. The river carries branches toward the sea. Behind her, Oren checks the straps on his pack. “We can cross at dawn,” he says. She studies the water without answering. A bell sounds from the village. Neither traveler moves until its final note fades. Beyond the bank, a lantern swings between the trees. Someone has found the old path. Mara lifts her pack and follows the light. Oren stays close behind. The bridge bends beneath their weight, but the ropes hold.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Tavi waited beside the ruined gate. Rain drifted through the broken arch. Ren held a lantern beneath his coat. “There is another entrance,” he whispered. Tavi shook her head. The map had shown only this passage, and the walls rose into darkness on both sides. From the courtyard came the sound of running water. She set her hand against the cold stone. A narrow crack opened beneath her fingers. Ren raised the lantern. Together they stepped through the wall and entered a garden where no rain fell.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Mara waits beside the narrow walkway. The river carries branches toward the sea. Behind her, Oren checks the straps on his pack. “We can cross at dawn,” he says. She studies the water without answering. A bell sounds from the village. Neither traveler moves until its final note fades. Beyond the bank, a lantern swings between the trees. Someone has found the old path. Mara lifts her pack and follows the light. Oren stays close behind. The walkway bends beneath their weight, but the ropes hold.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Tavi waited beside the ruined gate. Rain drifted through the broken arch. Ren held a lantern beneath his coat. “There is another entrance,” he whispered. Tavi shook her head. The map had shown only this passage, and the walls rose into darkness on both sides. From the courtyard came the sound of running water. She set her hand against the cold stone. A narrow crack opened beneath her fingers. Ren raised the lantern. Together they stepped through the wall and entered a garden where no rain fell.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Mara waits beside the narrow crossing. The river carries branches toward the sea. Behind her, Oren checks the straps on his pack. “We can cross at dawn,” he says. She studies the water without answering. A bell sounds from the village. Neither traveler moves until its final note fades. Beyond the bank, a lantern swings between the trees. Someone has found the old path. Mara lifts her pack and follows the light. Oren stays close behind. The crossing bends beneath their weight, but the ropes hold.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Tavi waited beside the ruined gate. Rain drifted through the broken arch. Ren held a lantern beneath his coat. “There is another entrance,” he whispered. Tavi shook her head. The map had shown only this passage, and the walls rose into darkness on both sides. From the courtyard came the sound of running water. She set her hand against the cold stone. A narrow crack opened beneath her fingers. Ren raised the lantern. Together they stepped through the wall and entered a garden where no rain fell.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Mara waits beside the narrow bridge. The river carries branches toward the sea. Behind her, Oren checks the straps on his pack. “We can cross at dawn,” he says. She studies the water without answering. A bell sounds from the village. Neither traveler moves until its final note fades. Beyond the bank, a lantern swings between the trees. Someone has found the old path. Mara lifts her pack and follows the light. Oren stays close behind. The bridge bends beneath their weight, but the ropes hold.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Tavi waited beside the ruined gate. Rain drifted through the broken arch. Ren held a lantern beneath his coat. “There is another entrance,” he whispered. Tavi shook her head. The map had shown only this passage, and the walls rose into darkness on both sides. From the courtyard came the sound of running water. She set her hand against the cold stone. A narrow crack opened beneath her fingers. Ren raised the lantern. Together they stepped through the wall and entered a garden where no rain fell.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Mara waits beside the narrow walkway. The river carries branches toward the sea. Behind her, Oren checks the straps on his pack. “We can cross at dawn,” he says. She studies the water without answering. A bell sounds from the village. Neither traveler moves until its final note fades. Beyond the bank, a lantern swings between the trees. Someone has found the old path. Mara lifts her pack and follows the light. Oren stays close behind. The walkway bends beneath their weight, but the ropes hold.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Tavi waited beside the ruined gate. Rain drifted through the broken arch. Ren held a lantern beneath his coat. “There is another entrance,” he whispered. Tavi shook her head. The map had shown only this passage, and the walls rose into darkness on both sides. From the courtyard came the sound of running water. She set her hand against the cold stone. A narrow crack opened beneath her fingers. Ren raised the lantern. Together they stepped through the wall and entered a garden where no rain fell.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Mara waits beside the narrow crossing. The river carries branches toward the sea. Behind her, Oren checks the straps on his pack. “We can cross at dawn,” he says. She studies the water without answering. A bell sounds from the village. Neither traveler moves until its final note fades. Beyond the bank, a lantern swings between the trees. Someone has found the old path. Mara lifts her pack and follows the light. Oren stays close behind. The crossing bends beneath their weight, but the ropes hold.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Tavi waited beside the ruined gate. Rain drifted through the broken arch. Ren held a lantern beneath his coat. “There is another entrance,” he whispered. Tavi shook her head. The map had shown only this passage, and the walls rose into darkness on both sides. From the courtyard came the sound of running water. She set her hand against the cold stone. A narrow crack opened beneath her fingers. Ren raised the lantern. Together they stepped through the wall and entered a garden where no rain fell.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Mara waits beside the narrow bridge. The river carries branches toward the sea. Behind her, Oren checks the straps on his pack. “We can cross at dawn,” he says. She studies the water without answering. A bell sounds from the village. Neither traveler moves until its final note fades. Beyond the bank, a lantern swings between the trees. Someone has found the old path. Mara lifts her pack and follows the light. Oren stays close behind. The bridge bends beneath their weight, but the ropes hold.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Tavi waited beside the ruined gate. Rain drifted through the broken arch. Ren held a lantern beneath his coat. “There is another entrance,” he whispered. Tavi shook her head. The map had shown only this passage, and the walls rose into darkness on both sides. From the courtyard came the sound of running water. She set her hand against the cold stone. A narrow crack opened beneath her fingers. Ren raised the lantern. Together they stepped through the wall and entered a garden where no rain fell.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Mara waits beside the narrow walkway. The river carries branches toward the sea. Behind her, Oren checks the straps on his pack. “We can cross at dawn,” he says. She studies the water without answering. A bell sounds from the village. Neither traveler moves until its final note fades. Beyond the bank, a lantern swings between the trees. Someone has found the old path. Mara lifts her pack and follows the light. Oren stays close behind. The walkway bends beneath their weight, but the ropes hold.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Tavi waited beside the ruined gate. Rain drifted through the broken arch. Ren held a lantern beneath his coat. “There is another entrance,” he whispered. Tavi shook her head. The map had shown only this passage, and the walls rose into darkness on both sides. From the courtyard came the sound of running water. She set her hand against the cold stone. A narrow crack opened beneath her fingers. Ren raised the lantern. Together they stepped through the wall and entered a garden where no rain fell.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Mara waits beside the narrow crossing. The river carries branches toward the sea. Behind her, Oren checks the straps on his pack. “We can cross at dawn,” he says. She studies the water without answering. A bell sounds from the village. Neither traveler moves until its final note fades. Beyond the bank, a lantern swings between the trees. Someone has found the old path. Mara lifts her pack and follows the light. Oren stays close behind. The crossing bends beneath their weight, but the ropes hold.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Tavi waited beside the ruined gate. Rain drifted through the broken arch. Ren held a lantern beneath his coat. “There is another entrance,” he whispered. Tavi shook her head. The map had shown only this passage, and the walls rose into darkness on both sides. From the courtyard came the sound of running water. She set her hand against the cold stone. A narrow crack opened beneath her fingers. Ren raised the lantern. Together they stepped through the wall and entered a garden where no rain fell.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Mara waits beside the narrow bridge. The river carries branches toward the sea. Behind her, Oren checks the straps on his pack. “We can cross at dawn,” he says. She studies the water without answering. A bell sounds from the village. Neither traveler moves until its final note fades. Beyond the bank, a lantern swings between the trees. Someone has found the old path. Mara lifts her pack and follows the light. Oren stays close behind. The bridge bends beneath their weight, but the ropes hold.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Tavi waited beside the ruined gate. Rain drifted through the broken arch. Ren held a lantern beneath his coat. “There is another entrance,” he whispered. Tavi shook her head. The map had shown only this passage, and the walls rose into darkness on both sides. From the courtyard came the sound of running water. She set her hand against the cold stone. A narrow crack opened beneath her fingers. Ren raised the lantern. Together they stepped through the wall and entered a garden where no rain fell.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Mara waits beside the narrow walkway. The river carries branches toward the sea. Behind her, Oren checks the straps on his pack. “We can cross at dawn,” he says. She studies the water without answering. A bell sounds from the village. Neither traveler moves until its final note fades. Beyond the bank, a lantern swings between the trees. Someone has found the old path. Mara lifts her pack and follows the light. Oren stays close behind. The walkway bends beneath their weight, but the ropes hold.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Tavi waited beside the ruined gate. Rain drifted through the broken arch. Ren held a lantern beneath his coat. “There is another entrance,” he whispered. Tavi shook her head. The map had shown only this passage, and the walls rose into darkness on both sides. From the courtyard came the sound of running water. She set her hand against the cold stone. A narrow crack opened beneath her fingers. Ren raised the lantern. Together they stepped through the wall and entered a garden where no rain fell.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Mara waits beside the narrow crossing. The river carries branches toward the sea. Behind her, Oren checks the straps on his pack. “We can cross at dawn,” he says. She studies the water without answering. A bell sounds from the village. Neither traveler moves until its final note fades. Beyond the bank, a lantern swings between the trees. Someone has found the old path. Mara lifts her pack and follows the light. Oren stays close behind. The crossing bends beneath their weight, but the ropes hold.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Tavi waited beside the ruined gate. Rain drifted through the broken arch. Ren held a lantern beneath his coat. “There is another entrance,” he whispered. Tavi shook her head. The map had shown only this passage, and the walls rose into darkness on both sides. From the courtyard came the sound of running water. She set her hand against the cold stone. A narrow crack opened beneath her fingers. Ren raised the lantern. Together they stepped through the wall and entered a garden where no rain fell.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Mara waits beside the narrow bridge. The river carries branches toward the sea. Behind her, Oren checks the straps on his pack. “We can cross at dawn,” he says. She studies the water without answering. A bell sounds from the village. Neither traveler moves until its final note fades. Beyond the bank, a lantern swings between the trees. Someone has found the old path. Mara lifts her pack and follows the light. Oren stays close behind. The bridge bends beneath their weight, but the ropes hold.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Tavi waited beside the ruined gate. Rain drifted through the broken arch. Ren held a lantern beneath his coat. “There is another entrance,” he whispered. Tavi shook her head. The map had shown only this passage, and the walls rose into darkness on both sides. From the courtyard came the sound of running water. She set her hand against the cold stone. A narrow crack opened beneath her fingers. Ren raised the lantern. Together they stepped through the wall and entered a garden where no rain fell.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Mara waits beside the narrow walkway. The river carries branches toward the sea. Behind her, Oren checks the straps on his pack. “We can cross at dawn,” he says. She studies the water without answering. A bell sounds from the village. Neither traveler moves until its final note fades. Beyond the bank, a lantern swings between the trees. Someone has found the old path. Mara lifts her pack and follows the light. Oren stays close behind. The walkway bends beneath their weight, but the ropes hold.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Tavi waited beside the ruined gate. Rain drifted through the broken arch. Ren held a lantern beneath his coat. “There is another entrance,” he whispered. Tavi shook her head. The map had shown only this passage, and the walls rose into darkness on both sides. From the courtyard came the sound of running water. She set her hand against the cold stone. A narrow crack opened beneath her fingers. Ren raised the lantern. Together they stepped through the wall and entered a garden where no rain fell.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Mara waits beside the narrow crossing. The river carries branches toward the sea. Behind her, Oren checks the straps on his pack. “We can cross at dawn,” he says. She studies the water without answering. A bell sounds from the village. Neither traveler moves until its final note fades. Beyond the bank, a lantern swings between the trees. Someone has found the old path. Mara lifts her pack and follows the light. Oren stays close behind. The crossing bends beneath their weight, but the ropes hold.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Tavi waited beside the ruined gate. Rain drifted through the broken arch. Ren held a lantern beneath his coat. “There is another entrance,” he whispered. Tavi shook her head. The map had shown only this passage, and the walls rose into darkness on both sides. From the courtyard came the sound of running water. She set her hand against the cold stone. A narrow crack opened beneath her fingers. Ren raised the lantern. Together they stepped through the wall and entered a garden where no rain fell.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Mara waits beside the narrow bridge. The river carries branches toward the sea. Behind her, Oren checks the straps on his pack. “We can cross at dawn,” he says. She studies the water without answering. A bell sounds from the village. Neither traveler moves until its final note fades. Beyond the bank, a lantern swings between the trees. Someone has found the old path. Mara lifts her pack and follows the light. Oren stays close behind. The bridge bends beneath their weight, but the ropes hold.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Tavi waited beside the ruined gate. Rain drifted through the broken arch. Ren held a lantern beneath his coat. “There is another entrance,” he whispered. Tavi shook her head. The map had shown only this passage, and the walls rose into darkness on both sides. From the courtyard came the sound of running water. She set her hand against the cold stone. A narrow crack opened beneath her fingers. Ren raised the lantern. Together they stepped through the wall and entered a garden where no rain fell.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Mara waits beside the narrow walkway. The river carries branches toward the sea. Behind her, Oren checks the straps on his pack. “We can cross at dawn,” he says. She studies the water without answering. A bell sounds from the village. Neither traveler moves until its final note fades. Beyond the bank, a lantern swings between the trees. Someone has found the old path. Mara lifts her pack and follows the light. Oren stays close behind. The walkway bends beneath their weight, but the ropes hold.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Tavi waited beside the ruined gate. Rain drifted through the broken arch. Ren held a lantern beneath his coat. “There is another entrance,” he whispered. Tavi shook her head. The map had shown only this passage, and the walls rose into darkness on both sides. From the courtyard came the sound of running water. She set her hand against the cold stone. A narrow crack opened beneath her fingers. Ren raised the lantern. Together they stepped through the wall and entered a garden where no rain fell.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Mara waits beside the narrow crossing. The river carries branches toward the sea. Behind her, Oren checks the straps on his pack. “We can cross at dawn,” he says. She studies the water without answering. A bell sounds from the village. Neither traveler moves until its final note fades. Beyond the bank, a lantern swings between the trees. Someone has found the old path. Mara lifts her pack and follows the light. Oren stays close behind. The crossing bends beneath their weight, but the ropes hold.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Tavi waited beside the ruined gate. Rain drifted through the broken arch. Ren held a lantern beneath his coat. “There is another entrance,” he whispered. Tavi shook her head. The map had shown only this passage, and the walls rose into darkness on both sides. From the courtyard came the sound of running water. She set her hand against the cold stone. A narrow crack opened beneath her fingers. Ren raised the lantern. Together they stepped through the wall and entered a garden where no rain fell.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Mara waits beside the narrow bridge. The river carries branches toward the sea. Behind her, Oren checks the straps on his pack. “We can cross at dawn,” he says. She studies the water without answering. A bell sounds from the village. Neither traveler moves until its final note fades. Beyond the bank, a lantern swings between the trees. Someone has found the old path. Mara lifts her pack and follows the light. Oren stays close behind. The bridge bends beneath their weight, but the ropes hold.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Tavi waited beside the ruined gate. Rain drifted through the broken arch. Ren held a lantern beneath his coat. “There is another entrance,” he whispered. Tavi shook her head. The map had shown only this passage, and the walls rose into darkness on both sides. From the courtyard came the sound of running water. She set her hand against the cold stone. A narrow crack opened beneath her fingers. Ren raised the lantern. Together they stepped through the wall and entered a garden where no rain fell.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Mara waits beside the narrow walkway. The river carries branches toward the sea. Behind her, Oren checks the straps on his pack. “We can cross at dawn,” he says. She studies the water without answering. A bell sounds from the village. Neither traveler moves until its final note fades. Beyond the bank, a lantern swings between the trees. Someone has found the old path. Mara lifts her pack and follows the light. Oren stays close behind. The walkway bends beneath their weight, but the ropes hold.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Tavi waited beside the ruined gate. Rain drifted through the broken arch. Ren held a lantern beneath his coat. “There is another entrance,” he whispered. Tavi shook her head. The map had shown only this passage, and the walls rose into darkness on both sides. From the courtyard came the sound of running water. She set her hand against the cold stone. A narrow crack opened beneath her fingers. Ren raised the lantern. Together they stepped through the wall and entered a garden where no rain fell.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Mara waits beside the narrow crossing. The river carries branches toward the sea. Behind her, Oren checks the straps on his pack. “We can cross at dawn,” he says. She studies the water without answering. A bell sounds from the village. Neither traveler moves until its final note fades. Beyond the bank, a lantern swings between the trees. Someone has found the old path. Mara lifts her pack and follows the light. Oren stays close behind. The crossing bends beneath their weight, but the ropes hold.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Tavi waited beside the ruined gate. Rain drifted through the broken arch. Ren held a lantern beneath his coat. “There is another entrance,” he whispered. Tavi shook her head. The map had shown only this passage, and the walls rose into darkness on both sides. From the courtyard came the sound of running water. She set her hand against the cold stone. A narrow crack opened beneath her fingers. Ren raised the lantern. Together they stepped through the wall and entered a garden where no rain fell.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Mara waits beside the narrow bridge. The river carries branches toward the sea. Behind her, Oren checks the straps on his pack. “We can cross at dawn,” he says. She studies the water without answering. A bell sounds from the village. Neither traveler moves until its final note fades. Beyond the bank, a lantern swings between the trees. Someone has found the old path. Mara lifts her pack and follows the light. Oren stays close behind. The bridge bends beneath their weight, but the ropes hold.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Tavi waited beside the ruined gate. Rain drifted through the broken arch. Ren held a lantern beneath his coat. “There is another entrance,” he whispered. Tavi shook her head. The map had shown only this passage, and the walls rose into darkness on both sides. From the courtyard came the sound of running water. She set her hand against the cold stone. A narrow crack opened beneath her fingers. Ren raised the lantern. Together they stepped through the wall and entered a garden where no rain fell.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Mara waits beside the narrow walkway. The river carries branches toward the sea. Behind her, Oren checks the straps on his pack. “We can cross at dawn,” he says. She studies the water without answering. A bell sounds from the village. Neither traveler moves until its final note fades. Beyond the bank, a lantern swings between the trees. Someone has found the old path. Mara lifts her pack and follows the light. Oren stays close behind. The walkway bends beneath their weight, but the ropes hold.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Tavi waited beside the ruined gate. Rain drifted through the broken arch. Ren held a lantern beneath his coat. “There is another entrance,” he whispered. Tavi shook her head. The map had shown only this passage, and the walls rose into darkness on both sides. From the courtyard came the sound of running water. She set her hand against the cold stone. A narrow crack opened beneath her fingers. Ren raised the lantern. Together they stepped through the wall and entered a garden where no rain fell.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Mara waits beside the narrow crossing. The river carries branches toward the sea. Behind her, Oren checks the straps on his pack. “We can cross at dawn,” he says. She studies the water without answering. A bell sounds from the village. Neither traveler moves until its final note fades. Beyond the bank, a lantern swings between the trees. Someone has found the old path. Mara lifts her pack and follows the light. Oren stays close behind. The crossing bends beneath their weight, but the ropes hold.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Tavi waited beside the ruined gate. Rain drifted through the broken arch. Ren held a lantern beneath his coat. “There is another entrance,” he whispered. Tavi shook her head. The map had shown only this passage, and the walls rose into darkness on both sides. From the courtyard came the sound of running water. She set her hand against the cold stone. A narrow crack opened beneath her fingers. Ren raised the lantern. Together they stepped through the wall and entered a garden where no rain fell.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Mara waits beside the narrow bridge. The river carries branches toward the sea. Behind her, Oren checks the straps on his pack. “We can cross at dawn,” he says. She studies the water without answering. A bell sounds from the village. Neither traveler moves until its final note fades. Beyond the bank, a lantern swings between the trees. Someone has found the old path. Mara lifts her pack and follows the light. Oren stays close behind. The bridge bends beneath their weight, but the ropes hold.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Tavi waited beside the ruined gate. Rain drifted through the broken arch. Ren held a lantern beneath his coat. “There is another entrance,” he whispered. Tavi shook her head. The map had shown only this passage, and the walls rose into darkness on both sides. From the courtyard came the sound of running water. She set her hand against the cold stone. A narrow crack opened beneath her fingers. Ren raised the lantern. Together they stepped through the wall and entered a garden where no rain fell.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Mara waits beside the narrow walkway. The river carries branches toward the sea. Behind her, Oren checks the straps on his pack. “We can cross at dawn,” he says. She studies the water without answering. A bell sounds from the village. Neither traveler moves until its final note fades. Beyond the bank, a lantern swings between the trees. Someone has found the old path. Mara lifts her pack and follows the light. Oren stays close behind. The walkway bends beneath their weight, but the ropes hold.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Tavi waited beside the ruined gate. Rain drifted through the broken arch. Ren held a lantern beneath his coat. “There is another entrance,” he whispered. Tavi shook her head. The map had shown only this passage, and the walls rose into darkness on both sides. From the courtyard came the sound of running water. She set her hand against the cold stone. A narrow crack opened beneath her fingers. Ren raised the lantern. Together they stepped through the wall and entered a garden where no rain fell.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Mara waits beside the narrow crossing. The river carries branches toward the sea. Behind her, Oren checks the straps on his pack. “We can cross at dawn,” he says. She studies the water without answering. A bell sounds from the village. Neither traveler moves until its final note fades. Beyond the bank, a lantern swings between the trees. Someone has found the old path. Mara lifts her pack and follows the light. Oren stays close behind. The crossing bends beneath their weight, but the ropes hold.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Tavi waited beside the ruined gate. Rain drifted through the broken arch. Ren held a lantern beneath his coat. “There is another entrance,” he whispered. Tavi shook her head. The map had shown only this passage, and the walls rose into darkness on both sides. From the courtyard came the sound of running water. She set her hand against the cold stone. A narrow crack opened beneath her fingers. Ren raised the lantern. Together they stepped through the wall and entered a garden where no rain fell.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Mara waits beside the narrow bridge. The river carries branches toward the sea. Behind her, Oren checks the straps on his pack. “We can cross at dawn,” he says. She studies the water without answering. A bell sounds from the village. Neither traveler moves until its final note fades. Beyond the bank, a lantern swings between the trees. Someone has found the old path. Mara lifts her pack and follows the light. Oren stays close behind. The bridge bends beneath their weight, but the ropes hold.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Tavi waited beside the ruined gate. Rain drifted through the broken arch. Ren held a lantern beneath his coat. “There is another entrance,” he whispered. Tavi shook her head. The map had shown only this passage, and the walls rose into darkness on both sides. From the courtyard came the sound of running water. She set her hand against the cold stone. A narrow crack opened beneath her fingers. Ren raised the lantern. Together they stepped through the wall and entered a garden where no rain fell.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Mara waits beside the narrow walkway. The river carries branches toward the sea. Behind her, Oren checks the straps on his pack. “We can cross at dawn,” he says. She studies the water without answering. A bell sounds from the village. Neither traveler moves until its final note fades. Beyond the bank, a lantern swings between the trees. Someone has found the old path. Mara lifts her pack and follows the light. Oren stays close behind. The walkway bends beneath their weight, but the ropes hold.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Tavi waited beside the ruined gate. Rain drifted through the broken arch. Ren held a lantern beneath his coat. “There is another entrance,” he whispered. Tavi shook her head. The map had shown only this passage, and the walls rose into darkness on both sides. From the courtyard came the sound of running water. She set her hand against the cold stone. A narrow crack opened beneath her fingers. Ren raised the lantern. Together they stepped through the wall and entered a garden where no rain fell.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Mara waits beside the narrow crossing. The river carries branches toward the sea. Behind her, Oren checks the straps on his pack. “We can cross at dawn,” he says. She studies the water without answering. A bell sounds from the village. Neither traveler moves until its final note fades. Beyond the bank, a lantern swings between the trees. Someone has found the old path. Mara lifts her pack and follows the light. Oren stays close behind. The crossing bends beneath their weight, but the ropes hold.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Tavi waited beside the ruined gate. Rain drifted through the broken arch. Ren held a lantern beneath his coat. “There is another entrance,” he whispered. Tavi shook her head. The map had shown only this passage, and the walls rose into darkness on both sides. From the courtyard came the sound of running water. She set her hand against the cold stone. A narrow crack opened beneath her fingers. Ren raised the lantern. Together they stepped through the wall and entered a garden where no rain fell.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Mara waits beside the narrow bridge. The river carries branches toward the sea. Behind her, Oren checks the straps on his pack. “We can cross at dawn,” he says. She studies the water without answering. A bell sounds from the village. Neither traveler moves until its final note fades. Beyond the bank, a lantern swings between the trees. Someone has found the old path. Mara lifts her pack and follows the light. Oren stays close behind. The bridge bends beneath their weight, but the ropes hold.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Tavi waited beside the ruined gate. Rain drifted through the broken arch. Ren held a lantern beneath his coat. “There is another entrance,” he whispered. Tavi shook her head. The map had shown only this passage, and the walls rose into darkness on both sides. From the courtyard came the sound of running water. She set her hand against the cold stone. A narrow crack opened beneath her fingers. Ren raised the lantern. Together they stepped through the wall and entered a garden where no rain fell.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Mara waits beside the narrow walkway. The river carries branches toward the sea. Behind her, Oren checks the straps on his pack. “We can cross at dawn,” he says. She studies the water without answering. A bell sounds from the village. Neither traveler moves until its final note fades. Beyond the bank, a lantern swings between the trees. Someone has found the old path. Mara lifts her pack and follows the light. Oren stays close behind. The walkway bends beneath their weight, but the ropes hold.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Tavi waited beside the ruined gate. Rain drifted through the broken arch. Ren held a lantern beneath his coat. “There is another entrance,” he whispered. Tavi shook her head. The map had shown only this passage, and the walls rose into darkness on both sides. From the courtyard came the sound of running water. She set her hand against the cold stone. A narrow crack opened beneath her fingers. Ren raised the lantern. Together they stepped through the wall and entered a garden where no rain fell.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Mara waits beside the narrow crossing. The river carries branches toward the sea. Behind her, Oren checks the straps on his pack. “We can cross at dawn,” he says. She studies the water without answering. A bell sounds from the village. Neither traveler moves until its final note fades. Beyond the bank, a lantern swings between the trees. Someone has found the old path. Mara lifts her pack and follows the light. Oren stays close behind. The crossing bends beneath their weight, but the ropes hold.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Tavi waited beside the ruined gate. Rain drifted through the broken arch. Ren held a lantern beneath his coat. “There is another entrance,” he whispered. Tavi shook her head. The map had shown only this passage, and the walls rose into darkness on both sides. From the courtyard came the sound of running water. She set her hand against the cold stone. A narrow crack opened beneath her fingers. Ren raised the lantern. Together they stepped through the wall and entered a garden where no rain fell.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Mara waits beside the narrow bridge. The river carries branches toward the sea. Behind her, Oren checks the straps on his pack. “We can cross at dawn,” he says. She studies the water without answering. A bell sounds from the village. Neither traveler moves until its final note fades. Beyond the bank, a lantern swings between the trees. Someone has found the old path. Mara lifts her pack and follows the light. Oren stays close behind. The bridge bends beneath their weight, but the ropes hold.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Tavi waited beside the ruined gate. Rain drifted through the broken arch. Ren held a lantern beneath his coat. “There is another entrance,” he whispered. Tavi shook her head. The map had shown only this passage, and the walls rose into darkness on both sides. From the courtyard came the sound of running water. She set her hand against the cold stone. A narrow crack opened beneath her fingers. Ren raised the lantern. Together they stepped through the wall and entered a garden where no rain fell.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Mara waits beside the narrow walkway. The river carries branches toward the sea. Behind her, Oren checks the straps on his pack. “We can cross at dawn,” he says. She studies the water without answering. A bell sounds from the village. Neither traveler moves until its final note fades. Beyond the bank, a lantern swings between the trees. Someone has found the old path. Mara lifts her pack and follows the light. Oren stays close behind. The walkway bends beneath their weight, but the ropes hold.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Tavi waited beside the ruined gate. Rain drifted through the broken arch. Ren held a lantern beneath his coat. “There is another entrance,” he whispered. Tavi shook her head. The map had shown only this passage, and the walls rose into darkness on both sides. From the courtyard came the sound of running water. She set her hand against the cold stone. A narrow crack opened beneath her fingers. Ren raised the lantern. Together they stepped through the wall and entered a garden where no rain fell.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Mara waits beside the narrow crossing. The river carries branches toward the sea. Behind her, Oren checks the straps on his pack. “We can cross at dawn,” he says. She studies the water without answering. A bell sounds from the village. Neither traveler moves until its final note fades. Beyond the bank, a lantern swings between the trees. Someone has found the old path. Mara lifts her pack and follows the light. Oren stays close behind. The crossing bends beneath their weight, but the ropes hold.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Tavi waited beside the ruined gate. Rain drifted through the broken arch. Ren held a lantern beneath his coat. “There is another entrance,” he whispered. Tavi shook her head. The map had shown only this passage, and the walls rose into darkness on both sides. From the courtyard came the sound of running water. She set her hand against the cold stone. A narrow crack opened beneath her fingers. Ren raised the lantern. Together they stepped through the wall and entered a garden where no rain fell.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Mara waits beside the narrow bridge. The river carries branches toward the sea. Behind her, Oren checks the straps on his pack. “We can cross at dawn,” he says. She studies the water without answering. A bell sounds from the village. Neither traveler moves until its final note fades. Beyond the bank, a lantern swings between the trees. Someone has found the old path. Mara lifts her pack and follows the light. Oren stays close behind. The bridge bends beneath their weight, but the ropes hold.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Tavi waited beside the ruined gate. Rain drifted through the broken arch. Ren held a lantern beneath his coat. “There is another entrance,” he whispered. Tavi shook her head. The map had shown only this passage, and the walls rose into darkness on both sides. From the courtyard came the sound of running water. She set her hand against the cold stone. A narrow crack opened beneath her fingers. Ren raised the lantern. Together they stepped through the wall and entered a garden where no rain fell.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Mara waits beside the narrow walkway. The river carries branches toward the sea. Behind her, Oren checks the straps on his pack. “We can cross at dawn,” he says. She studies the water without answering. A bell sounds from the village. Neither traveler moves until its final note fades. Beyond the bank, a lantern swings between the trees. Someone has found the old path. Mara lifts her pack and follows the light. Oren stays close behind. The walkway bends beneath their weight, but the ropes hold.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Tavi waited beside the ruined gate. Rain drifted through the broken arch. Ren held a lantern beneath his coat. “There is another entrance,” he whispered. Tavi shook her head. The map had shown only this passage, and the walls rose into darkness on both sides. From the courtyard came the sound of running water. She set her hand against the cold stone. A narrow crack opened beneath her fingers. Ren raised the lantern. Together they stepped through the wall and entered a garden where no rain fell.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Mara waits beside the narrow crossing. The river carries branches toward the sea. Behind her, Oren checks the straps on his pack. “We can cross at dawn,” he says. She studies the water without answering. A bell sounds from the village. Neither traveler moves until its final note fades. Beyond the bank, a lantern swings between the trees. Someone has found the old path. Mara lifts her pack and follows the light. Oren stays close behind. The crossing bends beneath their weight, but the ropes hold.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Tavi waited beside the ruined gate. Rain drifted through the broken arch. Ren held a lantern beneath his coat. “There is another entrance,” he whispered. Tavi shook her head. The map had shown only this passage, and the walls rose into darkness on both sides. From the courtyard came the sound of running water. She set her hand against the cold stone. A narrow crack opened beneath her fingers. Ren raised the lantern. Together they stepped through the wall and entered a garden where no rain fell.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Mara waits beside the narrow bridge. The river carries branches toward the sea. Behind her, Oren checks the straps on his pack. “We can cross at dawn,” he says. She studies the water without answering. A bell sounds from the village. Neither traveler moves until its final note fades. Beyond the bank, a lantern swings between the trees. Someone has found the old path. Mara lifts her pack and follows the light. Oren stays close behind. The bridge bends beneath their weight, but the ropes hold.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Tavi waited beside the ruined gate. Rain drifted through the broken arch. Ren held a lantern beneath his coat. “There is another entrance,” he whispered. Tavi shook her head. The map had shown only this passage, and the walls rose into darkness on both sides. From the courtyard came the sound of running water. She set her hand against the cold stone. A narrow crack opened beneath her fingers. Ren raised the lantern. Together they stepped through the wall and entered a garden where no rain fell.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Mara waits beside the narrow walkway. The river carries branches toward the sea. Behind her, Oren checks the straps on his pack. “We can cross at dawn,” he says. She studies the water without answering. A bell sounds from the village. Neither traveler moves until its final note fades. Beyond the bank, a lantern swings between the trees. Someone has found the old path. Mara lifts her pack and follows the light. Oren stays close behind. The walkway bends beneath their weight, but the ropes hold.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Tavi waited beside the ruined gate. Rain drifted through the broken arch. Ren held a lantern beneath his coat. “There is another entrance,” he whispered. Tavi shook her head. The map had shown only this passage, and the walls rose into darkness on both sides. From the courtyard came the sound of running water. She set her hand against the cold stone. A narrow crack opened beneath her fingers. Ren raised the lantern. Together they stepped through the wall and entered a garden where no rain fell.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Mara waits beside the narrow crossing. The river carries branches toward the sea. Behind her, Oren checks the straps on his pack. “We can cross at dawn,” he says. She studies the water without answering. A bell sounds from the village. Neither traveler moves until its final note fades. Beyond the bank, a lantern swings between the trees. Someone has found the old path. Mara lifts her pack and follows the light. Oren stays close behind. The crossing bends beneath their weight, but the ropes hold.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Tavi waited beside the ruined gate. Rain drifted through the broken arch. Ren held a lantern beneath his coat. “There is another entrance,” he whispered. Tavi shook her head. The map had shown only this passage, and the walls rose into darkness on both sides. From the courtyard came the sound of running water. She set her hand against the cold stone. A narrow crack opened beneath her fingers. Ren raised the lantern. Together they stepped through the wall and entered a garden where no rain fell.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Mara waits beside the narrow bridge. The river carries branches toward the sea. Behind her, Oren checks the straps on his pack. “We can cross at dawn,” he says. She studies the water without answering. A bell sounds from the village. Neither traveler moves until its final note fades. Beyond the bank, a lantern swings between the trees. Someone has found the old path. Mara lifts her pack and follows the light. Oren stays close behind. The bridge bends beneath their weight, but the ropes hold.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Tavi waited beside the ruined gate. Rain drifted through the broken arch. Ren held a lantern beneath his coat. “There is another entrance,” he whispered. Tavi shook her head. The map had shown only this passage, and the walls rose into darkness on both sides. From the courtyard came the sound of running water. She set her hand against the cold stone. A narrow crack opened beneath her fingers. Ren raised the lantern. Together they stepped through the wall and entered a garden where no rain fell.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Mara waits beside the narrow walkway. The river carries branches toward the sea. Behind her, Oren checks the straps on his pack. “We can cross at dawn,” he says. She studies the water without answering. A bell sounds from the village. Neither traveler moves until its final note fades. Beyond the bank, a lantern swings between the trees. Someone has found the old path. Mara lifts her pack and follows the light. Oren stays close behind. The walkway bends beneath their weight, but the ropes hold.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Tavi waited beside the ruined gate. Rain drifted through the broken arch. Ren held a lantern beneath his coat. “There is another entrance,” he whispered. Tavi shook her head. The map had shown only this passage, and the walls rose into darkness on both sides. From the courtyard came the sound of running water. She set her hand against the cold stone. A narrow crack opened beneath her fingers. Ren raised the lantern. Together they stepped through the wall and entered a garden where no rain fell.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Mara waits beside the narrow crossing. The river carries branches toward the sea. Behind her, Oren checks the straps on his pack. “We can cross at dawn,” he says. She studies the water without answering. A bell sounds from the village. Neither traveler moves until its final note fades. Beyond the bank, a lantern swings between the trees. Someone has found the old path. Mara lifts her pack and follows the light. Oren stays close behind. The crossing bends beneath their weight, but the ropes hold.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Tavi waited beside the ruined gate. Rain drifted through the broken arch. Ren held a lantern beneath his coat. “There is another entrance,” he whispered. Tavi shook her head. The map had shown only this passage, and the walls rose into darkness on both sides. From the courtyard came the sound of running water. She set her hand against the cold stone. A narrow crack opened beneath her fingers. Ren raised the lantern. Together they stepped through the wall and entered a garden where no rain fell.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Mara waits beside the narrow bridge. The river carries branches toward the sea. Behind her, Oren checks the straps on his pack. “We can cross at dawn,” he says. She studies the water without answering. A bell sounds from the village. Neither traveler moves until its final note fades. Beyond the bank, a lantern swings between the trees. Someone has found the old path. Mara lifts her pack and follows the light. Oren stays close behind. The bridge bends beneath their weight, but the ropes hold.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Tavi waited beside the ruined gate. Rain drifted through the broken arch. Ren held a lantern beneath his coat. “There is another entrance,” he whispered. Tavi shook her head. The map had shown only this passage, and the walls rose into darkness on both sides. From the courtyard came the sound of running water. She set her hand against the cold stone. A narrow crack opened beneath her fingers. Ren raised the lantern. Together they stepped through the wall and entered a garden where no rain fell.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Mara waits beside the narrow walkway. The river carries branches toward the sea. Behind her, Oren checks the straps on his pack. “We can cross at dawn,” he says. She studies the water without answering. A bell sounds from the village. Neither traveler moves until its final note fades. Beyond the bank, a lantern swings between the trees. Someone has found the old path. Mara lifts her pack and follows the light. Oren stays close behind. The walkway bends beneath their weight, but the ropes hold.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Tavi waited beside the ruined gate. Rain drifted through the broken arch. Ren held a lantern beneath his coat. “There is another entrance,” he whispered. Tavi shook her head. The map had shown only this passage, and the walls rose into darkness on both sides. From the courtyard came the sound of running water. She set her hand against the cold stone. A narrow crack opened beneath her fingers. Ren raised the lantern. Together they stepped through the wall and entered a garden where no rain fell.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Mara waits beside the narrow crossing. The river carries branches toward the sea. Behind her, Oren checks the straps on his pack. “We can cross at dawn,” he says. She studies the water without answering. A bell sounds from the village. Neither traveler moves until its final note fades. Beyond the bank, a lantern swings between the trees. Someone has found the old path. Mara lifts her pack and follows the light. Oren stays close behind. The crossing bends beneath their weight, but the ropes hold.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Tavi waited beside the ruined gate. Rain drifted through the broken arch. Ren held a lantern beneath his coat. “There is another entrance,” he whispered. Tavi shook her head. The map had shown only this passage, and the walls rose into darkness on both sides. From the courtyard came the sound of running water. She set her hand against the cold stone. A narrow crack opened beneath her fingers. Ren raised the lantern. Together they stepped through the wall and entered a garden where no rain fell.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Mara waits beside the narrow bridge. The river carries branches toward the sea. Behind her, Oren checks the straps on his pack. “We can cross at dawn,” he says. She studies the water without answering. A bell sounds from the village. Neither traveler moves until its final note fades. Beyond the bank, a lantern swings between the trees. Someone has found the old path. Mara lifts her pack and follows the light. Oren stays close behind. The bridge bends beneath their weight, but the ropes hold.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Tavi waited beside the ruined gate. Rain drifted through the broken arch. Ren held a lantern beneath his coat. “There is another entrance,” he whispered. Tavi shook her head. The map had shown only this passage, and the walls rose into darkness on both sides. From the courtyard came the sound of running water. She set her hand against the cold stone. A narrow crack opened beneath her fingers. Ren raised the lantern. Together they stepped through the wall and entered a garden where no rain fell.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Mara waits beside the narrow walkway. The river carries branches toward the sea. Behind her, Oren checks the straps on his pack. “We can cross at dawn,” he says. She studies the water without answering. A bell sounds from the village. Neither traveler moves until its final note fades. Beyond the bank, a lantern swings between the trees. Someone has found the old path. Mara lifts her pack and follows the light. Oren stays close behind. The walkway bends beneath their weight, but the ropes hold.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Tavi waited beside the ruined gate. Rain drifted through the broken arch. Ren held a lantern beneath his coat. “There is another entrance,” he whispered. Tavi shook her head. The map had shown only this passage, and the walls rose into darkness on both sides. From the courtyard came the sound of running water. She set her hand against the cold stone. A narrow crack opened beneath her fingers. Ren raised the lantern. Together they stepped through the wall and entered a garden where no rain fell.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Mara waits beside the narrow crossing. The river carries branches toward the sea. Behind her, Oren checks the straps on his pack. “We can cross at dawn,” he says. She studies the water without answering. A bell sounds from the village. Neither traveler moves until its final note fades. Beyond the bank, a lantern swings between the trees. Someone has found the old path. Mara lifts her pack and follows the light. Oren stays close behind. The crossing bends beneath their weight, but the ropes hold.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Tavi waited beside the ruined gate. Rain drifted through the broken arch. Ren held a lantern beneath his coat. “There is another entrance,” he whispered. Tavi shook her head. The map had shown only this passage, and the walls rose into darkness on both sides. From the courtyard came the sound of running water. She set her hand against the cold stone. A narrow crack opened beneath her fingers. Ren raised the lantern. Together they stepped through the wall and entered a garden where no rain fell.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Mara waits beside the narrow bridge. The river carries branches toward the sea. Behind her, Oren checks the straps on his pack. “We can cross at dawn,” he says. She studies the water without answering. A bell sounds from the village. Neither traveler moves until its final note fades. Beyond the bank, a lantern swings between the trees. Someone has found the old path. Mara lifts her pack and follows the light. Oren stays close behind. The bridge bends beneath their weight, but the ropes hold.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Tavi waited beside the ruined gate. Rain drifted through the broken arch. Ren held a lantern beneath his coat. “There is another entrance,” he whispered. Tavi shook her head. The map had shown only this passage, and the walls rose into darkness on both sides. From the courtyard came the sound of running water. She set her hand against the cold stone. A narrow crack opened beneath her fingers. Ren raised the lantern. Together they stepped through the wall and entered a garden where no rain fell.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Mara waits beside the narrow walkway. The river carries branches toward the sea. Behind her, Oren checks the straps on his pack. “We can cross at dawn,” he says. She studies the water without answering. A bell sounds from the village. Neither traveler moves until its final note fades. Beyond the bank, a lantern swings between the trees. Someone has found the old path. Mara lifts her pack and follows the light. Oren stays close behind. The walkway bends beneath their weight, but the ropes hold.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Tavi waited beside the ruined gate. Rain drifted through the broken arch. Ren held a lantern beneath his coat. “There is another entrance,” he whispered. Tavi shook her head. The map had shown only this passage, and the walls rose into darkness on both sides. From the courtyard came the sound of running water. She set her hand against the cold stone. A narrow crack opened beneath her fingers. Ren raised the lantern. Together they stepped through the wall and entered a garden where no rain fell.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Mara waits beside the narrow crossing. The river carries branches toward the sea. Behind her, Oren checks the straps on his pack. “We can cross at dawn,” he says. She studies the water without answering. A bell sounds from the village. Neither traveler moves until its final note fades. Beyond the bank, a lantern swings between the trees. Someone has found the old path. Mara lifts her pack and follows the light. Oren stays close behind. The crossing bends beneath their weight, but the ropes hold.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Tavi waited beside the ruined gate. Rain drifted through the broken arch. Ren held a lantern beneath his coat. “There is another entrance,” he whispered. Tavi shook her head. The map had shown only this passage, and the walls rose into darkness on both sides. From the courtyard came the sound of running water. She set her hand against the cold stone. A narrow crack opened beneath her fingers. Ren raised the lantern. Together they stepped through the wall and entered a garden where no rain fell.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Mara waits beside the narrow bridge. The river carries branches toward the sea. Behind her, Oren checks the straps on his pack. “We can cross at dawn,” he says. She studies the water without answering. A bell sounds from the village. Neither traveler moves until its final note fades. Beyond the bank, a lantern swings between the trees. Someone has found the old path. Mara lifts her pack and follows the light. Oren stays close behind. The bridge bends beneath their weight, but the ropes hold.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Tavi waited beside the ruined gate. Rain drifted through the broken arch. Ren held a lantern beneath his coat. “There is another entrance,” he whispered. Tavi shook her head. The map had shown only this passage, and the walls rose into darkness on both sides. From the courtyard came the sound of running water. She set her hand against the cold stone. A narrow crack opened beneath her fingers. Ren raised the lantern. Together they stepped through the wall and entered a garden where no rain fell.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Mara waits beside the narrow walkway. The river carries branches toward the sea. Behind her, Oren checks the straps on his pack. “We can cross at dawn,” he says. She studies the water without answering. A bell sounds from the village. Neither traveler moves until its final note fades. Beyond the bank, a lantern swings between the trees. Someone has found the old path. Mara lifts her pack and follows the light. Oren stays close behind. The walkway bends beneath their weight, but the ropes hold.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Tavi waited beside the ruined gate. Rain drifted through the broken arch. Ren held a lantern beneath his coat. “There is another entrance,” he whispered. Tavi shook her head. The map had shown only this passage, and the walls rose into darkness on both sides. From the courtyard came the sound of running water. She set her hand against the cold stone. A narrow crack opened beneath her fingers. Ren raised the lantern. Together they stepped through the wall and entered a garden where no rain fell.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Mara waits beside the narrow crossing. The river carries branches toward the sea. Behind her, Oren checks the straps on his pack. “We can cross at dawn,” he says. She studies the water without answering. A bell sounds from the village. Neither traveler moves until its final note fades. Beyond the bank, a lantern swings between the trees. Someone has found the old path. Mara lifts her pack and follows the light. Oren stays close behind. The crossing bends beneath their weight, but the ropes hold.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Tavi waited beside the ruined gate. Rain drifted through the broken arch. Ren held a lantern beneath his coat. “There is another entrance,” he whispered. Tavi shook her head. The map had shown only this passage, and the walls rose into darkness on both sides. From the courtyard came the sound of running water. She set her hand against the cold stone. A narrow crack opened beneath her fingers. Ren raised the lantern. Together they stepped through the wall and entered a garden where no rain fell.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Mara waits beside the narrow bridge. The river carries branches toward the sea. Behind her, Oren checks the straps on his pack. “We can cross at dawn,” he says. She studies the water without answering. A bell sounds from the village. Neither traveler moves until its final note fades. Beyond the bank, a lantern swings between the trees. Someone has found the old path. Mara lifts her pack and follows the light. Oren stays close behind. The bridge bends beneath their weight, but the ropes hold.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Tavi waited beside the ruined gate. Rain drifted through the broken arch. Ren held a lantern beneath his coat. “There is another entrance,” he whispered. Tavi shook her head. The map had shown only this passage, and the walls rose into darkness on both sides. From the courtyard came the sound of running water. She set her hand against the cold stone. A narrow crack opened beneath her fingers. Ren raised the lantern. Together they stepped through the wall and entered a garden where no rain fell.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Mara waits beside the narrow walkway. The river carries branches toward the sea. Behind her, Oren checks the straps on his pack. “We can cross at dawn,” he says. She studies the water without answering. A bell sounds from the village. Neither traveler moves until its final note fades. Beyond the bank, a lantern swings between the trees. Someone has found the old path. Mara lifts her pack and follows the light. Oren stays close behind. The walkway bends beneath their weight, but the ropes hold.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Tavi waited beside the ruined gate. Rain drifted through the broken arch. Ren held a lantern beneath his coat. “There is another entrance,” he whispered. Tavi shook her head. The map had shown only this passage, and the walls rose into darkness on both sides. From the courtyard came the sound of running water. She set her hand against the cold stone. A narrow crack opened beneath her fingers. Ren raised the lantern. Together they stepped through the wall and entered a garden where no rain fell.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Mara waits beside the narrow crossing. The river carries branches toward the sea. Behind her, Oren checks the straps on his pack. “We can cross at dawn,” he says. She studies the water without answering. A bell sounds from the village. Neither traveler moves until its final note fades. Beyond the bank, a lantern swings between the trees. Someone has found the old path. Mara lifts her pack and follows the light. Oren stays close behind. The crossing bends beneath their weight, but the ropes hold.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    },
+    {
+      "text": "Tavi waited beside the ruined gate. Rain drifted through the broken arch. Ren held a lantern beneath his coat. “There is another entrance,” he whispered. Tavi shook her head. The map had shown only this passage, and the walls rose into darkness on both sides. From the courtyard came the sound of running water. She set her hand against the cold stone. A narrow crack opened beneath her fingers. Ren raised the lantern. Together they stepped through the wall and entered a garden where no rain fell.",
+      "expected": [],
+      "mode": "mixed",
+      "rule": null
+    }
+  ]
+}

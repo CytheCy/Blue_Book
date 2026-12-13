@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "rules": [
+    {
+      "identifier": "custom.example.perception",
+      "phrase": "sees",
+      "name": "Prohibited filter word",
+      "explanation": "This expression conflicts with your editorial preferences.",
+      "replacement": null,
+      "case_sensitive": false,
+      "whole_word": true,
+      "inflections": [
+        "see",
+        "saw",
+        "seen"
+      ],
+      "narration": true,
+      "dialogue": false,
+      "enabled": true,
+      "severity": "suggestion",
+      "exceptions": [],
+      "group": "Custom vocabulary",
+      "capitalization": "explicit"
+    },
+    {
+      "identifier": "custom.example.woman",
+      "phrase": "woman",
+      "name": "Preferred vocabulary",
+      "explanation": "This expression conflicts with your editorial preferences.",
+      "replacement": "Fem",
+      "case_sensitive": false,
+      "whole_word": true,
+      "inflections": [],
+      "narration": true,
+      "dialogue": false,
+      "enabled": true,
+      "severity": "suggestion",
+      "exceptions": [],
+      "group": "Custom vocabulary",
+      "capitalization": "explicit"
+    }
+  ]
+}
