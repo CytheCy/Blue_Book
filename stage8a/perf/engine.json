@@ -1,0 +1,84 @@
+[
+  {
+    "varied": false,
+    "words": 100002,
+    "edits": [
+      {
+        "ms": 25.102435000007972,
+        "blocks_visited": 7144,
+        "blocks_retokenized": 1,
+        "groups_regrouped": 1,
+        "parser_calls": 0
+      },
+      {
+        "ms": 42.12609999922279,
+        "blocks_visited": 7143,
+        "blocks_retokenized": 0,
+        "groups_regrouped": 0,
+        "parser_calls": 0
+      },
+      {
+        "ms": 26.76223400158051,
+        "blocks_visited": 7144,
+        "blocks_retokenized": 0,
+        "groups_regrouped": 1,
+        "parser_calls": 0
+      },
+      {
+        "ms": 25.479091000306653,
+        "blocks_visited": 7143,
+        "blocks_retokenized": 0,
+        "groups_regrouped": 0,
+        "parser_calls": 0
+      },
+      {
+        "ms": 27.100414999949862,
+        "blocks_visited": 7144,
+        "blocks_retokenized": 0,
+        "groups_regrouped": 1,
+        "parser_calls": 0
+      }
+    ]
+  },
+  {
+    "varied": true,
+    "words": 100008,
+    "edits": [
+      {
+        "ms": 34.52279299926886,
+        "blocks_visited": 5557,
+        "blocks_retokenized": 1,
+        "groups_regrouped": 1,
+        "parser_calls": 0
+      },
+      {
+        "ms": 33.04529200067918,
+        "blocks_visited": 5556,
+        "blocks_retokenized": 0,
+        "groups_regrouped": 0,
+        "parser_calls": 0
+      },
+      {
+        "ms": 32.233871999778785,
+        "blocks_visited": 5557,
+        "blocks_retokenized": 0,
+        "groups_regrouped": 1,
+        "parser_calls": 0
+      },
+      {
+        "ms": 32.839707000675844,
+        "blocks_visited": 5556,
+        "blocks_retokenized": 0,
+        "groups_regrouped": 0,
+        "parser_calls": 0
+      },
+      {
+        "ms": 38.43717100062349,
+        "blocks_visited": 5557,
+        "blocks_retokenized": 0,
+        "groups_regrouped": 1,
+        "parser_calls": 0
+      }
+    ]
+  }
+]

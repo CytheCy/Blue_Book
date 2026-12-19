@@ -1,5 +1,7 @@
 """GUI adapter: bounded snapshot jobs, cancellation, revision guards, block painting."""
+from html import escape
 from itertools import islice
+from os.path import commonprefix
 from threading import Event
 from PySide6.QtCore import QUrl, QObject, Signal, Slot, QTimer, QThreadPool, QRunnable, Qt, QEvent
 from PySide6.QtGui import (QTextBlockUserData, QSyntaxHighlighter, QTextCharFormat,
@@ -16,6 +18,51 @@ from blue_book_engine.rules import Severity
 from blue_book_engine.dictionary import Hunspell
 from blue_book_engine.spelling import SpellingAnalyzer, SpellingOptions
 from blue_book_engine.tokenization import key
+
+
+def correction_preview(text, correction, palette):
+    """Mark changed characters at their positions in the corrected paragraph."""
+    corrected = correction.apply(text)
+    changes = []
+    offset = 0
+    for edit in sorted(correction.edits, key=lambda e: e.start):
+        old, new = edit.expected, edit.replacement
+        prefix = len(commonprefix((old, new)))
+        suffix = len(commonprefix((old[prefix:][::-1], new[prefix:][::-1])))
+        start = edit.start + offset + prefix
+        end = edit.start + offset + len(new) - suffix
+        if start < end:
+            changes.append((start, end, ""))
+        elif removed := old[prefix:len(old) - suffix]:
+            changes.append((start, end, removed))
+        offset += len(new) - len(old)
+
+    start, end = 0, len(corrected)
+    if end > 700:
+        if changes:
+            start = max(0, changes[0][0] - 150)
+            end = min(end, changes[-1][1] + 300)
+        else:
+            end = 450
+    style = (f'background-color: {palette.highlight().color().name()}; '
+             f'color: {palette.highlightedText().color().name()}; font-weight: bold;')
+    parts = ['<span style="white-space: pre-wrap;">Suggested correction: ']
+    if start:
+        parts.append('…')
+    position = start
+    for left, right, removed in changes:
+        parts.append(escape(corrected[position:left]))
+        if removed:
+            parts.append(f'<span style="{style} text-decoration: line-through;">{escape(removed)}</span>')
+        else:
+            parts.append(f'<span style="{style}">{escape(corrected[left:right])}</span>')
+        position = right
+    parts.append(escape(corrected[position:end]))
+    if end < len(corrected):
+        parts.append('…')
+    parts.append('</span>')
+    return ''.join(parts)
+
 
 def coordinate(findings):
     """Group identical proposals by edit ranges and retain their explanations."""
@@ -544,14 +591,12 @@ class CheckingController(QObject):
                 menu.addAction(f'Related: {snippet} (at {base+a})',lambda checked=False,a=a,b=b:self.navigate_related(block,a,b,generation))
         for correction in finding.corrections:
             try:
-                preview = correction.apply(block.text())
+                preview = correction_preview(block.text(), correction, menu.palette())
             except ValueError:
                 continue
-            if len(preview)>700:
-                preview = preview[max(0,finding.start-150):finding.end+300]
             preview_action = QWidgetAction(menu)
-            preview_label = QLabel("Suggested correction: "+preview)
-            preview_label.setTextFormat(Qt.TextFormat.PlainText)
+            preview_label = QLabel(preview)
+            preview_label.setTextFormat(Qt.TextFormat.RichText)
             preview_label.setWordWrap(True)
             preview_label.setMaximumWidth(480)
             preview_label.setMargin(8)

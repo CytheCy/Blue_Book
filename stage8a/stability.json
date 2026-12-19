@@ -1,0 +1,93 @@
+{
+  "qt_platform": "wayland",
+  "paragraphs": 256,
+  "edits_per_cycle": 8,
+  "cycles": [
+    {
+      "cycle": 1,
+      "profile": "General Fiction",
+      "retired_blocks": 0,
+      "loaded_mib": 314.4,
+      "edited_mib": 314.55
+    },
+    {
+      "cycle": 2,
+      "profile": "Strict Copy Editing",
+      "retired_blocks": 256,
+      "loaded_mib": 316.7,
+      "edited_mib": 316.73
+    },
+    {
+      "cycle": 3,
+      "profile": "Custom Author Profile",
+      "retired_blocks": 256,
+      "loaded_mib": 317.08,
+      "edited_mib": 317.12
+    },
+    {
+      "cycle": 4,
+      "profile": "General Fiction",
+      "retired_blocks": 256,
+      "loaded_mib": 317.22,
+      "edited_mib": 317.24
+    },
+    {
+      "cycle": 5,
+      "profile": "Strict Copy Editing",
+      "retired_blocks": 256,
+      "loaded_mib": 317.29,
+      "edited_mib": 317.3
+    },
+    {
+      "cycle": 6,
+      "profile": "Custom Author Profile",
+      "retired_blocks": 256,
+      "loaded_mib": 317.45,
+      "edited_mib": 320.56
+    },
+    {
+      "cycle": 7,
+      "profile": "General Fiction",
+      "retired_blocks": 256,
+      "loaded_mib": 320.62,
+      "edited_mib": 320.62
+    },
+    {
+      "cycle": 8,
+      "profile": "Strict Copy Editing",
+      "retired_blocks": 256,
+      "loaded_mib": 320.71,
+      "edited_mib": 320.71
+    },
+    {
+      "cycle": 9,
+      "profile": "Custom Author Profile",
+      "retired_blocks": 256,
+      "loaded_mib": 320.75,
+      "edited_mib": 320.77
+    },
+    {
+      "cycle": 10,
+      "profile": "General Fiction",
+      "retired_blocks": 256,
+      "loaded_mib": 320.79,
+      "edited_mib": 320.79
+    },
+    {
+      "cycle": 11,
+      "profile": "Strict Copy Editing",
+      "retired_blocks": 256,
+      "loaded_mib": 320.79,
+      "edited_mib": 320.83
+    },
+    {
+      "cycle": 12,
+      "profile": "Custom Author Profile",
+      "retired_blocks": 256,
+      "loaded_mib": 320.92,
+      "edited_mib": 320.92
+    }
+  ],
+  "retired_on_disable": 256,
+  "final_tree_mib": 320.93
+}

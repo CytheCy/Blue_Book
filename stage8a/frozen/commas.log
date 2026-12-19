@@ -1,0 +1,254 @@
+{
+  "corpus_version": 1,
+  "sentences": 75,
+  "words": 450,
+  "all": {
+    "tp": 26,
+    "fp": 1,
+    "fn": 2,
+    "precision": 0.9629629629629629,
+    "recall": 0.9285714285714286,
+    "correct_words": 269,
+    "false_positives_per_1000_correct_words": 3.717472118959108
+  },
+  "by_classification": {
+    "definite": {
+      "tp": 10,
+      "fp": 0,
+      "fn": 18,
+      "precision": 1.0,
+      "recall": 0.35714285714285715,
+      "correct_words": 269,
+      "false_positives_per_1000_correct_words": 0.0
+    },
+    "probable": {
+      "tp": 13,
+      "fp": 0,
+      "fn": 15,
+      "precision": 1.0,
+      "recall": 0.4642857142857143,
+      "correct_words": 269,
+      "false_positives_per_1000_correct_words": 0.0
+    },
+    "optional": {
+      "tp": 3,
+      "fp": 1,
+      "fn": 25,
+      "precision": 0.75,
+      "recall": 0.10714285714285714,
+      "correct_words": 269,
+      "false_positives_per_1000_correct_words": 3.717472118959108
+    }
+  },
+  "by_rule": {
+    "commas.compound": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "correct_words": 269,
+      "false_positives_per_1000_correct_words": 0.0
+    },
+    "commas.splice": {
+      "tp": 2,
+      "fp": 1,
+      "fn": 0,
+      "precision": 0.6666666666666666,
+      "recall": 1.0,
+      "correct_words": 269,
+      "false_positives_per_1000_correct_words": 3.717472118959108
+    },
+    "commas.intro_clause": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 1,
+      "precision": 1.0,
+      "recall": 0.5,
+      "correct_words": 269,
+      "false_positives_per_1000_correct_words": 0.0
+    },
+    "commas.intro_phrase": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "correct_words": 269,
+      "false_positives_per_1000_correct_words": 0.0
+    },
+    "commas.serial": {
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "correct_words": 269,
+      "false_positives_per_1000_correct_words": 0.0
+    },
+    "commas.series": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "precision": null,
+      "recall": null,
+      "correct_words": 269,
+      "false_positives_per_1000_correct_words": 0.0
+    },
+    "commas.supplement": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "correct_words": 269,
+      "false_positives_per_1000_correct_words": 0.0
+    },
+    "commas.appositive": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "precision": null,
+      "recall": null,
+      "correct_words": 269,
+      "false_positives_per_1000_correct_words": 0.0
+    },
+    "commas.address": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "correct_words": 269,
+      "false_positives_per_1000_correct_words": 0.0
+    },
+    "commas.response": {
+      "tp": 4,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "correct_words": 269,
+      "false_positives_per_1000_correct_words": 0.0
+    },
+    "commas.transition": {
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "correct_words": 269,
+      "false_positives_per_1000_correct_words": 0.0
+    },
+    "commas.tag_before": {
+      "tp": 3,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "correct_words": 269,
+      "false_positives_per_1000_correct_words": 0.0
+    },
+    "commas.tag_after": {
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "correct_words": 269,
+      "false_positives_per_1000_correct_words": 0.0
+    },
+    "commas.subject": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "precision": null,
+      "recall": 0.0,
+      "correct_words": 269,
+      "false_positives_per_1000_correct_words": 0.0
+    },
+    "commas.date": {
+      "tp": 4,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "correct_words": 269,
+      "false_positives_per_1000_correct_words": 0.0
+    },
+    "commas.suffix": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "correct_words": 269,
+      "false_positives_per_1000_correct_words": 0.0
+    },
+    "commas.tag_question": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "correct_words": 269,
+      "false_positives_per_1000_correct_words": 0.0
+    },
+    "commas.verb_object": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "precision": null,
+      "recall": null,
+      "correct_words": 269,
+      "false_positives_per_1000_correct_words": 0.0
+    },
+    "commas.preposition_object": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "precision": null,
+      "recall": null,
+      "correct_words": 269,
+      "false_positives_per_1000_correct_words": 0.0
+    },
+    "commas.modifier": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "precision": null,
+      "recall": null,
+      "correct_words": 269,
+      "false_positives_per_1000_correct_words": 0.0
+    },
+    "commas.predicate": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "precision": null,
+      "recall": null,
+      "correct_words": 269,
+      "false_positives_per_1000_correct_words": 0.0
+    }
+  },
+  "by_mode": {
+    "narration": {
+      "tp": 14,
+      "fp": 1,
+      "fn": 2,
+      "precision": 0.9333333333333333,
+      "recall": 0.875,
+      "correct_words": 218,
+      "false_positives_per_1000_correct_words": 4.587155963302752
+    },
+    "dialogue": {
+      "tp": 12,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "correct_words": 51,
+      "false_positives_per_1000_correct_words": 0.0
+    }
+  }
+}

@@ -7,10 +7,10 @@
       "category": "commas",
       "group": "Compound sentences",
       "name": "Independent clauses joined by a coordinator",
-      "explanation": "Two clauses with their own subjects and finite predicates need separation before their joining conjunction.",
+      "explanation": "A comma normally separates two independent clauses joined by a coordinating conjunction.",
       "principle": "Two clauses with their own subjects and finite predicates need separation before their joining conjunction.",
       "conditions": [
-        "Require coordinated finite predicates with distinct parsed subjects. Suppress when either clause is four words or fewer.",
+        "Separate finite clauses, four or more words on the left and conjunction plus three or more on the right.",
         "Exact snapshot boundaries remain valid; category, rule and fiction filters allow this finding."
       ],
       "exceptions": [
@@ -38,14 +38,14 @@
       "explanation": "A comma alone usually cannot join two independent statements.",
       "principle": "A comma alone usually cannot join two independent statements.",
       "conditions": [
-        "For a single comma, parse both candidate statements through the shared cache. Require independent roots and subjects with no subordinators. Suggest only a semicolon; no invented conjunction.",
+        "Single comma inside a narrative sentence with distinct subject and finite predicate on each side, or counted locative inversion. Optional fallback tests the two halves.",
         "Exact snapshot boundaries remain valid; category, rule and fiction filters allow this finding."
       ],
       "exceptions": [
         "Deliberate rhetoric and dialogue may use splices."
       ],
       "obligation": "conditional",
-      "default_enabled": false,
+      "default_enabled": true,
       "default_severity": "warning",
       "confidence_requirements": "Structural evidence plus lexical guards; uncalibrated qualitative classification only.",
       "source_title": "The Blue Book of Grammar and Punctuation \u2014 Commas",
@@ -67,7 +67,8 @@
       "principle": "Separate a preceding dependent clause from the main statement.",
       "conditions": [
         "Require an initial marked adverbial clause, its own subject, a later main subject and a finite main predicate.",
-        "Exact snapshot boundaries remain valid; category, rule and fiction filters allow this finding."
+        "Exact snapshot boundaries remain valid; category, rule and fiction filters allow this finding.",
+        "Also checks modal conditional openings with explicit subjects."
       ],
       "exceptions": [
         "Trailing dependent clauses generally need no separating comma."
@@ -94,14 +95,14 @@
       "explanation": "A substantial introductory modifier can be separated from the main clause.",
       "principle": "A substantial introductory modifier can be separated from the main clause.",
       "conditions": [
-        "Require a parsed initial participial modifier of at least five tokens, followed by the main subject. Optional only.",
+        "Substantial participial opener followed by an explicit name or personal pronoun and finite main predicate.",
         "Exact snapshot boundaries remain valid; category, rule and fiction filters allow this finding."
       ],
       "exceptions": [
         "Brief phrases and many prepositional openings permit omission."
       ],
       "obligation": "conditional",
-      "default_enabled": false,
+      "default_enabled": true,
       "default_severity": "warning",
       "confidence_requirements": "Structural evidence plus lexical guards; uncalibrated qualitative classification only.",
       "source_title": "The Blue Book of Grammar and Punctuation \u2014 Commas",
@@ -147,27 +148,25 @@
       "category": "commas",
       "group": "Lists",
       "name": "Missing list separators",
-      "explanation": "Three parallel items need boundaries that make their grouping clear.",
-      "principle": "Three parallel items need boundaries that make their grouping clear.",
+      "explanation": "Separate distinct items in a series. Keep compound names together.",
+      "principle": "Separate distinct items in a series. Keep compound names together.",
       "conditions": [
-        "Recognized restricted syntactic or lexical pattern",
-        "No conflicting punctuation or uncertain boundary"
+        "Inventory verb, adjacent plural item nouns, quantified plural and final coordination."
       ],
       "exceptions": [
-        "Compound expressions and unmarked noun groups can be ambiguous."
+        "Unknown vocabulary, compounds and ambiguous grouping."
       ],
       "obligation": "conditional",
-      "default_enabled": false,
+      "default_enabled": true,
       "default_severity": "warning",
       "confidence_requirements": "Structural evidence plus lexical guards; uncalibrated qualitative classification only.",
-      "source_title": "The Blue Book of Grammar and Punctuation \u2014 Commas",
+      "source_title": "The Blue Book of Grammar and Punctuation \u2014 Compound predicates",
       "source_url": "https://www.grammarbook.com/punctuation/commas.asp",
       "source_section": "Rule 1",
-      "source_verified": "2026-12-06",
-      "implementation_status": "deferred",
+      "source_verified": "2026-12-13",
+      "implementation_status": "partial",
       "limitations": [
-        "Restricted patterns only; context and author intent can override syntax.",
-        "No claim of full source-rule coverage."
+        "Limited to corroborated local patterns."
       ]
     },
     {
@@ -203,7 +202,7 @@
       "category": "commas",
       "group": "Nonessential information",
       "name": "Closing supplementary comma",
-      "explanation": "An explicitly opened supplementary relative clause needs a closing boundary.",
+      "explanation": "Close an explicitly opened supplementary description before returning to the main clause.",
       "principle": "An explicitly opened supplementary relative clause needs a closing boundary.",
       "conditions": [
         "Require an existing opening comma, a parsed who/which relative clause and a later finite predicate. Supply only the closing comma.",
@@ -234,21 +233,20 @@
       "explanation": "Supplementary noun descriptions are enclosed by paired boundaries.",
       "principle": "Supplementary noun descriptions are enclosed by paired boundaries.",
       "conditions": [
-        "Recognized restricted syntactic or lexical pattern",
-        "No conflicting punctuation or uncertain boundary"
+        "Opening comma after a singular common noun, named possessive, identifying adjective, singular noun and finite predicate."
       ],
       "exceptions": [
         "Identification depends on author knowledge and context."
       ],
       "obligation": "conditional",
-      "default_enabled": false,
+      "default_enabled": true,
       "default_severity": "warning",
       "confidence_requirements": "Structural evidence plus lexical guards; uncalibrated qualitative classification only.",
       "source_title": "The Blue Book of Grammar and Punctuation \u2014 Commas",
       "source_url": "https://www.grammarbook.com/punctuation/commas.asp",
       "source_section": "Rule 5b",
       "source_verified": "2026-12-06",
-      "implementation_status": "deferred",
+      "implementation_status": "partial",
       "limitations": [
         "Restricted patterns only; context and author intent can override syntax.",
         "No claim of full source-rule coverage."
@@ -263,13 +261,14 @@
       "principle": "A clearly addressed person is separated from the surrounding statement.",
       "conditions": [
         "Suggest a terminal proper name attached as an adverbial to a subjectless imperative, or an explicit vocative dependency. Never infer address from capitalization alone.",
-        "Exact snapshot boundaries remain valid; category, rule and fiction filters allow this finding."
+        "Exact snapshot boundaries remain valid; category, rule and fiction filters allow this finding.",
+        "Opening name candidate before a paired motion command such as come see."
       ],
       "exceptions": [
         "Names can instead be subjects, objects, or labels."
       ],
       "obligation": "conditional",
-      "default_enabled": false,
+      "default_enabled": true,
       "default_severity": "warning",
       "confidence_requirements": "Structural evidence plus lexical guards; uncalibrated qualitative classification only.",
       "source_title": "The Blue Book of Grammar and Punctuation \u2014 Commas",
@@ -343,11 +342,12 @@
       "category": "commas",
       "group": "Dialogue commas",
       "name": "Quotation before speech attribution",
-      "explanation": "A declarative quotation preceding an attribution takes a comma inside its closing quotation mark.",
+      "explanation": "Keep the punctuation that introduces a following speech tag inside the quotation marks.",
       "principle": "A declarative quotation preceding an attribution takes a comma inside its closing quotation mark.",
       "conditions": [
         "Recognize matched straight/curly quotation plus a restricted pronoun/name and speech verb. Insert or replace a final period with a comma; preserve question, exclamation, dash and ellipsis endings.",
-        "Exact snapshot boundaries remain valid; category, rule and fiction filters allow this finding."
+        "Exact snapshot boundaries remain valid; category, rule and fiction filters allow this finding.",
+        "Inverted direct questions followed by asks or asked take a question mark."
       ],
       "exceptions": [
         "Questions and exclamations retain their marks; action beats form separate statements."
@@ -358,7 +358,7 @@
       "confidence_requirements": "Structural evidence plus lexical guards; uncalibrated qualitative classification only.",
       "source_title": "The Blue Book of Grammar and Punctuation \u2014 Commas",
       "source_url": "https://www.grammarbook.com/punctuation/commas.asp",
-      "source_section": "Rule 12b",
+      "source_section": "Rules 12b, 12d",
       "source_verified": "2026-12-06",
       "implementation_status": "partial",
       "limitations": [
@@ -778,6 +778,32 @@
       "implementation_status": "partial",
       "limitations": [
         "Restricted direct dependency patterns; malformed prose can still confuse parsing."
+      ]
+    },
+    {
+      "identifier": "commas.predicate",
+      "category": "commas",
+      "group": "Compound predicates",
+      "name": "Shared subject",
+      "explanation": "Two predicates sharing one subject usually need no comma before and.",
+      "principle": "Two predicates sharing one subject usually need no comma before and.",
+      "conditions": [
+        "Two short coordinated predicates with one explicit subject"
+      ],
+      "exceptions": [
+        "Lists, emphasis or changed subjects"
+      ],
+      "obligation": "conditional",
+      "default_enabled": true,
+      "default_severity": "warning",
+      "confidence_requirements": "Structural evidence plus lexical guards; uncalibrated qualitative classification only.",
+      "source_title": "The Blue Book of Grammar and Punctuation \u2014 Compound predicates",
+      "source_url": "https://www.grammarbook.com/punctuation/commas.asp",
+      "source_section": "Rule 3c",
+      "source_verified": "2026-12-13",
+      "implementation_status": "partial",
+      "limitations": [
+        "Limited to corroborated local patterns."
       ]
     }
   ]

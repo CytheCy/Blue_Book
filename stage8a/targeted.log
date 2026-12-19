@@ -1,0 +1,39 @@
+.......................F................................................ [ 46%]
+........................................................................ [ 93%]
+..........                                                               [100%]
+=================================== FAILURES ===================================
+____________________________ test_diagnostic_editor ____________________________
+
+window = <blue_book.gui.window.MainWindow(0x55d7da3ef010) at 0x7f4419a4be00>
+qtbot = <pytestqt.qtbot.QtBot object at 0x7f44192a0710>
+
+    def test_diagnostic_editor(window,qtbot):
+        w=window
+        c=w.checking
+        general,strict,author=built_in_profiles()[:3]
+        w.settings.apply_profile(general)
+        c.configure()
+        w.show_statistics()
+        original=(ROOT/'original.txt').read_text()
+        clipboard=QApplication.clipboard()
+        previous=clipboard.text()
+        try:
+            clipboard.setText(original)
+            w.editor.paste()
+        finally:
+            clipboard.setText(previous)
+        settle(qtbot,w)
+        assert w.editor.snapshot()==original
+        qtbot.waitUntil(lambda:'words' in w.statistics_panel.result.toPlainText(),timeout=30000)
+        # The GUI merges identical comma and speech-tag corrections under Dialogue.
+>       expected=json.loads((ROOT/'after-fixture.jsonl').read_text().splitlines()[0])[2]
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       IndexError: list index out of range
+
+tests/test_stage8a.py:161: IndexError
+----------------------------- Captured Qt messages -----------------------------
+QtWarningMsg: This plugin does not support propagateSizeHints()
+QtWarningMsg: This plugin does not support propagateSizeHints()
+=========================== short test summary info ============================
+FAILED tests/test_stage8a.py::test_diagnostic_editor - IndexError: list index...
+1 failed, 153 passed in 24.44s

@@ -1,0 +1,42 @@
+{
+  "dialogue": {
+    "samples": 144,
+    "words": 768,
+    "tp": 96,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "fp_per_1000_words": 0.0
+  },
+  "style": {
+    "samples": 56,
+    "words": 432,
+    "tp": 40,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "fp_per_1000_words": 0.0
+  },
+  "custom": {
+    "samples": 16,
+    "words": 96,
+    "tp": 8,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "fp_per_1000_words": 0.0
+  },
+  "correct": {
+    "samples": 240,
+    "words": 20760,
+    "tp": 0,
+    "fp": 0,
+    "fn": 0,
+    "precision": null,
+    "recall": null,
+    "fp_per_1000_words": 0.0
+  }
+}

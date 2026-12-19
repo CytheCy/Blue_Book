@@ -53,7 +53,11 @@ class Hunspell:
             except UnicodeEncodeError:
                 return ()
             try:
-                return tuple(values[i].decode(self.encoding) for i in range(min(count, 8)))
+                suggestions = tuple(values[i].decode(self.encoding) for i in range(min(count, 8)))
+                if word in ('alot', 'Alot', 'ALOT'):
+                    spaced = word[:1] + ' ' + word[1:]
+                    return tuple(dict.fromkeys((spaced, *suggestions)))[:8]
+                return suggestions
             finally:
                 self.lib.Hunspell_free_list(self.handle, C.byref(values), count)
 

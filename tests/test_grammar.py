@@ -6,6 +6,12 @@ from blue_book_engine.grammar import GrammarAnalyzer
 from blue_book_engine.catalog import GRAMMAR_RULES, GRAMMAR_METADATA
 
 CASES=[
+('passed','She ran passed a pier.','She ran past a pier.'),
+('whose','Whose wearing my hat?', "Who's wearing my hat?"),
+('were','Were going home.', "We're going home."),
+('affect','It might effect our equipment.', 'It might effect a change.'),
+('lose','We might loose sight of land.', 'We might lose sight of land.'),
+('supposed','You are suppose to wait.', 'You are supposed to wait.'),
 ('agreement','The container of batteries are cold.','The container of batteries is cold.'),
 ('existential','There was three guards outside.','There were three guards outside.'),
 ('participle','She had wrote the warning.','She had written the warning.'),
@@ -37,7 +43,7 @@ CASES=[
 @pytest.fixture(scope='module')
 def analyzer(): return GrammarAnalyzer()
 def cfg(key):
- return CheckConfig(frozenset({Category.GRAMMAR}),{r.identifier:r.identifier=='grammar.'+key for r in GRAMMAR_RULES},grammar_optional=True)
+ return CheckConfig(frozenset({Category.GRAMMAR}),{r.identifier:r.identifier=='grammar.'+key for r in GRAMMAR_RULES},grammar_optional=True,grammar_probable=True,grammar_suppress_uncertain=False)
 
 @pytest.mark.parametrize('key,bad,good',CASES,ids=[x[0] for x in CASES])
 def test_rule_detection_and_correction(analyzer,key,bad,good):
@@ -45,7 +51,7 @@ def test_rule_detection_and_correction(analyzer,key,bad,good):
  assert len(fs)==1,(bad,fs)
  f=fs[0];assert f.rule_id=='grammar.'+key
  assert bad[f.start:f.end]==f.original_text
- assert f.source_reference and GRAMMAR_METADATA[f.rule_id]['source_verified']=='2026-12-06'
+ assert f.source_reference and GRAMMAR_METADATA[f.rule_id]['source_verified']==('2026-12-13' if key in ('passed','whose','were','affect','lose','supposed') else '2026-12-06')
  if f.corrections:
   fixed=f.corrections[0].apply(bad)
   assert fixed==good

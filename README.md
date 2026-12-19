@@ -137,3 +137,7 @@ Dialogue and Style now have independent subgroup switches, classified explanatio
 References: [Dialogue](docs/dialogue-rules.md), [Style](docs/style-rules.md), [custom rules and dictionaries](docs/custom-editorial-rules.md), [profiles/document settings](docs/editorial-profiles.md), [statistics](docs/document-statistics.md), [engine API](docs/fiction-engine.md), [source inventory](docs/fiction-source-inventory.md), and [Stage 6 validation report](docs/stage-6-report.md). These additions have restricted coverage; the report distinguishes delivered functionality from unfinished requirements. Stage 7 has not begun.
 
 Stage 6 deterministic engineering is closed. Stage 7 awaits explicit authorization. Physical KDE interaction and independent editorial review remain open. [Closure report](docs/stage-6c-report.md) · [Acceptance checklist](docs/stage-6b-checklist.md#final-engineering-acceptance)
+
+## Stage 8A deterministic refinement
+
+Open the [Stage 8A report](stage8a/README.md) for results, limitations, reproduction commands and links to the [original passage](stage8a/original.txt), [reference edit](stage8a/corrected.txt), [diagnostic comparison](stage8a/diagnostic.md) and [rule inventory](stage8a/rules.md). The production engine remains local and GUI-independent.

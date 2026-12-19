@@ -9,7 +9,7 @@ from .commas import quoted_ranges
 from .grammatical import GrammarView, NUMBER, NOUNS, MORPH
 
 RULE_MAP={r.identifier:r for r in GRAMMAR_RULES}
-LEXICAL={'their','your','then_than','to_too','reflexive_case','existential','progressive','comparison','article','demonstrative','could_have','should_have','would_have','parallel','double_negative','redundant_at'}
+LEXICAL={'passed','supposed','affect','whose','lose','were','their','your','then_than','to_too','reflexive_case','existential','progressive','comparison','article','demonstrative','could_have','should_have','would_have','parallel','double_negative','redundant_at'}
 SOUNDS={**dict.fromkeys(('umbrella','apple','orange','engine','empty','old','hour','honest','honor','MRI','FBI'),True),**dict.fromkeys(('university','uniform','unicorn','unit','European','one','robot','machine','container','USB','NASA'),False)}
 
 class GrammarAnalyzer:
@@ -30,12 +30,15 @@ class GrammarAnalyzer:
             if dialogue and (config.dialogue_policy in ('conservative','punctuation_only') or config.dialogue_policy=='custom' and 'grammar.'+key not in config.dialogue_custom_rules): return
             if key in ('double_negative','fragment') and dialogue and not config.grammar_dialogue_reviews: return
             if optional and not config.grammar_optional: return
-            if not optional and dialogue:
+            if not optional and (dialogue or key=='were'):
                 if not config.grammar_probable or config.grammar_suppress_uncertain: return
             rid='grammar.'+key;r=RULE_MAP[rid];m=GRAMMAR_METADATA[rid]
             if replacement is not None and text[a:b] != "I" and text[a:b][:1].isupper(): replacement=replacement[:1].upper()+replacement[1:]
+            if replacement and text[a:b].isupper() and len(text[a:b])>1: replacement=replacement.upper()
+            if replacement and "'" in replacement and "’" in text and "'" not in text:
+                replacement=replacement.replace("'", "’")
             edits=() if replacement is None else (Correction('Replace with '+replacement,(TextEdit(a,b,text[a:b],replacement),)),)
-            classification='optional' if optional else 'probable' if dialogue else 'definite'
+            classification='optional' if optional else 'probable' if dialogue or key=='were' else 'definite'
             out.append(Finding(rid,a,b,r.description+' '+why,severity=Severity.SUGGESTION if optional else Severity.WARNING,
                 definite=classification=='definite',category=Category.GRAMMAR,rule_name=r.name,original_text=text[a:b],
                 source_reference=m['source_title']+' — '+m['source_section'],revision=revision,classification=classification,
@@ -59,19 +62,36 @@ class GrammarAnalyzer:
                     emit('demonstrative',*m.span(1),{'this':'these','that':'those','these':'this','those':'that'}[d],f'“{m[2]}” is a known '+('plural' if n==2 else 'singular')+' count noun.')
         for modal in ('could','should','would'):
             key=modal+'_have'
-            matches(key,r'\b'+modal+r'\s+(of)\s+(\w+)\b',lambda m,k=key:emit(k,*m.span(1),'have',f'The following “{m[2]}” is a verified participle.') if m[2].lower() in MORPH and MORPH[m[2].lower()][3]==m[2].lower() else None)
+            matches(key,r'\b'+modal+r'\s+(of)\s+(\w+)\b',lambda m,k=key:emit(k,*m.span(1),'have',f'The following “{m[2]}” is a verified participle.') if m[2].lower() in ('brought','tested','left','known','found','told','called','asked','helped','tried','done','heard','stayed') or m[2].lower() in MORPH and MORPH[m[2].lower()][3]==m[2].lower() else None)
         matches('parallel',r'\b\w+ing,\s+\w+ing,?\s+and\s+(to\s+\w+)\b',lambda m:emit('parallel',*m.span(1),None,'Two -ing elements precede this infinitive. Review whether they share a grammatical role; different roles can be valid.',True))
         matches('double_negative',r'\b(?:do|does|did)n[’\x27]t\s+have\s+(no)\s+(?:'+ '|'.join(NOUNS.values())+r')\b',lambda m:emit('double_negative',*m.span(1),'any','Negative concord may be intentional dialect. Consider any only if standard edited narration is intended.',True))
         matches('redundant_at',r'\bwhere\s+(?:is|are)\s+(?:he|she|it|they|we|you)\s+(at)\?',lambda m:emit('redundant_at',m.start(1)-1,m.end(1),'','Where already asks for the location; retain at if it belongs to the character voice.',True))
-        matches('their',r'(?:^|[.!?]\s+)(Their|There)\s+(?:going|coming)\s+to\s+(?:the|a)\s+\w+\.(?:$|\s)',lambda m:emit('their',*m.span(1),"they're",'This bounded statement needs a subject plus are before its progressive verb.'))
-        matches('your',r'(?:^|[.!?]\s+)(Your)\s+(?:holding|carrying)\s+(?:the|a)\s+(?:wrong\s+)?(?:container|box|key|lantern)\.(?:$|\s)',lambda m:emit('your',*m.span(1),"you're",'This bounded statement needs you are before the ongoing action.'))
-        matches('then_than',r'\b(?:larger|smaller|faster|slower|better|worse)\s+(then)\s+(?:the|another|any)\b',lambda m:emit('then_than',*m.span(1),'than','The comparative adjective introduces a comparison with the next noun phrase.'))
+        matches('their',r'(?:^|[.!?]\s+|[“"])(Their|There)\s+(?:going|coming)\s+to\s+(?:the|a)\s+\w+\.(?=$|\s|[”"])',lambda m:emit('their',*m.span(1),"they're",'This bounded statement needs a subject plus are before its progressive verb.'))
+        matches('your',r'(?:^|[.!?]\s+|[“"])(Your)\s+(?:holding|carrying)\s+(?:the|a)\s+(?:wrong\s+)?(?:container|box|key|lantern)\.(?=$|\s|[”"])',lambda m:emit('your',*m.span(1),"you're",'This bounded statement needs you are before the ongoing action.'))
+        matches('then_than',r'\b(?:larger|smaller|faster|slower|better|worse|taller|cleaner|shorter|older|younger|colder|warmer|higher|lower)\s+(then)\s+(?:the|another|any|his|hers|ours|theirs|mine|yours)\b',lambda m:emit('then_than',*m.span(1),'than','The comparative adjective introduces a comparison with the next noun phrase.'))
         matches('to_too',r'\b(?:is|are|was|were)\s+(to)\s+(?:heavy|large|small|late)\s+to\s+\w+\b',lambda m:emit('to_too',*m.span(1),'too','This adjective expresses excess before a to-infinitive.'))
         matches('reflexive_case',r'\bPlease\s+(?:give|send|bring)\s+(?:the|a)\s+\w+\s+to\s+(myself)\b',lambda m:emit('reflexive_case',*m.span(1),'me','The imperative addresses you, so myself has no matching first-person subject here.'))
+        # Require a syntactic frame, never replace a homophone in isolation.
+        frames = (
+            ('passed', r'\b(?:walks?|walked|runs?|ran|drives?|drove|marches|marched)\s+(passed)\s+(?:the|an?|my|our|his|her|their)\b', 'past'),
+            ('supposed', r'\b(?:am|is|are|was|were|be|been)\s+(?:not\s+)?(suppose)\s+to\s+[a-z]+\b', 'supposed'),
+            ('lose', r'\b(?:will|might|could|may|would|to)\s+(loose)\s+(?:sight of|track of|control of|consciousness|patience)\b', 'lose'),
+            ('whose', r'(?:^|[“"\n]|[.!?]\s+)(Whose)\s+(?:holding|taking|driving|wearing|carrying)\s+(?:the|an?|my|your)\s+\w+\?', "who's"),
+            ('whose', r"(?:^|[“\"\n]|[.!?]\s+)(Who['’]s)\s+\w+\s+(?:is|was)\s+(?:this|that)\?", 'whose'),
+            ('your', r'(?:^|[“"\n]|[.!?]\s+)(Your)\s+going\s+to\s+(?:need|want|have|be|get|see|die|regret|lose|find)\b(?![^.!?,”"\n]*\b(?:is|was|has|will|would|could|might|seems|makes)\b)[^.!?,”"\n]{0,60}[.!]', "you're"),
+            ('were', r'(?:^|[“"\n]|[.!?]\s+)(Were)\s+(?:just\s+)?(?:looking around|going home|leaving|coming back|waiting here)[.!]', "we're"),
+            ('to_too', r'\b(?:is|are|was|were)\s+(two)\s+(?:heavy|large|small|late)\s+to\s+\w+\b','too'),
+        )
+        for key,pattern,fix in frames:
+            matches(key,pattern,lambda m:emit(key,*m.span(1),fix,f'In “{m[0].strip()}” use “{fix}” here.'))
+        matches('affect',r'\b(?:will|might|could|may|would|can)\s+(effect)\s+(?:the|our|your)\s+(?:pumps?|motors?|engines?|sensors?|lights?|equipment|health|hearing|vision)\b',
+                lambda m:emit('affect',*m.span(1),None,f'If “{m[0]}” describes an influence on something already present, use affect.'))
+        matches('agreement',r'(?:^|[.!?]\s+|\n)(?:beside|along|behind|beneath|near|beyond|against|under)\s+(?:the|a)\s+(?:\w+\s+){1,3}?(stands|lies|sits|hangs)\s+((?:two|three|four|five|six|seven|eight|nine|ten|several|many|[2-9])\s+(?:\w+\s+){0,2}?\w+s)(?=[.,;!]|$)',
+                lambda m:emit('agreement',*m.span(1),m[1][:-1],f'The plural subject “{m[2]}” follows the verb after a location. Use “{m[1][:-1]}”.'))
         needed=enabled-LEXICAL
         triggers = {
             'fused': r'\b(?:opens|closed|stops|stopped|opens|opened)\s+(?:he|she|it|they|we|I)\b',
-            'agreement': r'\b(?:'+ '|'.join(NUMBER)+r'|[A-Z][a-z]+ and [A-Z][a-z]+)\b.*?\b(?:is|are|am|was|were|has|have|do|does|'+ '|'.join(MORPH)+r')\b',
+            'agreement': r'\b(?:'+ '|'.join(NUMBER)+r'|one|[A-Z][a-z]+ and [A-Z][a-z]+)\b.*?\b(?:is|are|am|was|were|has|have|do|does|'+ '|'.join(MORPH)+r')\b',
             'participle': r'\b(?:has|have|had)\s+(?:not\s+)?\w+\b',
             'modal_base': r'\b(?:can|could|may|might|must|shall|should|will|would)\s+\w+',
             'do_base': r"\b(?:do|does|did)(?:n['’]t)?\s+(?:not\s+)?\w+",
@@ -96,10 +116,21 @@ class GrammarAnalyzer:
             if w=='i.' and t.dep=='conj': w='i';token_end-=1
             if 'agreement' in needed and t.dep in ('nsubj','nsubjpass'):
                 n=v.number(i);h=ts[t.head]
+                head=t
+                if (w in ('who','that','which') and h.dep=='relcl' and h.head==i-1
+                        and ts[h.head].tag in ('NN','NNS') and ts[h.head].dep!='conj'):
+                    head=ts[h.head]
+                    n=v.number(h.head)
+                if w=='one' and re.match(r'\s+of\s+(?:the|our|my|those)\b',text[t.end:],re.I) and not any(ts[j].dep=='conj' for j in v.children[i]):
+                    n=1
                 aux=[ts[j] for j in v.children[t.head] if ts[j].dep in ('aux','auxpass') and ts[j].tag in ('VBP','VBZ','VBD')]
                 verb=aux[0] if len(aux)==1 else h
                 vw=verb.text.lower();replacement=None
                 region=text[t.start:verb.end].lower()
+                # Agreement belongs to the finite auxiliary. Never inflect
+                # the bare infinitive in “she might have” or “for him to do”.
+                if any(ts[j].tag in ('TO','MD') for j in v.children[t.head]):
+                    n=None
                 if n and not any(x in region.split() for x in ('if','wish','would','as','than')) and t.start<verb.start:
                     if vw in ('is','are','am'): replacement=('am' if w=='i' and not any(ts[j].dep=='conj' for j in v.children[i]) else 'are' if n==2 else 'is')
                     elif vw=='was' and n==2: replacement='were'
@@ -111,7 +142,20 @@ class GrammarAnalyzer:
                         # Do not pile a verb correction onto an already conflicting determiner.
                         dets=[ts[j].text.lower() for j in v.children[i] if ts[j].dep=='det']
                         if not any(d in ('this','that') and n==2 or d in ('these','those') and n==1 for d in dets):
-                            emit('agreement',verb.start,verb.end,replacement,f'“{t.text}” is the parsed grammatical subject; its '+('plural' if n==2 else 'singular')+' number determines “'+verb.text+'”, even across a describing phrase.')
+                            number='plural' if n==2 else 'singular'
+                            gap=text[t.end:verb.start].strip()
+                            note=f' “{gap}” describes it.' if gap.lower().startswith(('of ','near ','in ')) else ''
+                            dialect=re.search(r"\b\w+in[’']\s+[^.!?\n]{0,72}$",text[max(0,t.start-90):t.start])
+                            if dialect:
+                                emit('agreement',verb.start,verb.end,None,f'Standard agreement with “{head.text}” gives “{replacement}”. Keep the original if the surrounding voice is intentional.',True)
+                            else:
+                                emit('agreement',verb.start,verb.end,replacement,f'The {number} subject is “{head.text}”.{note} Use “{replacement}”.')
+                    if n==2 and not aux and verb.tag in ('VBZ','VBP') and vw in MORPH:
+                        for j in v.children[t.head]:
+                            other=ts[j]
+                            forms=MORPH.get(other.text.lower())
+                            if forms and forms[0]!=other.text.lower() and other.dep=='conj' and other.tag=='VBZ' and not v.subject(j) and text[verb.end:other.start].strip().lower() in ('and','or'):
+                                emit('agreement',other.start,other.end,forms[0],f'“{other.text}” shares the plural subject “{head.text}” with “{verb.text}”. Use “{forms[0]}”.')
             if t.dep=='aux' and 0<=t.head<len(ts):
                 h=ts[t.head];hw=h.text.lower();forms=MORPH.get(hw)
                 if not forms: continue
@@ -124,9 +168,16 @@ class GrammarAnalyzer:
                 if w in ('do','does','did') and hw!=forms[0]:
                     emit('do_base',h.start,h.end,forms[0],f'“{t.text}” carries tense, so its main verb takes the base form.')
             role=v.case_role(i)
-            if role in ('nsubj','nsubjpass') and w in ('me','him','us','them'):
+            # Object pronouns can be logical subjects of a nonfinite complement
+            # (let them leave, saw him running, made me nervous).
+            if (role in ('nsubj','nsubjpass') and w in ('me','him','us','them')
+                    and (t.dep=='conj' or ts[t.head].dep=='ROOT'
+                         or ts[t.head].tag in ('VBP','VBZ','VBD','MD'))
+                    and not (ts[t.head].dep in ('ccomp','xcomp') and ts[t.head].tag not in ('VBP','VBZ','MD'))):
                 emit('subject_case',t.start,t.end,{'me':'I','him':'he','us':'we','them':'they'}[w],f'“{t.text}” belongs to the subject of a parsed clause.')
-            if role in ('dobj','pobj','dative') and w in ('i','he','she','we','they'):
+            if (role in ('dobj','pobj','dative') and w in ('i','he','she','we','they')
+                    and ts[t.head].text.lower() not in ('than','as')
+                    and not (t.head==i-1 and i>=2 and ts[i-2].text in ('”','"'))):
                 emit('object_case',t.start,token_end,{'i':'me','he':'him','she':'her','we':'us','they':'them'}[w],f'“{t.text}” belongs to a parsed object, so object case applies.')
             if role=='dobj' and w.endswith(('self','selves')):
                 subjects=v.subject(t.head)
@@ -140,6 +191,9 @@ class GrammarAnalyzer:
         if 'fused' in needed:
             for i,t in enumerate(ts):
                 if t.dep=='ccomp' and t.tag in ('VBZ','VBP','VBD') and ts[t.head].text.lower() in ('opens','opened','stops','stopped','closed'):
+                    if any(ts[j].text.lower() in ('when','if','after','before','once','while','unless','whenever','until','as','because')
+                           for j in v.children[t.head]):
+                        continue
                     subjects=v.subject(i)
                     if len(subjects)==1 and v.subject(t.head):
                         subject=ts[subjects[0]]

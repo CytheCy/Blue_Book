@@ -82,7 +82,7 @@ class MainWindow(QMainWindow):
         if getattr(self.settings,"recovery_errors",[]):self.statusBar().showMessage("Recovered settings: "+"; ".join(self.settings.recovery_errors),20000)
 
     def _rule_disabled(self,rid):
-        mapping={**self.sidebar.comma_rules,**self.sidebar.punctuation_rules,**self.sidebar.grammar_rules,**self.sidebar.dialogue_rules,**self.sidebar.style_rules}
+        mapping={"spelling.dictionary":self.sidebar.spelling_rule,**self.sidebar.comma_rules,**self.sidebar.punctuation_rules,**self.sidebar.grammar_rules,**self.sidebar.dialogue_rules,**self.sidebar.style_rules}
         if rid in mapping: mapping[rid].setChecked(False)
 
     def show_statistics(self):

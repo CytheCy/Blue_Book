@@ -1,10 +1,11 @@
 import time
 import pytest
 from PySide6.QtCore import Qt, QPoint
-from PySide6.QtGui import QTextCursor, QTextCharFormat
+from PySide6.QtGui import QTextCursor, QTextCharFormat, QTextDocument
 from PySide6.QtTest import QTest
+from PySide6.QtWidgets import QWidgetAction
 from blue_book.files import LoadedFile
-from blue_book_engine import Category
+from blue_book_engine import Category, Correction, Finding, TextEdit
 from blue_book.gui.checking import BlockData
 
 
@@ -170,6 +171,44 @@ def test_popup_accept_and_no_suggestions(qtbot, window):
     menu = c.show_finding(block, f)
     qtbot.waitUntil(lambda: c.popup is None or any(a.text() == 'No suggestions available' for a in menu.actions()), timeout=10000)
     if c.popup:
+        menu.close()
+
+
+def test_popup_highlights_changes_in_the_correction_preview(window):
+    text = "Earlier context. " * 50 + "😀 <draft> Yes I agree. she agrees!." + " Later context." * 40
+    load(window, text)
+    comma = text.index("Yes") + len("Yes")
+    pronoun = text.index("she")
+    period = text.index("!.") + 1
+    correction = Correction("Apply corrections", (
+        TextEdit(comma, comma, "", ","),
+        TextEdit(pronoun, pronoun + 3, "she", "She"),
+        TextEdit(period, period + 1, ".", ""),
+    ))
+    finding = Finding("grammar.preview", comma, comma, "Review the proposed edits.",
+                      category=Category.GRAMMAR, corrections=(correction,))
+    menu = window.checking.show_finding(window.editor.document().begin(), finding)
+    try:
+        label = next(action.defaultWidget() for action in menu.actions()
+                     if isinstance(action, QWidgetAction)
+                     and action.defaultWidget().textFormat() == Qt.TextFormat.RichText)
+        document = QTextDocument()
+        document.setHtml(label.text())
+        preview = document.toPlainText()
+        assert preview.startswith("Suggested correction: …")
+        assert "😀 <draft> Yes, I agree. She agrees!." in preview
+        assert preview.endswith("…")
+        marked = []
+        fragments = document.begin().begin()
+        while not fragments.atEnd():
+            fragment = fragments.fragment()
+            fmt = fragment.charFormat()
+            if fmt.background().style() == Qt.BrushStyle.SolidPattern:
+                marked.append((fragment.text(), fmt.fontStrikeOut()))
+            fragments += 1
+        assert marked == [(",", False), ("S", False), (".", True)]
+        assert window.editor.snapshot() == text
+    finally:
         menu.close()
 
 

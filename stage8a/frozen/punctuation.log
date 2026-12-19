@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "samples": 83,
+  "words": 425,
+  "methodology": "Original fiction snippets, author annotated, frozen before first evaluation. No independent human adjudication. Difficult and deferred labels retained. Correct prose permits all accepted editorial conventions; preference findings count as optional false alarms where no requested preference is annotated.",
+  "all": {
+    "tp": 28,
+    "fp": 4,
+    "fn": 3,
+    "precision": 0.875,
+    "recall": 0.9032258064516129,
+    "correct_words": 293,
+    "false_positives_per_1000_correct_words": 13.651877133105803
+  },
+  "by_classification": {
+    "definite": {
+      "tp": 18,
+      "fp": 0,
+      "fn": 2,
+      "precision": 1.0,
+      "recall": 0.9,
+      "correct_words": 293,
+      "false_positives_per_1000_correct_words": 0.0
+    },
+    "optional": {
+      "tp": 10,
+      "fp": 4,
+      "fn": 1,
+      "precision": 0.7142857142857143,
+      "recall": 0.9090909090909091,
+      "correct_words": 293,
+      "false_positives_per_1000_correct_words": 13.651877133105803
+    }
+  },
+  "by_mode": {
+    "narration": {
+      "tp": 18,
+      "fp": 3,
+      "fn": 3,
+      "precision": 0.8571428571428571,
+      "recall": 0.8571428571428571,
+      "correct_words": 230,
+      "false_positives_per_1000_correct_words": 13.043478260869565
+    },
+    "dialogue": {
+      "tp": 10,
+      "fp": 1,
+      "fn": 0,
+      "precision": 0.9090909090909091,
+      "recall": 1.0,
+      "correct_words": 63,
+      "false_positives_per_1000_correct_words": 15.873015873015873
+    }
+  }
+}

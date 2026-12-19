@@ -79,6 +79,10 @@ class Sidebar(QWidget):
                 panel = QWidget()
                 controls = QVBoxLayout(panel)
                 self.spelling_options = {}
+                self.spelling_rule = QCheckBox("Dictionary spelling")
+                self.spelling_rule.setChecked(settings.boolean("rules/spelling.dictionary", True))
+                self.spelling_rule.toggled.connect(lambda value: self._comma_option(settings, "rules/spelling.dictionary", value))
+                controls.addWidget(self.spelling_rule)
                 for name, label, default in [('ordinary', 'Check ordinary words', True),
                         ('capitalized', 'Check capitalized words', True),
                         ('numbers', 'Check words containing\nnumbers', False),

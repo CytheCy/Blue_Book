@@ -780,18 +780,17 @@
       "identifier": "punctuation.spacing",
       "category": "punctuation",
       "group": "Other punctuation",
-      "name": "Extra spaces after punctuation",
-      "explanation": "A single following space is the reference’s computer typography convention. Manuscript house styles can differ.",
+      "name": "Extra spaces in prose",
+      "explanation": "A single space normally separates words in continuous prose. Keep deliberate layout spacing.",
       "conditions": [
-        "Two or more ASCII spaces after ordinary punctuation; optional. Never normalizes whole text.",
-        "Rule and category independently enabled; permitted prose context."
+        "Two ASCII spaces between words in prose. Extra spaces after punctuation require optional checks."
       ],
       "exceptions": [
         "Active unfinished text; Markdown/code/URLs; ambiguous semantics; see rule reference.",
         "Accepted example: She waits. He sleeps."
       ],
       "classification": "stylistic",
-      "default_enabled": false,
+      "default_enabled": true,
       "default_severity": "suggestion",
       "confidence_requirements": "Exact lexical pattern or checked parser structure; no calibrated probability.",
       "source_title": "The Blue Book of Grammar and Punctuation — Spacing With Punctuation",
@@ -970,6 +969,37 @@
       "source_verified": "2026-12-06",
       "implementation_status": "deferred",
       "limitations": "Single em dashes can legitimately interrupt or introduce supplementary text."
+    },
+    {
+      "identifier": "punctuation.hyphen_compound",
+      "category": "punctuation",
+      "group": "Hyphens",
+      "name": "Compound modifier",
+      "explanation": "Link the number and body-part adjective before the noun they describe.",
+      "conditions": [
+        "Number plus legged, winged or eyed before noun"
+      ],
+      "exceptions": [
+        "Predicates and existing hyphens"
+      ],
+      "classification": "mandatory",
+      "default_enabled": true,
+      "default_severity": "warning",
+      "confidence_requirements": "Exact lexical pattern or checked parser structure; no calibrated probability.",
+      "source_title": "The Blue Book of Grammar and Punctuation — Hyphens",
+      "source_url": "https://www.grammarbook.com/punctuation/hyphens.asp",
+      "source_section": "Rule 1a",
+      "source_verified": "2026-12-13",
+      "implementation_status": "partial",
+      "limitations": [
+        "Limited to corroborated local patterns."
+      ],
+      "positive_examples": [
+        "A four legged drone."
+      ],
+      "negative_examples": [
+        "A four-legged drone."
+      ]
     }
   ]
 }

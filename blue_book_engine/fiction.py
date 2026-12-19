@@ -13,7 +13,7 @@ from .parser import SpacyParser
 FILTER = ('see','sees','saw','seen','hear','hears','heard','feel','feels','felt','notice','notices','noticed','watch','watches','watched','smell','smells','smelled','taste','tastes','tasted','think','thinks','thought','know','knows','knew','realize','realizes','realized','wonder','wonders','wondered','observe','observes','observed','recognize','recognizes','recognized','remember','remembers','remembered','believe','believes','believed','understand','understands','understood','sense','senses','sensed','become aware','becomes aware','became aware','find oneself','finds herself','found himself','seem','seems','seemed','appear','appears','appeared')
 WEASEL=tuple('somewhat|rather|fairly|quite|apparently|supposedly|possibly|perhaps|probably|generally|usually|seemingly|to some extent|in a way|more or less|kind of|sort of|it seems|it appears|some people say|many believe'.split('|'))
 FILLER=tuple('just really very actually basically simply literally totally absolutely completely quite rather somehow suddenly almost pretty'.split())
-REDUNDANCY=tuple('return back|repeat again|past history|advance planning|end result|final outcome|unexpected surprise|completely unanimous|join together|close proximity|each and every|free gift|actual fact|basic fundamentals'.split('|'))
+REDUNDANCY=tuple('small little|return back|repeat again|past history|advance planning|end result|final outcome|unexpected surprise|completely unanimous|join together|close proximity|each and every|free gift|actual fact|basic fundamentals'.split('|'))
 WEAK=tuple('begins to|began to|begin to|starts to|started to|proceeds to|attempts to|tries to|manages to|is able to|makes an effort to|takes a look at|gives a nod|makes a decision|has a conversation'.split('|'))
 CONTRACTIONS=dict(x.split('|') for x in ("are not|aren't","is not|isn't","do not|don't","does not|doesn't","did not|didn't","cannot|can't","will not|won't","would not|wouldn't","could not|couldn't","should not|shouldn't","I am|I'm","you are|you're","they are|they're","we have|we've"))
 STOP=set('the a an and or but of to in on at by for from with as is was are were be been has have had do does did it its he she they we you i his her their this that these those not then there here'.split())
@@ -62,10 +62,11 @@ class FictionAnalyzer:
             punct,subject,verb=m[1],m[2],m[3]
             if regions.at(m.start()).kind not in ('dialogue','quoted','nested'): continue
             speech=bool(re.fullmatch(SPEECH,verb))
-            pronoun=subject.lower() in ('he','she','they','we','you')
+            pronoun=subject.lower() in ('he','she','they','we','you','it')
             if speech:
                 remainder=text[m.end(3):]
                 # A literal call/answer or a new reported statement need not attribute this quotation.
+                if subject.lower()=='it' and re.match(r'\s+(?:on|in|that|to)\b',remainder,re.I): continue
                 if re.match(r'\s+(?:a|an|the|nothing|everything)\b',remainder,re.I): continue
                 if re.fullmatch(r'(?:calls?|called|answers?|answered|asks?|asked)',verb,re.I) and re.match(r'\s+(?:for|[A-Z][a-z]+\b)',remainder): continue
                 if punct=='.' and text[max(0,m.start()-2):m.start()] not in ('..','…'):
@@ -84,7 +85,7 @@ class FictionAnalyzer:
                 emit('dialogue.beat_punctuation',*m.span(1),'This physical action is independent.',edits=edits)
             elif punct in '.?!' and pronoun and subject[0].islower(): emit('dialogue.beat_capitalization',*m.span(2),replacement=subject.capitalize())
         for m in re.finditer(r'\b('+SUBJECT+r')\s+('+SPEECH+r')\s*,\s*[“"]([A-Za-z])',text):
-            interrupted = bool(re.search(r'[,][”"]\s*$',text[:m.start()]))
+            interrupted = bool(re.search(r'[,.][”"]\s*$',text[:m.start()]))
             if m[3].islower() and not interrupted: emit('dialogue.opening',*m.span(3),'An explicit speech attribution introduces a new quotation.',replacement=m[3].upper())
             emit('dialogue.tags_before',m.start(1),m.end(2))
         for m in re.finditer(r'[,][”"]\s+'+SUBJECT+r'\s+'+SPEECH+r'\s*,\s*[“"](He|She|They|We|You)\b',text):
@@ -127,7 +128,7 @@ class FictionAnalyzer:
         if 'style.duplicate' in enabled:
             for a,b in zip(ts,ts[1:]):
                 if key(a.text)==key(b.text) and key(a.text) not in ('had','that') and text[a.end:b.start].isspace():
-                    emit('style.duplicate',b.start,b.end,'Review for accidental duplication.',edits=(TextEdit(a.end,b.end,text[a.end:b.end],''),))
+                    emit('style.duplicate',b.start,b.end,'Review for accidental duplication.',edits=(TextEdit(a.end,b.end,text[a.end:b.end],''),) if key(a.text) not in ('very','really','never','no','not','so','far','more','much','less','little','too') else None)
         if 'style.repetition' in enabled:
             groups=defaultdict(list)
             for i,t in enumerate(ts):
@@ -169,6 +170,7 @@ class FictionAnalyzer:
                 if cancelled(): return []
                 if 'style.passive' in enabled and t.dep=='auxpass' and 0<=t.head<len(pts):
                     h=pts[t.head]
+                    if h.text.lower() in ('suppose','supposed') and re.match(r'\s+to\b',text[h.end:]): continue
                     # State readings remain ambiguous without an agent or eventive participle.
                     if h.text.lower() in ('closed','opened','broken','tired','worried','excited') and not re.search(r'\bby\b',text[h.end:]): continue
                     emit('style.passive',t.start,h.end,'The parser identifies a passive auxiliary and participle. No agent is invented.')
@@ -217,7 +219,7 @@ class FictionAnalyzer:
                     if (completed or b<len(text)) and reasons: emit('style.length',a,b,'; '.join(reasons)+'. Parser estimates; this is an observation, not a grammatical error.')
                 if 'style.fragment' in enabled:
                     imperative=any(t.dep=='ROOT' and t.tag=='VB' and t.pos=='VERB' and not any(x.head==lo+i and x.tag=='TO' for x in sent) for i,t in enumerate(sent))
-                    if completed and not spoken and not imperative and any(t.pos=='ADP' for t in sent) and not any(t.dep=='ROOT' and t.tag=='NNS' for t in sent) and text[b-1:b] in '.!?' and not any(t.tag in ('VBD','VBP','VBZ','MD') and t.dep not in ('advcl','relcl') for t in sent): emit('style.fragment',a,b,'No finite main clause was found. Review manually.')
+                    if completed and not spoken and not imperative and (any(t.pos=='ADP' for t in sent) or [t.tag for t in sent]==['JJ','NN','.']) and not re.match(r'Its (?:covered|carrying|holding)\b',text[a:b]) and not any(t.dep=='ROOT' and t.tag=='NNS' for t in sent) and text[b-1:b] in '.!?' and not any(t.tag in ('VBD','VBP','VBZ','MD') and t.dep not in ('advcl','relcl') for t in sent): emit('style.fragment',a,b,'No finite main clause was found. Review manually.')
         if custom:
             for r,a,b in self._matcher.matches(text):
                 if cancelled(): return []

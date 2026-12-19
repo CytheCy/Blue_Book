@@ -6,6 +6,7 @@ from blue_book_engine.punctuation import PunctuationAnalyzer
 from blue_book_engine.catalog import PUNCTUATION_RULES, PUNCTUATION_METADATA
 
 CASES=[
+('hyphen_compound','A four legged drone.','A four-legged drone.'),
 ('missing_period','The guard opens the heavy door','The guard opens the heavy door.'),
 ('period_abbreviation','He called Dr.. Vale.','Dr. Vale weighs 3.5 kilograms.'),
 ('question_period','Who called?.','Who called?'),
@@ -52,7 +53,7 @@ def test_each_rule(analyzer,key,bad,good):
  assert not analyzer.check(fixed,c,completed=True),(key,fixed)
  assert not analyzer.check(good,c,completed=True)
  meta=PUNCTUATION_METADATA[f.rule_id]
- assert meta['source_verified']=='2026-12-06' and meta['source_section'] and meta['source_url'].startswith('https://www.grammarbook.com/punctuation/')
+ assert meta['source_verified']==('2026-12-13' if key=='hyphen_compound' else '2026-12-06') and meta['source_section'] and meta['source_url'].startswith('https://www.grammarbook.com/punctuation/')
  assert not analyzer.check(bad,replace(c,enabled_categories=frozenset()),completed=True)
  assert not analyzer.check(bad,replace(c,rule_overrides={f.rule_id:False}),completed=True)
 

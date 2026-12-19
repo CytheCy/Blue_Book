@@ -1,0 +1,19 @@
+{
+  "edit_to_visible_ms": {
+    "spelling": 290.6979509989469,
+    "grammar": 400.4065709996212,
+    "style": 415.41704399969603
+  },
+  "obsolete_style_yielded": true,
+  "rss_before_cycles_mib": 98.546875,
+  "six_profile_cycles_rss_mib": [
+    101.6640625,
+    101.6796875,
+    102.08984375,
+    102.14453125,
+    102.14453125,
+    102.1796875
+  ],
+  "close_while_busy": true,
+  "close_ms": 341.3763200005633
+}

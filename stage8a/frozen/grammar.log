@@ -1,0 +1,124 @@
+{
+  "version": 1,
+  "sha256": "fcb8fbd8ee0523a8cc72faf97f9c30eacba3a156d93ee477dba329c7542ba9c5",
+  "methodology": "Original agent-authored synthetic templates and explicit error mutations; programmatically assembled and template-checked. No independent human review. Strong template correlation; not a general real-world accuracy estimate.",
+  "uncertainty": "Wilson intervals assume independent observations, which these correlated templates do not satisfy; intervals are descriptive only and too optimistic for natural prose.",
+  "all": {
+    "tp": 448,
+    "fp": 5,
+    "fn": 36,
+    "precision": 0.9889624724061811,
+    "recall": 0.9256198347107438,
+    "precision_wilson_95": [
+      0.9744249955093871,
+      0.9952765378010646
+    ],
+    "correct_words": 11425,
+    "false_positives_per_1000_correct_words": 0.437636761487965,
+    "samples": 1134
+  },
+  "by_classification": {
+    "definite": {
+      "tp": 398,
+      "fp": 0,
+      "fn": 31,
+      "precision": 1.0,
+      "recall": 0.9277389277389277,
+      "precision_wilson_95": [
+        0.9904400141747397,
+        1.0000000000000002
+      ],
+      "correct_words": 11425,
+      "false_positives_per_1000_correct_words": 0.0,
+      "samples": 1134
+    },
+    "probable": {
+      "tp": 0,
+      "fp": 5,
+      "fn": 5,
+      "precision": 0.0,
+      "recall": 0.0,
+      "precision_wilson_95": [
+        -2.7755575615628914e-17,
+        0.43449149475208104
+      ],
+      "correct_words": 11425,
+      "false_positives_per_1000_correct_words": 0.437636761487965,
+      "samples": 1134
+    },
+    "optional": {
+      "tp": 50,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "precision_wilson_95": [
+        0.9286499658256813,
+        1.0
+      ],
+      "correct_words": 11425,
+      "false_positives_per_1000_correct_words": 0.0,
+      "samples": 1134
+    }
+  },
+  "by_mode": {
+    "narration": {
+      "tp": 448,
+      "fp": 0,
+      "fn": 31,
+      "precision": 1.0,
+      "recall": 0.9352818371607515,
+      "precision_wilson_95": [
+        0.9914979054606747,
+        1.0
+      ],
+      "correct_words": 9105,
+      "false_positives_per_1000_correct_words": 0.0,
+      "samples": 1004
+    },
+    "dialogue": {
+      "tp": 0,
+      "fp": 5,
+      "fn": 5,
+      "precision": 0.0,
+      "recall": 0.0,
+      "precision_wilson_95": [
+        -2.7755575615628914e-17,
+        0.43449149475208104
+      ],
+      "correct_words": 2320,
+      "false_positives_per_1000_correct_words": 2.1551724137931036,
+      "samples": 130
+    }
+  },
+  "by_tense": {
+    "present": {
+      "tp": 264,
+      "fp": 5,
+      "fn": 28,
+      "precision": 0.9814126394052045,
+      "recall": 0.9041095890410958,
+      "precision_wilson_95": [
+        0.9572335082927154,
+        0.9920352249209882
+      ],
+      "correct_words": 5905,
+      "false_positives_per_1000_correct_words": 0.8467400508044031,
+      "samples": 642
+    },
+    "past": {
+      "tp": 184,
+      "fp": 0,
+      "fn": 8,
+      "precision": 1.0,
+      "recall": 0.9583333333333334,
+      "precision_wilson_95": [
+        0.9795487261607652,
+        1.0
+      ],
+      "correct_words": 5520,
+      "false_positives_per_1000_correct_words": 0.0,
+      "samples": 492
+    }
+  }
+}

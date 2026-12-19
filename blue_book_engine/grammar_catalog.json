@@ -703,6 +703,156 @@
         "Restricted pattern coverage; no semantic or cross-sentence resolution.",
         "See grammar-source-inventory.md for deferred source coverage."
       ]
+    },
+    {
+      "identifier": "grammar.passed",
+      "category": "grammar",
+      "group": "Confusing words",
+      "name": "Passed or past",
+      "explanation": "Past gives direction after a motion verb. Passed is itself a verb.",
+      "conditions": [
+        "Finite walk, run or drive followed by passed and a determiner"
+      ],
+      "exceptions": [
+        "Separate events and passive readings"
+      ],
+      "obligation": "conditional",
+      "default_enabled": true,
+      "default_severity": "warning",
+      "confidence_requirements": "Corroborated lexical and syntactic evidence; qualitative confidence is not a probability.",
+      "source_title": "The Blue Book of Grammar and Punctuation \u2014 Confusing words",
+      "source_url": "https://www.grammarbook.com/homonyms/passed-past.asp",
+      "source_section": "Passed or past",
+      "source_verified": "2026-12-13",
+      "implementation_status": "partial",
+      "limitations": [
+        "Limited to corroborated local patterns."
+      ]
+    },
+    {
+      "identifier": "grammar.supposed",
+      "category": "grammar",
+      "group": "Confusing words",
+      "name": "Supposed to",
+      "explanation": "Use the participle supposed after a form of be to describe an expectation.",
+      "conditions": [
+        "Be plus suppose to and infinitive"
+      ],
+      "exceptions": [
+        "Active suppose"
+      ],
+      "obligation": "conditional",
+      "default_enabled": true,
+      "default_severity": "warning",
+      "confidence_requirements": "Corroborated lexical and syntactic evidence; qualitative confidence is not a probability.",
+      "source_title": "The Blue Book of Grammar and Punctuation \u2014 Confusing words",
+      "source_url": "https://www.grammarbook.com/homonyms/suppose-to.asp",
+      "source_section": "Supposed to",
+      "source_verified": "2026-12-13",
+      "implementation_status": "partial",
+      "limitations": [
+        "Limited to corroborated local patterns."
+      ]
+    },
+    {
+      "identifier": "grammar.lose",
+      "category": "grammar",
+      "group": "Confusing words",
+      "name": "Loose or lose",
+      "explanation": "Lose means cease to have. Loose can mean release.",
+      "conditions": [
+        "Modal plus loose and an idiom of loss"
+      ],
+      "exceptions": [
+        "Literal release"
+      ],
+      "obligation": "conditional",
+      "default_enabled": true,
+      "default_severity": "warning",
+      "confidence_requirements": "Corroborated lexical and syntactic evidence; qualitative confidence is not a probability.",
+      "source_title": "The Blue Book of Grammar and Punctuation \u2014 Confusing words",
+      "source_url": "https://www.grammarbook.com/homonyms/loose-lose.asp",
+      "source_section": "Loose or lose",
+      "source_verified": "2026-12-13",
+      "implementation_status": "partial",
+      "limitations": [
+        "Limited to corroborated local patterns."
+      ]
+    },
+    {
+      "identifier": "grammar.affect",
+      "category": "grammar",
+      "group": "Confusing words",
+      "name": "Affect or effect",
+      "explanation": "Affect usually means influence. Effect as a verb means bring about.",
+      "conditions": [
+        "Modal effect followed by an existing concrete system"
+      ],
+      "exceptions": [
+        "Creating a result or change"
+      ],
+      "obligation": "conditional",
+      "default_enabled": true,
+      "default_severity": "warning",
+      "confidence_requirements": "Corroborated lexical and syntactic evidence; qualitative confidence is not a probability.",
+      "source_title": "The Blue Book of Grammar and Punctuation \u2014 Confusing words",
+      "source_url": "https://www.grammarbook.com/homonyms/affect-effect.asp",
+      "source_section": "Affect or effect",
+      "source_verified": "2026-12-13",
+      "implementation_status": "partial",
+      "limitations": [
+        "Limited to corroborated local patterns."
+      ]
+    },
+    {
+      "identifier": "grammar.whose",
+      "category": "grammar",
+      "group": "Confusing words",
+      "name": "Whose or who\u2019s",
+      "explanation": "Use who\u2019s for who is and whose for possession.",
+      "conditions": [
+        "Question with progressive and object or possessive inversion"
+      ],
+      "exceptions": [
+        "Indirect questions and gerunds"
+      ],
+      "obligation": "conditional",
+      "default_enabled": true,
+      "default_severity": "warning",
+      "confidence_requirements": "Corroborated lexical and syntactic evidence; qualitative confidence is not a probability.",
+      "source_title": "The Blue Book of Grammar and Punctuation \u2014 Confusing words",
+      "source_url": "https://www.grammarbook.com/homonyms/whos-whose.asp",
+      "source_section": "Whose or who\u2019s",
+      "source_verified": "2026-12-13",
+      "implementation_status": "partial",
+      "limitations": [
+        "Limited to corroborated local patterns."
+      ]
+    },
+    {
+      "identifier": "grammar.were",
+      "category": "grammar",
+      "group": "Apostrophes",
+      "name": "Were or we\u2019re",
+      "explanation": "We\u2019re supplies a subject and the present auxiliary we are.",
+      "conditions": [
+        "Standalone progressive statement without subject"
+      ],
+      "exceptions": [
+        "Inverted questions and intentional voice"
+      ],
+      "obligation": "conditional",
+      "default_enabled": true,
+      "default_severity": "warning",
+      "confidence_requirements": "Corroborated lexical and syntactic evidence; qualitative confidence is not a probability.",
+      "source_title": "The Blue Book of Grammar and Punctuation \u2014 Apostrophes",
+      "source_url": "https://www.grammarbook.com/punctuation/apostro.asp",
+      "source_section": "Contractions",
+      "source_verified": "2026-12-13",
+      "implementation_status": "partial",
+      "limitations": [
+        "Limited to corroborated local patterns."
+      ]
     }
   ]
 }

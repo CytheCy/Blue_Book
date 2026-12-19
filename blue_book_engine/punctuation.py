@@ -72,9 +72,9 @@ class PunctuationAnalyzer:
           ('pronoun_possessive',r'\b(?:your|her|our|their)[’\x27]s\b',lambda m:(m.start(),m.end(),m[0].replace('’','').replace("'",''))),
           ('hyphen_adverb',r'\b(?:highly|deeply|newly|finely|extremely|very)-(?=[a-z])',lambda m:(m.end()-1,m.end(),' ')),
           ('hyphen_number',r'\b(?:twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety) (?:one|two|three|four|five|six|seven|eight|nine)\b(?!-)',lambda m:(m.start(),m.end(),m[0].replace(' ','-'))),
-          ('spacing',r'[.!?;:,]( {2,})(?=\S)',lambda m:(m.start(1),m.end(1),' ')),
+
           ('range_dash',r'\b\d{4}(-)\d{4}\b',lambda m:(m.start(1),m.end(1),'–')),
-          ('ellipsis_count',r'(?<!\.)\.{2}(?!\.)|(?<!\.)\.{5,}(?!\.)',lambda m:(m.start(),m.end(),'...')),
+          ('ellipsis_count',r'(?<!\.)\.{2}(?!\.)|(?<!\.)\.{4}(?=\?)|(?<!\.)\.{5,}(?!\.)',lambda m:(m.start(),m.end(),'...')),
         ]
         for key,pattern,span in patterns:
             if key in enabled:
@@ -88,11 +88,24 @@ class PunctuationAnalyzer:
                     if not any(y==m.start()+1 and (x==0 or not text[x-1].isalnum()) for x,y in quotes): continue
                     if m.start() and text[m.start()-1] in '.!?…—': continue
                     emit(key,m.start(),m.end(),mark+m[1],'This closing double quotation follows quoted material.')
+        if 'spacing' in enabled and '  ' in text:
+            for m in re.finditer(r'(?<=[.!?;:,]) {2,}(?=\S)',text):
+                emit('spacing',*m.span(),' ','This is a typography preference after punctuation.',True)
+            if '|' not in text and '\t' not in text:
+                for m in re.finditer(r'(?<=[a-zA-Z])  (?=[a-zA-Z])',text):
+                    emit('spacing',*m.span(),' ','Two spaces occur between words. Remove one if unintended.')
+        if 'hyphen_compound' in enabled:
+            for m in re.finditer(r'\b'+NUM+r'( )(?:legged|eyed|winged)\s+(?!(?:and|or|but|are|is|was|were)\b)[a-z]+\b',text,re.I):
+                emit('hyphen_compound',*m.span(1),'-',f'In “{m[0]}” the two modifiers work together.')
+        if 'its_contraction' in enabled:
+            for m in re.finditer(r'(?:^|[.!?]\s+|[“"\n])(Its)\s+(?:covered (?:with|in|by)|carrying (?:a|an|the)|holding (?:a|an|the))\b',text):
+                if not re.search(r'\b(?:is|was|has|will|would|could|might|seems|makes)\b',re.split(r'[.!?\n]',text[m.end():],1)[0]):
+                    emit('its_contraction',*m.span(1),'It’s' if '’' in text and "'" not in text else "It's",'The opening describes a state or ongoing action. Read it as “it is.”')
         if 'its_possessive' in enabled:
-            for m in re.finditer(r'\b[Ii]t[’\x27]s(?=\s+(?:own|battery|batteries|wings|tail|surface|engine)\b)',text):
-                # Require a preceding transitive verb, excluding "It's own..." and "it is own...".
-                if re.search(r'\b(?:lost|raised|spread|lowered|opened|closed|damaged|lifted)\s+$',text[:m.start()],re.I):
-                    emit('its_possessive',m.start(),m.end(),m[0].replace('’','').replace("'",''),'The preceding verb takes a possessed object here.')
+            for m in re.finditer(r"\bit['’]s(?=\s+(?:(?:mechanical|metal|left|right|outer|inner|broken)\s+)?(?:own|battery|batteries|wings|tail|surface|engine|edge|fingers|arms|legs|head|eyes|doors|wheels)\b)",text):
+                if (re.search(r'\b(?:lost|raised|spread|lowered|opened|closed|damaged|lifted|folds?|folded|along|across|beneath|under|against|around|near|on|from|with)\s+$',text[:m.start()],re.I)
+                        or re.match(r'\s+(?:\w+\s+)?(?:fingers|wings|eyes|arms|legs|doors|wheels)\s+(?:opens?|closes?|moves?|folds?|turns?|are|were)\b',text[m.end():])):
+                    emit('its_possessive',*m.span(),'its','The following noun identifies a part belonging to something. Remove the apostrophe.')
         if 'hyphen_age' in enabled:
             for m in re.finditer(r'\b('+NUM+r')[ -]year[ -]old(?=\s+(?:child|boy|girl|robot|machine|ship)\b)',text,re.I):
                 replacement=re.sub('[ -]','-',m[0])

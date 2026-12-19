@@ -1,11 +1,11 @@
 """Shared conservative morphology and dependency views, independent of Qt/spaCy."""
 # Explicit vocabulary is evidence, never a claim about unfamiliar fictional words.
-NOUNS = dict(pair.split(':') for pair in 'machine:machines robot:robots container:containers battery:batteries door:doors window:windows engine:engines lantern:lanterns key:keys guard:guards sailor:sailors book:books signal:signals lamp:lamps child:children person:people box:boxes'.split())
+NOUNS = dict(pair.split(':') for pair in 'machine:machines robot:robots container:containers battery:batteries door:doors window:windows engine:engines lantern:lanterns key:keys guard:guards sailor:sailors book:books signal:signals lamp:lamps child:children person:people box:boxes light:lights finger:fingers printer:printers mechanic:mechanics courier:couriers connection:connections collection:collections'.split())
 NUMBER = {**{s:1 for s in NOUNS}, **{p:2 for p in NOUNS.values()},
           'i':1,'he':1,'she':1,'it':1,'we':2,'they':2,'you':2,
           **{x:1 for x in ('everyone','everybody','someone','somebody','anyone','anybody','nobody','each','either','neither')}}
 # base, present third person, past, perfect participle, progressive
-FORMS = [x.split('/') for x in ('go/goes/went/gone/going see/sees/saw/seen/seeing run/runs/ran/run/running swim/swims/swam/swum/swimming write/writes/wrote/written/writing take/takes/took/taken/taking eat/eats/ate/eaten/eating speak/speaks/spoke/spoken/speaking break/breaks/broke/broken/breaking walk/walks/walked/walked/walking move/moves/moved/moved/moving open/opens/opened/opened/opening repair/repairs/repaired/repaired/repairing enter/enters/entered/entered/entering wait/waits/waited/waited/waiting work/works/worked/worked/working have/has/had/had/having do/does/did/done/doing be/is/was/been/being').split()]
+FORMS = [x.split('/') for x in ('flicker/flickers/flickered/flickered/flickering stand/stands/stood/stood/standing close/closes/closed/closed/closing appear/appears/appeared/appeared/appearing know/knows/knew/known/knowing go/goes/went/gone/going see/sees/saw/seen/seeing run/runs/ran/run/running swim/swims/swam/swum/swimming write/writes/wrote/written/writing take/takes/took/taken/taking eat/eats/ate/eaten/eating speak/speaks/spoke/spoken/speaking break/breaks/broke/broken/breaking walk/walks/walked/walked/walking move/moves/moved/moved/moving open/opens/opened/opened/opening repair/repairs/repaired/repaired/repairing enter/enters/entered/entered/entering wait/waits/waited/waited/waiting work/works/worked/worked/working have/has/had/had/having do/does/did/done/doing be/is/was/been/being').split()]
 MORPH = {form:row for row in FORMS for form in row}
 
 class GrammarView:

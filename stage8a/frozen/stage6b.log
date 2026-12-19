@@ -1,0 +1,32 @@
+{
+  "deterministic_style_patterns": {
+    "samples": 4,
+    "words": 27,
+    "tp": 3,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "fp_per_1000_words": 0.0
+  },
+  "original_dialogue_conventions": {
+    "samples": 18,
+    "words": 160,
+    "tp": 4,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "fp_per_1000_words": 0.0
+  },
+  "published_dialogue_negative": {
+    "samples": 60,
+    "words": 5068,
+    "tp": 0,
+    "fp": 0,
+    "fn": 0,
+    "precision": null,
+    "recall": null,
+    "fp_per_1000_words": 0.0
+  }
+}

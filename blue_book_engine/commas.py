@@ -7,9 +7,10 @@ from .catalog import COMMA_RULES, COMMA_METADATA
 from .parser import SpacyParser
 
 SPEECH = r"(?:said|says|asked|asks|whispered|whispers|replied|replies|shouted|shouts|murmured|murmurs)"
+ITEMS = frozenset("batteries tools wires cables lamps bolts screws nails nuts washers keys maps books pens pencils knives ropes coins apples oranges pears bottles cups plates forks spoons blankets towels boxes bags".split())
 PERSON = r"(?:he|she|they|I|we|[A-Z][a-z]+)"
 MONTH = r"(?:January|February|March|April|May|June|July|August|September|October|November|December)"
-PARSED = {"compound", "splice", "intro_clause", "intro_phrase", "serial", "supplement", "address", "subject", "verb_object", "preposition_object", "modifier"}
+PARSED = {"appositive", "series", "predicate", "compound", "splice", "intro_clause", "intro_phrase", "serial", "supplement", "address", "subject", "verb_object", "preposition_object", "modifier"}
 RULE_MAP = {r.identifier: r for r in COMMA_RULES}
 
 def quoted_ranges(text, continuation=False):
@@ -52,9 +53,10 @@ class CommaAnalyzer:
             if classification == "optional" and not config.show_optional: return
             if classification == "low" and config.suppress_low_confidence: return
             rid = "commas."+key
+            if any(f.rule_id==rid and f.start==start for f in result): return
             rule, meta = RULE_MAP[rid], COMMA_METADATA[rid]
             label = ("add date commas" if edits and len(edits)>1 else
-                     "insert comma" if start==end else "remove comma" if not replacement else
+                     "insert question mark" if replacement=="?" and start==end else "insert comma" if start==end else "remove comma" if not replacement else
                      "replace punctuation with "+replacement)
             corrections = (Correction("Apply: "+label, tuple(edits) if edits else
                 (TextEdit(start,end,text[start:end],replacement),)),)
@@ -80,6 +82,14 @@ class CommaAnalyzer:
                 revision=revision, classification=classification, corrections=corrections,
                 display_start=ds,display_end=de))
         # Lexical rules do not need the parser.
+        if "intro_clause" in enabled:
+            for m in re.finditer(r'(?:^|[“"\n]|[.!?]\s+)If\s+(?:we|you|they|he|she|I|it)\s+(?:had|(?:would|could) (?:of|have))\s+\w+\s+(?:the|a|an|my|your|our)\s+(\w+)\s+(?:we|you|they|he|she|I|it)\s+(?:could|would|might)\b',text):
+                at=m.end(1)
+                emit("intro_clause",at,at,",",f"The condition beginning with If ends at “{m[1]}”. Separate it from the result.")
+        if "address" in enabled:
+            for m in re.finditer(r'(?:^|[.!?]\s+|[“"\n])([A-Z][a-z]{2,})\s+(?:come|go)\s+(?:look|see|help|get|find|check|take)\b',text):
+                if m[1].lower() not in ('they','you','please','never','always','then','now','just','often','sometimes','people','men','women','children','boys','girls','dogs','cats','robots','everyone','all','both') and not m[1].endswith('s'):
+                    emit("address",m.end(1),m.end(1),",",f"Separate “{m[1]}” from the command if this names the listener.")
         if "response" in enabled:
             for m in re.finditer(r'(?:^|[.!?]\s+|[“"])\s*(Yes|No|Oh|Hey|Well)\s+(?=(?:I|we|you|he|she|they|it)\b)',text,re.I):
                 a,b=m.span(1)
@@ -91,9 +101,16 @@ class CommaAnalyzer:
             for m in re.finditer(r'([“"])([^“”"\n]+)([”"])\s+('+PERSON+r')\s+('+SPEECH+r')\b',text):
                 if (m[1],m[3]) not in [('“','”'),('"','"')]: continue
                 body=m[2]
+                if re.match(r'\s+(?:a|an|the|for|nothing|everything|that)\b',text[m.end():],re.I): continue
                 if any(c in body for c in '“”"') or body[-1:] in ",?!:;—–…": continue
                 if body.endswith("..."): continue
                 at=m.end(2)
+                if m[5] in ('asks','asked') and re.match(r'(?:Have|Has|Had|Will|Would|Did|Do|Does|Are|Is|Can|Could|Should|Were)\s+(?:you|we|they|she|he|it|I)\b',body):
+                    emit("tag_before",at-1 if body.endswith(".") else at,at,"?",
+                         f"The inverted question before ‘{m[4]} {m[5]}’ takes a question mark.")
+                    continue
+                if body.endswith(".") and m[4].lower() in ("it","he","she","they","we") and m[4][0].isupper():
+                    continue
                 emit("tag_before",at-1 if body.endswith(".") else at,at,",",
                      f"‘{m[4]} {m[5]}’ attributes the preceding quotation.", "definite")
         if "tag_after" in enabled:
@@ -140,15 +157,85 @@ class CommaAnalyzer:
                 if cancelled(): break
                 sent=ts[lo:hi]
                 if any(t.text in ('—','…','...') for t in sent): continue
+                # Local clause evidence survives a bad attachment elsewhere in the paragraph.
+                def explicit_subject(j):
+                    subjects=subject(j)
+                    if subjects:
+                        return all(ts[k].tag not in ('WP','WDT','WP$') for k in subjects)
+                    # Some name + verb pairs are attached as nominal compounds.
+                    return (j>lo and ts[j].tag=='VBZ' and ts[j-1].tag=='NNP'
+                            and ts[j-1].head==j and ts[j-1].dep=='compound')
+
+                if "splice" in needed and not any(a<=ts[lo].start<b for a,b in quotes) and sum(t.text==',' for t in sent)==1 and not any(
+                        t.pos=='SCONJ' or t.text in (';',':','“','”','"') or t.dep in ('relcl','mark') for t in sent):
+                    comma=next(j for j in range(lo,hi) if ts[j].text==',')
+                    def statement(start,stop):
+                        return any(ts[j].dep in ('ROOT','ccomp','conj') and finite(j)
+                                   and explicit_subject(j) and all(start<=k<j for k in subject(j))
+                                   for j in range(start,stop))
+                    inverted=(ts[lo].text.lower() in ("behind","beside","along","beneath","under","near","beyond","against")
+                              and any(ts[j].text.lower() in ("stands","stand","lies","lie","sits","sit","hangs","hang")
+                                      and ts[j+1].tag=="CD" for j in range(lo,comma-1))
+                              and ts[comma-1].tag in ("NNS","NNPS"))
+                    if (lo<comma<hi-1 and ts[comma+1].pos not in ('CCONJ','SPACE')
+                            and ts[comma+1].text.lower() not in ('and','or','nor','yet','but','so','for','had','were','should')
+                            and ts[lo].tag not in ('VBG','VBN','WRB','WP')
+                            and (inverted or statement(lo,comma)) and statement(comma+1,hi)):
+                        emit("splice",ts[comma].start,ts[comma].end,";",
+                             "Each side has its own subject and verb. Use a semicolon unless the rhythm is deliberate.")
                 for i in range(lo,hi):
                     t=ts[i]
-                    if "compound" in needed and t.dep=="conj" and t.pos in ("VERB","AUX") and finite(i) and subject(i) and subject(t.head):
+                    # Separate plural objects before a quantified list item. Require
+                    # concrete inventory nouns to avoid guessing noun compounds.
+                    if ("series" in needed and i>=lo+1 and i+3<hi and t.tag=="NNS"
+                            and ts[i-1].text.lower() in ("find","finds","found","pack","packs","packed","carry","carries","carried","bring","brings","brought","contains","held")
+                            and ts[i+1].tag=="NNS" and ts[i+2].tag=="CD"
+                            and all(x.text.lower() in ITEMS for x in ts[i:i+2])
+                            and any(ts[j].tag=="NNS" and ts[j+1].text.lower() in ("and","or")
+                                    for j in range(i+3,min(i+6,hi-1)))):
+                        for item in ts[i:i+2]:
+                            emit("series",item.end,item.end,",",f"“{item.text}” appears to be a separate item before the numbered group. Separate items with commas.")
+                    if ("predicate" in needed and i>=lo+3 and t.dep=="conj" and t.tag in ("VBZ","VBD","VBP")
+                            and ts[i-1].text.lower()=="and" and ts[i-2].text=="," and not subject(i)
+                            and subject(t.head) and ts[t.head].tag==t.tag and 1<i-t.head<=7
+                            and hi-lo<=15 and ts[t.head].dep=="ROOT"
+                            and any(ts[k].dep=="dobj" for k in children[t.head])
+                            and any(ts[k].dep=="dobj" for k in children[i])
+                            and not any(x.text in (",",";","“","”",'"') for x in ts[t.head:i-2]+ts[i+1:hi])):
+                        emit("predicate",ts[i-2].start,ts[i-2].end,"",
+                             f"“{ts[t.head].text}” and “{t.text}” share a subject. Omit the comma unless it marks a pause.")
+                    if ("appositive" in needed and i==lo+2 and t.text=="," and ts[lo].tag=="DT"
+                            and ts[i-1].tag=="NN" and i+5<hi and ts[i+1].tag=="NNP"
+                            and ts[i+2].tag=="POS" and ts[i+3].text.lower() in ("only","sole","last","first")
+                            and ts[i+4].tag=="NN" and ts[i+5].tag in ("VBZ","VBD")):
+                        at=ts[i+4].end
+                        emit("appositive",at,at,",",f"Close the description of “{ts[i-1].text}” before “{ts[i+5].text}”.")
+                    if ("compound" in needed and t.dep=="conj" and finite(i) and explicit_subject(i)
+                            and ts[t.head].dep=="dobj" and subject(ts[t.head].head)
+                            and i-lo>=6 and ts[i-2].text.lower() in ("and","but")
+                            and ts[i-1].tag=="NNP" and ts[i-3].text!=","
+                            and ts[ts[t.head].head].dep=="ROOT" and ts[t.head].head<t.head<i-2):
+                        # The parser sometimes attaches a name-led clause to the previous object.
+                        at=ts[i-3].end
+                        emit("compound",at,at,",",f"“{ts[i-1].text}” supplies a separate subject for “{t.text}”.")
+                    if "compound" in needed and t.dep=="conj" and t.pos in ("VERB","AUX") and finite(i) and explicit_subject(i) and subject(t.head):
+                        # A semicolon or a reporting verb can make the first
+                        # finite predicate a complement of the sentence root.
+                        if ts[t.head].dep!="ROOT" and not (
+                                ts[t.head].dep=="ccomp" and finite(t.head)
+                                and any(ts[k].tag=="PRP" for k in subject(i))):
+                            continue
                         coords=[j for j in range(t.head+1,i) if ts[j].pos=="CCONJ" and ts[j].text.lower() in ("and","but","or","nor","yet","so")]
-                        if coords:
+                        if (coords and ts[coords[-1]].head==t.head
+                                and (not subject(i) or all(coords[-1]<k<i for k in subject(i)))):
                             j=coords[-1]; at=ts[j].start
+                            # “And that …” can introduce a second subordinate
+                            # complement. The pronoun alone cannot prove independence.
+                            if ts[j+1].text.lower() in ('that','whether','if') and ts[j+1].tag!='DT':
+                                continue
                             before=text[ts[lo].start:at].rstrip()
                             right=text[at:ts[hi-1].end]
-                            if before and before[-1] not in ',;:—' and len(before.split())>4 and len(right.split())>4:
+                            if before and before[-1] not in ',;:—' and len(before.split())>=4 and len(right.split())>=4:
                                 emit("compound",len(text[:at].rstrip()),len(text[:at].rstrip()),",",
                                     f"‘{before}’ and ‘{right}’ have separately parsed subjects and predicates.")
                     if "intro_clause" in needed and t.dep=="advcl" and t.head>i and subject(i):
@@ -157,13 +244,15 @@ class CommaAnalyzer:
                             end=max(nodes)
                             if ts[end].text==",": continue
                             main=subject(t.head)
-                            if main and end < min(main) and finite(t.head):
+                            # A following contracted relative can still belong to
+                            # the opener (“if it’s work you’re looking for”).
+                            if main and end < min(main) and finite(t.head) and ts[t.head].text.lower() not in ("'re","’re","'m","’m"):
                                 at=ts[end].end
                                 emit("intro_clause",at,at,",",f"The opening ‘{ts[lo].text}’ clause ends before the main subject.")
-                    if "intro_phrase" in needed and t.tag in ("VBG","VBN") and t.dep=="advcl" and min(subtree(i))==lo:
+                    if "intro_phrase" in needed and t.tag in ("VBG","VBN") and t.dep in ("advcl","csubj") and (i==lo or i==lo+1 and ts[lo].pos=="ADV") and min(subtree(i))==lo and t.head>i and finite(t.head):
                         nodes=subtree(i); end=max(nodes)
-                        if end-lo>=4 and ts[end].text!="," and subject(t.head) and end<min(subject(t.head)):
-                            emit("intro_phrase",ts[end].end,ts[end].end,",","A substantial participial opening precedes the main subject.","optional")
+                        if end-lo>=4 and ts[end].text!="," and subject(t.head) and end+1==min(subject(t.head)) and ts[end+1].tag in ("NNP","PRP"):
+                            emit("intro_phrase",ts[end].end,ts[end].end,",","A substantial participial opening precedes the main subject.")
                     if t.text == "," and lo < i < hi-1:
                         left, right = ts[i-1], ts[i+1]
                         if "subject" in needed and left.dep in ("nsubj", "nsubjpass"):
@@ -289,10 +378,12 @@ class CommaAnalyzer:
                             emit("serial",prev.end,prev.end,",","The configured convention requests a serial comma.","optional")
                         elif config.serial_comma=="omit" and prev.text==",":
                             emit("serial",prev.start,prev.end,"","Omission is an optional convention; retain this comma if grouping needs it.","optional")
-            if "splice" in needed:
+            if "splice" in needed and config.show_optional:
                 for m in re.finditer(",",text):
+                    if any(f.rule_id=="commas.splice" and f.start==m.start() for f in result): continue
                     a=text[:m.start()].strip(); b=text[m.end():].strip()
                     if any(c in a+b for c in ',;:“”"') or not a or not b: continue
+                    if re.match(r'(?:had|were|should|so|and|but|or|yet|for|nor)\b',b,re.I): continue
                     parts=[self.parser.parse(x) for x in (a,b)]
                     def independent(p):
                         roots=[i for i,t in enumerate(p.tokens) if t.dep=="ROOT" and t.pos in ("VERB","AUX")]

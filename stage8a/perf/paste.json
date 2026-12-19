@@ -1,0 +1,9 @@
+{
+  "custom_rules": 5000,
+  "quotations": 3000,
+  "paragraphs": 1000,
+  "paste_ms": 32.297755000399775,
+  "settled_ms": 1875.5998159995215,
+  "max_dirty": 1000,
+  "expected_findings": 1000
+}

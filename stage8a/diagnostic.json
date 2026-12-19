@@ -1,0 +1,178 @@
+{
+  "before": {
+    "General Fiction": {
+      "counts": {
+        "error": 8,
+        "probable": 2
+      },
+      "fp": [
+        [
+          "spelling.dictionary",
+          2482
+        ],
+        [
+          "commas.compound",
+          847
+        ]
+      ],
+      "edit_disagreements": [
+        [
+          "dialogue.tag_punctuation",
+          2643,
+          "this,” It sa"
+        ],
+        [
+          "commas.tag_before",
+          469,
+          "before,” J"
+        ]
+      ],
+      "raw": 14
+    },
+    "Strict Copy Editing": {
+      "counts": {
+        "error": 9,
+        "probable": 2
+      },
+      "fp": [
+        [
+          "spelling.dictionary",
+          2482
+        ],
+        [
+          "commas.compound",
+          847
+        ]
+      ],
+      "edit_disagreements": [
+        [
+          "dialogue.tag_punctuation",
+          2643,
+          "this,” It sa"
+        ],
+        [
+          "commas.tag_before",
+          469,
+          "before,” J"
+        ]
+      ],
+      "raw": 16
+    },
+    "Custom Author Profile": {
+      "counts": {
+        "error": 8,
+        "probable": 2
+      },
+      "fp": [
+        [
+          "spelling.dictionary",
+          2482
+        ],
+        [
+          "commas.compound",
+          847
+        ]
+      ],
+      "edit_disagreements": [
+        [
+          "dialogue.tag_punctuation",
+          2643,
+          "this,” It sa"
+        ],
+        [
+          "commas.tag_before",
+          469,
+          "before,” J"
+        ]
+      ],
+      "raw": 46
+    },
+    "All": {
+      "counts": {
+        "error": 9,
+        "probable": 3
+      },
+      "fp": [
+        [
+          "spelling.dictionary",
+          2482
+        ],
+        [
+          "commas.compound",
+          847
+        ]
+      ],
+      "edit_disagreements": [
+        [
+          "dialogue.tag_punctuation",
+          2643,
+          "this,” It sa"
+        ],
+        [
+          "commas.tag_before",
+          469,
+          "before,” J"
+        ]
+      ],
+      "raw": 95
+    }
+  },
+  "after": {
+    "General Fiction": {
+      "counts": {
+        "error": 28,
+        "probable": 3
+      },
+      "fp": [
+        [
+          "spelling.dictionary",
+          2482
+        ]
+      ],
+      "edit_disagreements": [],
+      "raw": 33
+    },
+    "Strict Copy Editing": {
+      "counts": {
+        "error": 29,
+        "probable": 3
+      },
+      "fp": [
+        [
+          "spelling.dictionary",
+          2482
+        ]
+      ],
+      "edit_disagreements": [],
+      "raw": 36
+    },
+    "Custom Author Profile": {
+      "counts": {
+        "error": 28,
+        "probable": 3
+      },
+      "fp": [
+        [
+          "spelling.dictionary",
+          2482
+        ]
+      ],
+      "edit_disagreements": [],
+      "raw": 63
+    },
+    "All": {
+      "counts": {
+        "error": 33,
+        "probable": 6
+      },
+      "fp": [
+        [
+          "spelling.dictionary",
+          2482
+        ]
+      ],
+      "edit_disagreements": [],
+      "raw": 118
+    }
+  }
+}
