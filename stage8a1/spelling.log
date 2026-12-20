@@ -1,0 +1,29 @@
+blue_book_engine/__init__.py: OK
+blue_book_engine/catalog.py: OK
+blue_book_engine/comma_catalog.json: OK
+blue_book_engine/commas.py: OK
+blue_book_engine/delimiters.py: OK
+blue_book_engine/dictionary.py: OK
+blue_book_engine/editorial.py: OK
+blue_book_engine/fiction.py: OK
+blue_book_engine/fiction_catalog.json: OK
+blue_book_engine/fiction_document.py: OK
+blue_book_engine/grammar.py: OK
+blue_book_engine/grammar_catalog.json: OK
+blue_book_engine/grammatical.py: OK
+blue_book_engine/matching.py: OK
+blue_book_engine/parser.py: OK
+blue_book_engine/personal.py: OK
+blue_book_engine/punctuation.py: OK
+blue_book_engine/punctuation_catalog.json: OK
+blue_book_engine/regions.py: OK
+blue_book_engine/repetition.py: OK
+blue_book_engine/rules.py: OK
+blue_book_engine/spelling.py: OK
+blue_book_engine/statistics.py: OK
+blue_book_engine/tokenization.py: OK
+blue_book_engine/validation.py: OK
+test {'n': 150, 'top': [129, 141, 143], 'mrr': 0.9011111111111111, 'missing': 7, 'flags': 149, 'median_ms': 13.857078, 'p95_ms': 24.194944}
+test {'n': 150, 'top': [134, 145, 147], 'mrr': 0.9322222222222222, 'missing': 3, 'flags': 149, 'median_ms': 15.364851999999999, 'p95_ms': 25.750866}
+dev {'n': 292, 'top': [263, 277, 279], 'mrr': 0.9231735159817351, 'missing': 12, 'flags': 291, 'median_ms': 15.2642785, 'p95_ms': 22.17973}
+test {'n': 150, 'top': [129, 141, 143], 'mrr': 0.9011111111111111, 'missing': 7, 'flags': 149, 'median_ms': 15.3095335, 'p95_ms': 26.013444}

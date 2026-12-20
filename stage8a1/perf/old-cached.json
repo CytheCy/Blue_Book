@@ -1,0 +1,24 @@
+{
+ "CommaAnalyzer": {
+  "ms_per_paragraph": [
+   0.2475091225,
+   0.2510804375,
+   0.252089095,
+   0.25178981,
+   0.2504717725
+  ],
+  "median_ms": 0.2510804375,
+  "extra_parse_misses": 0
+ },
+ "GrammarAnalyzer": {
+  "ms_per_paragraph": [
+   0.45665305,
+   0.449678405,
+   0.5089461075,
+   0.4552625225,
+   0.4506750975
+  ],
+  "median_ms": 0.4552625225,
+  "extra_parse_misses": 0
+ }
+}

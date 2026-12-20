@@ -565,29 +565,15 @@
     }
   },
   "by_group": {
-    "Negation": {
-      "tp": 10,
+    "Verb forms": {
+      "tp": 90,
       "fp": 0,
-      "fn": 0,
+      "fn": 5,
       "precision": 1.0,
-      "recall": 1.0,
+      "recall": 0.9473684210526315,
       "precision_wilson_95": [
-        0.7224598312333834,
-        1.0
-      ],
-      "correct_words": 11425,
-      "false_positives_per_1000_correct_words": 0.0,
-      "samples": 1134
-    },
-    "Other grammar rules": {
-      "tp": 10,
-      "fp": 0,
-      "fn": 0,
-      "precision": 1.0,
-      "recall": 1.0,
-      "precision_wilson_95": [
-        0.7224598312333834,
-        1.0
+        0.9590629315783191,
+        0.9999999999999999
       ],
       "correct_words": 11425,
       "false_positives_per_1000_correct_words": 0.0,
@@ -607,21 +593,21 @@
       "false_positives_per_1000_correct_words": 0.437636761487965,
       "samples": 1134
     },
-    "Verb forms": {
-      "tp": 90,
+    "Subject-verb agreement": {
+      "tp": 68,
       "fp": 0,
-      "fn": 5,
+      "fn": 0,
       "precision": 1.0,
-      "recall": 0.9473684210526315,
+      "recall": 1.0,
       "precision_wilson_95": [
-        0.9590629315783191,
-        0.9999999999999999
+        0.9465268034119508,
+        1.0
       ],
       "correct_words": 11425,
       "false_positives_per_1000_correct_words": 0.0,
       "samples": 1134
     },
-    "Apostrophes": {
+    "Confusing words": {
       "tp": 0,
       "fp": 0,
       "fn": 0,
@@ -632,28 +618,14 @@
       "false_positives_per_1000_correct_words": 0.0,
       "samples": 1134
     },
-    "Run-on sentences": {
+    "Pronoun agreement": {
       "tp": 16,
-      "fp": 0,
-      "fn": 5,
-      "precision": 1.0,
-      "recall": 0.7619047619047619,
-      "precision_wilson_95": [
-        0.8063865817272802,
-        1.0
-      ],
-      "correct_words": 11425,
-      "false_positives_per_1000_correct_words": 0.0,
-      "samples": 1134
-    },
-    "Sentence fragments": {
-      "tp": 10,
       "fp": 0,
       "fn": 0,
       "precision": 1.0,
       "recall": 1.0,
       "precision_wilson_95": [
-        0.7224598312333834,
+        0.8063865817272802,
         1.0
       ],
       "correct_words": 11425,
@@ -674,27 +646,30 @@
       "false_positives_per_1000_correct_words": 0.0,
       "samples": 1134
     },
-    "Pronoun agreement": {
-      "tp": 16,
+    "Other grammar rules": {
+      "tp": 10,
       "fp": 0,
       "fn": 0,
       "precision": 1.0,
       "recall": 1.0,
       "precision_wilson_95": [
-        0.8063865817272802,
+        0.7224598312333834,
         1.0
       ],
       "correct_words": 11425,
       "false_positives_per_1000_correct_words": 0.0,
       "samples": 1134
     },
-    "Confusing words": {
-      "tp": 0,
+    "Run-on sentences": {
+      "tp": 16,
       "fp": 0,
-      "fn": 0,
-      "precision": null,
-      "recall": null,
-      "precision_wilson_95": null,
+      "fn": 5,
+      "precision": 1.0,
+      "recall": 0.7619047619047619,
+      "precision_wilson_95": [
+        0.8063865817272802,
+        1.0
+      ],
       "correct_words": 11425,
       "false_positives_per_1000_correct_words": 0.0,
       "samples": 1134
@@ -724,6 +699,45 @@
       "false_positives_per_1000_correct_words": 0.0,
       "samples": 1134
     },
+    "Negation": {
+      "tp": 10,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "precision_wilson_95": [
+        0.7224598312333834,
+        1.0
+      ],
+      "correct_words": 11425,
+      "false_positives_per_1000_correct_words": 0.0,
+      "samples": 1134
+    },
+    "Apostrophes": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "precision": null,
+      "recall": null,
+      "precision_wilson_95": null,
+      "correct_words": 11425,
+      "false_positives_per_1000_correct_words": 0.0,
+      "samples": 1134
+    },
+    "Sentence fragments": {
+      "tp": 10,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "precision_wilson_95": [
+        0.7224598312333834,
+        1.0
+      ],
+      "correct_words": 11425,
+      "false_positives_per_1000_correct_words": 0.0,
+      "samples": 1134
+    },
     "Commonly confused words": {
       "tp": 112,
       "fp": 0,
@@ -732,20 +746,6 @@
       "recall": 0.9180327868852459,
       "precision_wilson_95": [
         0.9668374746205164,
-        1.0
-      ],
-      "correct_words": 11425,
-      "false_positives_per_1000_correct_words": 0.0,
-      "samples": 1134
-    },
-    "Subject-verb agreement": {
-      "tp": 68,
-      "fp": 0,
-      "fn": 0,
-      "precision": 1.0,
-      "recall": 1.0,
-      "precision_wilson_95": [
-        0.9465268034119508,
         1.0
       ],
       "correct_words": 11425,

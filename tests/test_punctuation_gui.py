@@ -137,6 +137,8 @@ def test_bulk_rule_controls_preserve_category_choices(qtbot,window):
  assert not any(box.isChecked() for box in w.sidebar.punctuation_rules.values())
  w.sidebar._punctuation_all(w.settings,True)
  assert all(box.isChecked() for box in w.sidebar.punctuation_rules.values())
+ assert all(group.isChecked() for group in w.sidebar.punctuation_groups.values())
+ assert all(box.isChecked() for box in w.sidebar.punctuation_options.values())
  w.sidebar._punctuation_all(w.settings,None)
  assert all(w.sidebar.punctuation_rules[r.identifier].isChecked()==r.enabled for r in PUNCTUATION_RULES)
  assert all(w.settings.engine_config().rule_overrides[r.identifier]==r.enabled for r in PUNCTUATION_RULES)

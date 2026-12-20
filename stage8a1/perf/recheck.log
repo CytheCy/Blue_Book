@@ -1,0 +1,7 @@
+Sat Dec 19 16:48:54 PST 2026
+qt.qpa.wayland: Failed to create grabbing popup. Ensure popup  QWidgetWindow(0x55ad076f1bd0, name="QMenuClassWindow") has a transientParent set and that parent window has received input.
+Sat Dec 19 16:49:26 PST 2026
+qt.qpa.wayland: Failed to create grabbing popup. Ensure popup  QWidgetWindow(0x564337c873c0, name="QMenuClassWindow") has a transientParent set and that parent window has received input.
+Sat Dec 19 16:49:59 PST 2026
+Sat Dec 19 16:50:30 PST 2026
+Sat Dec 19 16:52:23 PST 2026

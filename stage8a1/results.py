@@ -15,10 +15,12 @@ def load(p):
     return list(map(json.loads,p.open()))
 
 def rows_for(name):
-    return load((root if name=='unseen' else old)/f'{name}.jsonl')
+    return load((root if name in ('unseen','confirmation') else old)/f'{name}.jsonl')
 
 def records(name,version):
-    if version=='before' and name!='unseen':
+    if name=='unseen' and version=='after' and (out/'replay-unseen.jsonl').exists():
+        return load(out/'replay-unseen.jsonl')
+    if version=='before' and name not in ('unseen','confirmation'):
         return load(old/f'after-{name}.jsonl')
     return load(out/f'{version}-{name}.jsonl')
 
@@ -28,7 +30,6 @@ def score(rows,records,profile):
     hits=[]
     review=[]
     alerts=Counter()
-    changes=[]
     for i,p,fs in records:
         if p!=profile:continue
         row=rows[i]
@@ -78,11 +79,11 @@ def score(rows,records,profile):
                       **{k:c[k] for k in ('exact','differs','explanation','any_exact')})
     return dict(scores=table,hits=hits,review=review,raw_alerts=alerts)
 
-def audit(name,review_out):
+def audit(name,review_out, *, first=False):
     rows=rows_for(name)
     result={}
     for version in ('before','after'):
-        recs=records(name,version)
+        recs=load(out/'after-unseen.jsonl') if first and version=='after' else records(name,version)
         assert len(recs)==len(rows)*3
         result[version]={}
         for p in dict.fromkeys(r[1] for r in recs):
@@ -99,11 +100,12 @@ def audit(name,review_out):
                       ensure_ascii=False),file=review_out)
             if p==strict:print(name,version,r['scores']['all'],len(r['lost_hits']))
     file='accuracy' if name=='holdout' else name+'-scores'
-    if name!='unseen':
+    if name not in ('unseen','confirmation'):
         orig=json.loads((old/f'{file}.json').read_text())['after']
         for p,r in result['before'].items():
             assert orig[p]['hits']==r['hits']
             assert orig[p]['scores']['all'].items() <= r['scores']['all'].items()
+    if first:file='first-'+file
     (out/f'{file}.json').write_text(json.dumps(result,ensure_ascii=False,indent=1))
     return result
 
@@ -139,4 +141,7 @@ def diagnostic():
 if __name__=='__main__':
     with (out/'review.jsonl').open('w') as file:
         for dataset in datasets:audit(dataset,file)
+    if not (out/'first-unseen-scores.json').exists():
+        with (out/'first-review.jsonl').open('w') as file:
+            audit('unseen',file,first=True)
     diagnostic()

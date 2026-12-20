@@ -1,0 +1,15 @@
+stage8a1/perf/author-unique.json
+stage8a1/perf/commas-repeated.json
+qt.qpa.wayland: Failed to create grabbing popup. Ensure popup  QWidgetWindow(0x5640f5dfa910, name="QMenuClassWindow") has a transientParent set and that parent window has received input.
+stage8a1/perf/commas-unique.json
+stage8a1/perf/grammar-repeated.json
+stage8a1/perf/grammar-unique.json
+stage8a1/perf/punctuation-repeated.json
+stage8a1/perf/punctuation-unique.json
+stage8a1/perf/spelling-repeated.json
+qt.qpa.wayland: Failed to create grabbing popup. Ensure popup  QWidgetWindow(0x558e67ba5dd0, name="QMenuClassWindow") has a transientParent set and that parent window has received input.
+stage8a1/perf/spelling-unique.json
+stage8a1/perf/all-repeated.json
+qt.qpa.wayland: Failed to create grabbing popup. Ensure popup  QWidgetWindow(0x55e08b8811c0, name="QMenuClassWindow") has a transientParent set and that parent window has received input.
+stage8a1/perf/all-unique.json
+qt.qpa.wayland: Failed to create grabbing popup. Ensure popup  QWidgetWindow(0x55ddf36d5460, name="QMenuClassWindow") has a transientParent set and that parent window has received input.

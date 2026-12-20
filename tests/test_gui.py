@@ -2,7 +2,7 @@ import random
 import pytest
 from PySide6.QtCore import QSettings, Qt, QThread, QPoint
 from PySide6.QtGui import QTextCursor
-from PySide6.QtWidgets import QMessageBox, QFileDialog, QApplication
+from PySide6.QtWidgets import QMessageBox, QFileDialog, QApplication, QPushButton, QCheckBox, QGroupBox
 from blue_book.files import LoadedFile
 from blue_book.gui.editor import word_count
 from blue_book.gui.window import MainWindow
@@ -15,6 +15,16 @@ def test_startup(window):
     assert "Blue_Book" in window.windowTitle()
     assert window.editor.total_words == 0
     assert "6/6" in window.categories_label.text()
+
+
+def test_enable_all_checks_every_box(window):
+    for category, control in window.sidebar.controls.items():
+        buttons = [button for button in control.findChildren(QPushButton)
+                   if button.text() == "Enable all implemented rules"]
+        assert len(buttons) == 1
+        buttons[0].click()
+        assert all(box.isChecked() for box in control.findChildren(QCheckBox)), category
+        assert all(group.isChecked() for group in control.findChildren(QGroupBox)), category
 
 
 @pytest.mark.parametrize("payload", [b"one\r\ntwo\r\n", b"a\r\nb\nc\rd", "😀\u00a0café\u2028line\u2029last".encode(), b"\xef\xbb\xbftext\r\n"])

@@ -1,0 +1,6 @@
+stage8a1/confirmation.jsonl: OK
+stage8a1/confirmation.txt: OK
+/home/cport/Git/Blue_Book/stage8a1/replay/before-confirmation.jsonl
+/home/cport/Git/Blue_Book/stage8a1/replay/after-confirmation.jsonl
+confirmation before {'tp': 22, 'fp': 0, 'fn': 36, 'precision': 1.0, 'recall': 0.37931, 'f1': 0.55, 'fp_per_1000': 0.0, 'words': 998, 'exact': 20, 'differs': 2, 'explanation': 0, 'any_exact': 21} 0
+confirmation after {'tp': 40, 'fp': 0, 'fn': 18, 'precision': 1.0, 'recall': 0.68966, 'f1': 0.81633, 'fp_per_1000': 0.0, 'words': 998, 'exact': 38, 'differs': 2, 'explanation': 0, 'any_exact': 39} 0

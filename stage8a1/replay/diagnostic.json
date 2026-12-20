@@ -1,118 +1,606 @@
 {
-  "before": {
+  "fixture": {
     "General Fiction": {
-      "counts": {
+      "hits": {
         "error": 28,
         "probable": 3
       },
+      "misses": [
+        [
+          1511,
+          1519,
+          "error",
+          "would of",
+          "would have",
+          "modal spelling, consider had for formal conditional"
+        ],
+        [
+          1543,
+          1551,
+          "error",
+          "could of",
+          "could have",
+          "modal spelling"
+        ],
+        [
+          1663,
+          1671,
+          "probable",
+          "open and",
+          "open, and",
+          "independent clauses"
+        ],
+        [
+          1877,
+          1880,
+          "probable",
+          "are",
+          "is",
+          "formal neither, plural common in speech"
+        ],
+        [
+          1881,
+          1888,
+          "error",
+          "suppose",
+          "supposed",
+          "participle"
+        ],
+        [
+          1920,
+          1924,
+          "probable",
+          "Were",
+          "We're",
+          "assume present statement"
+        ],
+        [
+          2264,
+          2268,
+          "probable",
+          "....",
+          "…",
+          "hesitation"
+        ],
+        [
+          2328,
+          2335,
+          "error",
+          "the the",
+          "the",
+          "duplicate"
+        ],
+        [
+          2370,
+          2382,
+          "probable",
+          "on revealing",
+          "on, revealing",
+          "supplement"
+        ],
+        [
+          2620,
+          2624,
+          "error",
+          "Your",
+          "You're",
+          "you are"
+        ]
+      ],
       "fp": [
         [
           "spelling.dictionary",
-          2482
+          2482,
+          "Crem"
         ]
       ],
-      "edit_disagreements": [],
-      "raw": 33
+      "wrong": []
     },
     "Strict Copy Editing": {
-      "counts": {
+      "hits": {
         "error": 29,
         "probable": 3
       },
+      "misses": [
+        [
+          1511,
+          1519,
+          "error",
+          "would of",
+          "would have",
+          "modal spelling, consider had for formal conditional"
+        ],
+        [
+          1543,
+          1551,
+          "error",
+          "could of",
+          "could have",
+          "modal spelling"
+        ],
+        [
+          1663,
+          1671,
+          "probable",
+          "open and",
+          "open, and",
+          "independent clauses"
+        ],
+        [
+          1877,
+          1880,
+          "probable",
+          "are",
+          "is",
+          "formal neither, plural common in speech"
+        ],
+        [
+          1881,
+          1888,
+          "error",
+          "suppose",
+          "supposed",
+          "participle"
+        ],
+        [
+          1920,
+          1924,
+          "probable",
+          "Were",
+          "We're",
+          "assume present statement"
+        ],
+        [
+          2264,
+          2268,
+          "probable",
+          "....",
+          "…",
+          "hesitation"
+        ],
+        [
+          2370,
+          2382,
+          "probable",
+          "on revealing",
+          "on, revealing",
+          "supplement"
+        ],
+        [
+          2620,
+          2624,
+          "error",
+          "Your",
+          "You're",
+          "you are"
+        ]
+      ],
       "fp": [
         [
           "spelling.dictionary",
-          2482
+          2482,
+          "Crem"
         ]
       ],
-      "edit_disagreements": [],
-      "raw": 36
+      "wrong": []
     },
     "Custom Author Profile": {
-      "counts": {
+      "hits": {
         "error": 28,
         "probable": 3
       },
+      "misses": [
+        [
+          1511,
+          1519,
+          "error",
+          "would of",
+          "would have",
+          "modal spelling, consider had for formal conditional"
+        ],
+        [
+          1543,
+          1551,
+          "error",
+          "could of",
+          "could have",
+          "modal spelling"
+        ],
+        [
+          1663,
+          1671,
+          "probable",
+          "open and",
+          "open, and",
+          "independent clauses"
+        ],
+        [
+          1877,
+          1880,
+          "probable",
+          "are",
+          "is",
+          "formal neither, plural common in speech"
+        ],
+        [
+          1881,
+          1888,
+          "error",
+          "suppose",
+          "supposed",
+          "participle"
+        ],
+        [
+          1920,
+          1924,
+          "probable",
+          "Were",
+          "We're",
+          "assume present statement"
+        ],
+        [
+          2264,
+          2268,
+          "probable",
+          "....",
+          "…",
+          "hesitation"
+        ],
+        [
+          2328,
+          2335,
+          "error",
+          "the the",
+          "the",
+          "duplicate"
+        ],
+        [
+          2370,
+          2382,
+          "probable",
+          "on revealing",
+          "on, revealing",
+          "supplement"
+        ],
+        [
+          2620,
+          2624,
+          "error",
+          "Your",
+          "You're",
+          "you are"
+        ]
+      ],
       "fp": [
         [
           "spelling.dictionary",
-          2482
+          2482,
+          "Crem"
         ]
       ],
-      "edit_disagreements": [],
-      "raw": 63
+      "wrong": []
     },
     "All": {
-      "counts": {
-        "error": 33,
-        "probable": 6
+      "hits": {
+        "probable": 6,
+        "error": 33
       },
+      "misses": [
+        [
+          1663,
+          1671,
+          "probable",
+          "open and",
+          "open, and",
+          "independent clauses"
+        ],
+        [
+          2370,
+          2382,
+          "probable",
+          "on revealing",
+          "on, revealing",
+          "supplement"
+        ]
+      ],
       "fp": [
         [
           "spelling.dictionary",
-          2482
+          2482,
+          "Crem"
         ]
       ],
-      "edit_disagreements": [],
-      "raw": 118
+      "wrong": []
     }
   },
-  "after": {
+  "fixture-configured": {
     "General Fiction": {
-      "counts": {
+      "hits": {
         "error": 28,
         "probable": 3
       },
-      "fp": [
+      "misses": [
         [
-          "spelling.dictionary",
-          2482
+          1511,
+          1519,
+          "error",
+          "would of",
+          "would have",
+          "modal spelling, consider had for formal conditional"
+        ],
+        [
+          1543,
+          1551,
+          "error",
+          "could of",
+          "could have",
+          "modal spelling"
+        ],
+        [
+          1663,
+          1671,
+          "probable",
+          "open and",
+          "open, and",
+          "independent clauses"
+        ],
+        [
+          1877,
+          1880,
+          "probable",
+          "are",
+          "is",
+          "formal neither, plural common in speech"
+        ],
+        [
+          1881,
+          1888,
+          "error",
+          "suppose",
+          "supposed",
+          "participle"
+        ],
+        [
+          1920,
+          1924,
+          "probable",
+          "Were",
+          "We're",
+          "assume present statement"
+        ],
+        [
+          2264,
+          2268,
+          "probable",
+          "....",
+          "…",
+          "hesitation"
+        ],
+        [
+          2328,
+          2335,
+          "error",
+          "the the",
+          "the",
+          "duplicate"
+        ],
+        [
+          2370,
+          2382,
+          "probable",
+          "on revealing",
+          "on, revealing",
+          "supplement"
+        ],
+        [
+          2620,
+          2624,
+          "error",
+          "Your",
+          "You're",
+          "you are"
         ]
       ],
-      "edit_disagreements": [],
-      "raw": 33
+      "fp": [],
+      "wrong": []
     },
     "Strict Copy Editing": {
-      "counts": {
+      "hits": {
         "error": 29,
         "probable": 3
       },
-      "fp": [
+      "misses": [
         [
-          "spelling.dictionary",
-          2482
+          1511,
+          1519,
+          "error",
+          "would of",
+          "would have",
+          "modal spelling, consider had for formal conditional"
+        ],
+        [
+          1543,
+          1551,
+          "error",
+          "could of",
+          "could have",
+          "modal spelling"
+        ],
+        [
+          1663,
+          1671,
+          "probable",
+          "open and",
+          "open, and",
+          "independent clauses"
+        ],
+        [
+          1877,
+          1880,
+          "probable",
+          "are",
+          "is",
+          "formal neither, plural common in speech"
+        ],
+        [
+          1881,
+          1888,
+          "error",
+          "suppose",
+          "supposed",
+          "participle"
+        ],
+        [
+          1920,
+          1924,
+          "probable",
+          "Were",
+          "We're",
+          "assume present statement"
+        ],
+        [
+          2264,
+          2268,
+          "probable",
+          "....",
+          "…",
+          "hesitation"
+        ],
+        [
+          2370,
+          2382,
+          "probable",
+          "on revealing",
+          "on, revealing",
+          "supplement"
+        ],
+        [
+          2620,
+          2624,
+          "error",
+          "Your",
+          "You're",
+          "you are"
         ]
       ],
-      "edit_disagreements": [],
-      "raw": 36
+      "fp": [],
+      "wrong": []
     },
     "Custom Author Profile": {
-      "counts": {
+      "hits": {
         "error": 28,
         "probable": 3
       },
-      "fp": [
+      "misses": [
         [
-          "spelling.dictionary",
-          2482
+          1511,
+          1519,
+          "error",
+          "would of",
+          "would have",
+          "modal spelling, consider had for formal conditional"
+        ],
+        [
+          1543,
+          1551,
+          "error",
+          "could of",
+          "could have",
+          "modal spelling"
+        ],
+        [
+          1663,
+          1671,
+          "probable",
+          "open and",
+          "open, and",
+          "independent clauses"
+        ],
+        [
+          1877,
+          1880,
+          "probable",
+          "are",
+          "is",
+          "formal neither, plural common in speech"
+        ],
+        [
+          1881,
+          1888,
+          "error",
+          "suppose",
+          "supposed",
+          "participle"
+        ],
+        [
+          1920,
+          1924,
+          "probable",
+          "Were",
+          "We're",
+          "assume present statement"
+        ],
+        [
+          2264,
+          2268,
+          "probable",
+          "....",
+          "…",
+          "hesitation"
+        ],
+        [
+          2328,
+          2335,
+          "error",
+          "the the",
+          "the",
+          "duplicate"
+        ],
+        [
+          2370,
+          2382,
+          "probable",
+          "on revealing",
+          "on, revealing",
+          "supplement"
+        ],
+        [
+          2620,
+          2624,
+          "error",
+          "Your",
+          "You're",
+          "you are"
         ]
       ],
-      "edit_disagreements": [],
-      "raw": 63
+      "fp": [],
+      "wrong": []
     },
     "All": {
-      "counts": {
-        "error": 33,
-        "probable": 6
+      "hits": {
+        "probable": 6,
+        "error": 33
       },
-      "fp": [
+      "misses": [
         [
-          "spelling.dictionary",
-          2482
+          1663,
+          1671,
+          "probable",
+          "open and",
+          "open, and",
+          "independent clauses"
+        ],
+        [
+          2370,
+          2382,
+          "probable",
+          "on revealing",
+          "on, revealing",
+          "supplement"
         ]
       ],
-      "edit_disagreements": [],
-      "raw": 118
+      "fp": [],
+      "wrong": []
     }
   }
 }

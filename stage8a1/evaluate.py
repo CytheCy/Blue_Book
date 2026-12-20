@@ -10,6 +10,7 @@ from blue_book_engine.tokenization import key
 root = Path(__file__).parent
 out = root/'replay'
 out.mkdir(exist_ok=True)
+(out/'frozen').mkdir(exist_ok=True)
 version = sys.argv[1]
 for name in sys.argv[2:]:
     if name=='archive':
@@ -28,10 +29,10 @@ for name in sys.argv[2:]:
     if fixture:
         rows=[{'text':(root.parent/'stage8a/original.txt').read_text()}]
     else:
-        source=root if name=='unseen' else root.parent/'stage8a'
+        source=root if name in ('unseen','confirmation') else root.parent/'stage8a'
         rows=list(map(json.loads,(source/f'{name}.jsonl').open()))
     dest=out/f'{version}-{name}.jsonl'
-    with dest.open('x' if name=='unseen' else 'w') as f:
+    with dest.open('x' if name in ('unseen','confirmation') and version!='replay' else 'w') as f:
         for i,row in enumerate(rows):
             text=row['text']
             for profile,cfg in profiles.items():

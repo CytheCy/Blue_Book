@@ -17,6 +17,8 @@ class SpellingOptions:
 
 def preferred_words(config):
     """Active replacement tokens retain their explicitly configured spelling."""
+    if Category.STYLE not in config.enabled_categories:
+        return {}
     return {key(t.text): t.text for r in config.custom_rules
             if r.enabled and r.rule_type == 'match' and r.replacement
             and config.rule_overrides.get(r.identifier, True) for t in tokens(r.replacement)}
@@ -98,7 +100,8 @@ class SpellingAnalyzer:
             def correct(w):
                 if key(w) in personal or key(w) in preferred or self.dictionary.spell(w):
                     return True
-                if w.lower().endswith("'s") and (key(w[:-2]) in personal or key(w[:-2]) in preferred):
+                if w.lower().endswith("'s") and (key(w[:-2]) in personal or key(w[:-2]) in preferred
+                                                 or key(w[:-2]) in ("today","yesterday","tomorrow")):
                     return True
                 return False
             if correct(normalized) or ('-' in normalized and all(correct(w) for w in normalized.split('-'))):

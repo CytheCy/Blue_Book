@@ -1,0 +1,36 @@
+......s.s......s........................................................ [ 11%]
+........................................................................ [ 22%]
+........................................................................ [ 33%]
+........................................................................ [ 44%]
+........................................................................ [ 56%]
+...............................................................F........ [ 67%]
+........................................................................ [ 78%]
+........................................................................ [ 89%]
+.................................................................        [100%]
+=================================== FAILURES ===================================
+__________ test_preferred_spelling_category_independence[False-True] ___________
+
+qtbot = <pytestqt.qtbot.QtBot object at 0x7f8fb0b9b250>
+window = <blue_book.gui.window.MainWindow(0x561a9a0c1a00) at 0x7f8faf203b00>
+style = False, spelling = True
+
+    @pytest.mark.parametrize('style,spelling',[(True,True),(True,False),(False,True)])
+    def test_preferred_spelling_category_independence(qtbot,window,style,spelling):
+        rule=CustomRule.create('woman',replacement='Xyzzral')
+        for c in Category:
+            window.settings.set_category(c,c==Category.STYLE and style or c==Category.SPELLING and spelling)
+        window.settings.save_editorial('editorial/custom',export_rules((rule,)))
+        window.checking.configure()
+        window.editor.load(LoadedFile('A woman named Xyzzral.',()))
+        from test_fiction_gui import settle
+        settle(qtbot,window)
+        fs=[f for _,f in window.checking.findings()]
+        assert any(f.rule_id==rule.identifier for f in fs)==style
+>       assert any(f.original_text=='Xyzzral' for f in fs)==(spelling and not style)
+E       assert False == ((True and not False))
+E        +  where False = any(<generator object test_preferred_spelling_category_independence.<locals>.<genexpr> at 0x7f8fae963b90>)
+
+tests/test_stage6c.py:167: AssertionError
+=========================== short test summary info ============================
+FAILED tests/test_stage6c.py::test_preferred_spelling_category_independence[False-True]
+1 failed, 637 passed, 3 skipped in 109.99s (0:01:49)

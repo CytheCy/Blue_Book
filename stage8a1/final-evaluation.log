@@ -1,0 +1,50 @@
+stage8a/final.jsonl: OK
+stage8a/holdout.jsonl: OK
+stage8a/independent.jsonl: OK
+stage8a/reserve.jsonl: OK
+stage8a1/scenes.txt: OK
+stage8a1/unseen.jsonl: OK
+stage8a1/spelling.jsonl: OK
+blue_book_engine/__init__.py: OK
+blue_book_engine/catalog.py: OK
+blue_book_engine/comma_catalog.json: OK
+blue_book_engine/commas.py: OK
+blue_book_engine/delimiters.py: OK
+blue_book_engine/dictionary.py: OK
+blue_book_engine/editorial.py: OK
+blue_book_engine/fiction.py: OK
+blue_book_engine/fiction_catalog.json: OK
+blue_book_engine/fiction_document.py: OK
+blue_book_engine/grammar.py: OK
+blue_book_engine/grammar_catalog.json: OK
+blue_book_engine/grammatical.py: OK
+blue_book_engine/matching.py: OK
+blue_book_engine/parser.py: OK
+blue_book_engine/personal.py: OK
+blue_book_engine/punctuation.py: OK
+blue_book_engine/punctuation_catalog.json: OK
+blue_book_engine/regions.py: OK
+blue_book_engine/repetition.py: OK
+blue_book_engine/rules.py: OK
+blue_book_engine/spelling.py: OK
+blue_book_engine/statistics.py: OK
+blue_book_engine/tokenization.py: OK
+blue_book_engine/validation.py: OK
+/home/cport/Git/Blue_Book/stage8a1/replay/replay-unseen.jsonl
+/home/cport/Git/Blue_Book/stage8a1/replay/after-independent.jsonl
+/home/cport/Git/Blue_Book/stage8a1/replay/after-fixture.jsonl
+/home/cport/Git/Blue_Book/stage8a1/replay/after-fixture-configured.jsonl
+/home/cport/Git/Blue_Book/stage8a1/replay/after-holdout.jsonl
+/home/cport/Git/Blue_Book/stage8a1/replay/after-reserve.jsonl
+/home/cport/Git/Blue_Book/stage8a1/replay/after-final.jsonl
+holdout before {'tp': 185, 'fp': 100, 'fn': 16, 'precision': 0.64912, 'recall': 0.9204, 'f1': 0.76132, 'fp_per_1000': 10.80731, 'words': 9253, 'exact': 139, 'differs': 45, 'explanation': 1, 'any_exact': 139} 0
+holdout after {'tp': 185, 'fp': 100, 'fn': 16, 'precision': 0.64912, 'recall': 0.9204, 'f1': 0.76132, 'fp_per_1000': 10.80731, 'words': 9253, 'exact': 139, 'differs': 45, 'explanation': 1, 'any_exact': 139} 0
+reserve before {'tp': 189, 'fp': 91, 'fn': 92, 'precision': 0.675, 'recall': 0.6726, 'f1': 0.6738, 'fp_per_1000': 9.2264, 'words': 9863, 'exact': 189, 'differs': 0, 'explanation': 0, 'any_exact': 189} 0
+reserve after {'tp': 247, 'fp': 90, 'fn': 34, 'precision': 0.73294, 'recall': 0.879, 'f1': 0.79935, 'fp_per_1000': 9.12501, 'words': 9863, 'exact': 247, 'differs': 0, 'explanation': 0, 'any_exact': 247} 0
+final before {'tp': 234, 'fp': 125, 'fn': 107, 'precision': 0.65181, 'recall': 0.68622, 'f1': 0.66857, 'fp_per_1000': 13.86578, 'words': 9015, 'exact': 234, 'differs': 0, 'explanation': 0, 'any_exact': 234} 0
+final after {'tp': 285, 'fp': 125, 'fn': 56, 'precision': 0.69512, 'recall': 0.83578, 'f1': 0.75899, 'fp_per_1000': 13.86578, 'words': 9015, 'exact': 285, 'differs': 0, 'explanation': 0, 'any_exact': 285} 0
+independent before {'tp': 150, 'fp': 4, 'fn': 91, 'precision': 0.97403, 'recall': 0.62241, 'f1': 0.75949, 'fp_per_1000': 0.92635, 'words': 4318, 'exact': 148, 'differs': 2, 'explanation': 0, 'any_exact': 149} 0
+independent after {'tp': 219, 'fp': 4, 'fn': 22, 'precision': 0.98206, 'recall': 0.90871, 'f1': 0.94397, 'fp_per_1000': 0.92635, 'words': 4318, 'exact': 217, 'differs': 1, 'explanation': 1, 'any_exact': 218} 0
+unseen before {'tp': 72, 'fp': 130, 'fn': 165, 'precision': 0.35644, 'recall': 0.3038, 'f1': 0.32802, 'fp_per_1000': 11.47599, 'words': 11328, 'exact': 56, 'differs': 16, 'explanation': 0, 'any_exact': 72} 0
+unseen after {'tp': 118, 'fp': 120, 'fn': 119, 'precision': 0.4958, 'recall': 0.49789, 'f1': 0.49684, 'fp_per_1000': 10.59322, 'words': 11328, 'exact': 102, 'differs': 16, 'explanation': 0, 'any_exact': 118} 0
+120 paired controls passed

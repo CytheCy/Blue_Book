@@ -86,7 +86,7 @@ def test_exact_and_rescan(analyzers, rid, text, bad, good):
 @pytest.mark.parametrize('text', [
     'I saw a little red spark go drifting across the sky.',
     'I watched the captain walk away.',
-    'If you see her father don’t tell him I said so.',
+    'If you see her father, don’t tell him I said so.',
     'I wish the captain were here.',
     'If the child were older, I would send her.',
     'A number of robots are missing.',
@@ -150,10 +150,16 @@ def test_term_portability(tmp_path, analyzers):
     assert spelling.check('Cerm')[0].suggestions[0] != 'Crem'
     assert imported.words == d.words
     custom = CustomRule.create('forge', replacement='Fab-all')
-    config = CheckConfig(enabled_categories={Category.SPELLING}, custom_rules=(custom,))
+    config = CheckConfig(enabled_categories={Category.SPELLING, Category.STYLE}, custom_rules=(custom,))
     assert not spelling.check('Fab-all',config)
     assert spelling.check('Fab-al',config)[0].suggestions[0]=='Fab-all'
-    assert spelling.check('Fab-all',replace(config,rule_overrides={custom.identifier:False}))
+    disabled=replace(config,rule_overrides={custom.identifier:False})
+    # The stock lexicon accepts both halves of Fab-all separately.
+    assert spelling.check('Fab-al',disabled)[0].suggestions[0] != 'Fab-all'
+    name=CustomRule.create('foundry',replacement='Crem')
+    names=replace(config,custom_rules=(name,))
+    assert not spelling.check('Crem',names)
+    assert spelling.check('Crem',replace(names,rule_overrides={name.identifier:False}))
     assert spelling.check('Zzarblox', config)
 
 
@@ -178,3 +184,30 @@ def test_independent_adjacent(analyzers):
         hits = provider.check(text, CheckConfig(enabled_categories={category}))
         assert rid in {f.rule_id for f in hits}
         assert not provider.check(text, CheckConfig(enabled_categories=set()))
+
+
+def test_imperative_after_opening(analyzers):
+    text = 'If you see her father don’t tell him I said so.'
+    assert not analyzers['grammar'].check(text)
+    comma, = analyzers['commas'].check(text)
+    assert comma.corrections[0].apply(text) == 'If you see her father, don’t tell him I said so.'
+
+
+@pytest.mark.parametrize('rid,text', [
+    ('grammar.fused', "The bird opens it's wings."),
+    ('grammar.object_case', 'As the train rolled by he waved to his friends.'),
+    ('commas.compound', '“I need more time,” I said, “but I can do it.”'),
+    ('commas.splice', 'I saw the mountains, the slopes of which glittered in the sun.'),
+    ('commas.modifier', '“You are a little early, Hope,” he said.'),
+    ('commas.subject', 'O brother, think of us.'),
+    ('commas.intro_clause', 'When she found her family again she was happy.'),
+    ('spelling.dictionary', "Yesterday’s tickets and tomorrow's paper."),
+])
+def test_review_guards(analyzers,rid,text):
+    assert not [f for f in analyzers[rid.split('.')[0]].check(text) if f.rule_id == rid]
+
+
+def test_pronoun_directly_attached_to_auxiliary(analyzers):
+    text = 'This account of you we has from all quarters received.'
+    finding, = analyzers['grammar'].check(text)
+    assert finding.corrections[0].apply(text) == text.replace('has','have')

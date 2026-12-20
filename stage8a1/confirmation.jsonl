@@ -1,0 +1,120 @@
+{"text": "One blue feather. That was all we found in the crater.", "labels": [], "source": "Original v1 · Crash site", "human_review": "pending", "annotation": "agent authored"}
+{"text": "The maps in the emergency kit was printed on silk.", "labels": [[30, 33, "were", "grammar.agreement"]], "source": "Original v1 · Crash site", "human_review": "pending", "annotation": "agent authored"}
+{"text": "As the sun cleared the rim I saw the tracks.", "labels": [[26, 26, ",", "commas.intro_clause"]], "source": "Original v1 · Crash site", "human_review": "pending", "annotation": "agent authored"}
+{"text": "The tracks ran straight up the wall.", "labels": [], "source": "Original v1 · Crash site", "human_review": "pending", "annotation": "agent authored"}
+{"text": "“What did you find the guard asked.", "labels": [[18, 18, "?", "commas.tag_before"]], "source": "Original v1 · Crash site", "human_review": "pending", "annotation": "agent authored"}
+{"text": "I gave him the feather and waited for an explanation.", "labels": [], "source": "Original v1 · Crash site", "human_review": "pending", "annotation": "agent authored"}
+{"text": "His face was pale beneath the yellow dust.", "labels": [], "source": "Original v1 · Crash site", "human_review": "pending", "annotation": "agent authored"}
+{"text": "I should of taken his picture.", "labels": [[2, 11, "should have", "grammar.should_have"]], "source": "Original v1 · Crash site", "human_review": "pending", "annotation": "agent authored"}
+{"text": "The nearest outpost was farther away then I remembered.", "labels": [[37, 41, "than", "grammar.then_than"]], "source": "Original v1 · Crash site", "human_review": "pending", "annotation": "agent authored"}
+{"text": "A team of miners was already on its way.", "labels": [], "source": "Original v1 · Crash site", "human_review": "pending", "annotation": "agent authored"}
+{"text": "Their truck crawled over the ridge and a second truck followed it down.", "labels": [[34, 34, ",", "commas.compound"]], "source": "Original v1 · Crash site", "human_review": "pending", "annotation": "agent authored"}
+{"text": "One of the drivers were waving a flag.", "labels": [[19, 23, "was", "grammar.agreement"]], "source": "Original v1 · Crash site", "human_review": "pending", "annotation": "agent authored"}
+{"text": "“Keep back,” she shouted. “Don't touch the ground.”", "labels": [], "source": "Original v1 · Crash site", "human_review": "pending", "annotation": "agent authored"}
+{"text": "A layer of dust have settled here since the last rain.", "labels": [[16, 20, "has", "grammar.agreement"]], "source": "Original v1 · Crash site", "human_review": "pending", "annotation": "agent authored"}
+{"text": "I had never heared a sound like that.", "labels": [[12, 18, "heard", "spelling.dictionary"]], "source": "Original v1 · Crash site", "human_review": "pending", "annotation": "agent authored"}
+{"text": "The second truck lost it's wheels halfway down the slope.", "labels": [[22, 26, "its", "punctuation.its_possessive"]], "source": "Original v1 · Crash site", "human_review": "pending", "annotation": "agent authored"}
+{"text": "We watched it roll into the crater and disappear.", "labels": [], "source": "Original v1 · Crash site", "human_review": "pending", "annotation": "agent authored"}
+{"text": "If you listen very carefully you can still hear the engine.", "labels": [[28, 28, ",", "commas.intro_clause"]], "source": "Original v1 · Crash site", "human_review": "pending", "annotation": "agent authored"}
+{"text": "The guard asks me if I believe in ghosts.", "labels": [], "source": "Original v1 · Crash site", "human_review": "pending", "annotation": "agent authored"}
+{"text": "I tell him I don't believe in trucks.", "labels": [], "source": "Original v1 · Crash site", "human_review": "pending", "annotation": "agent authored"}
+{"text": "Every Tuesday, my father turned the piano to face the wall.", "labels": [], "source": "Original v1 · Piano lessons", "human_review": "pending", "annotation": "agent authored"}
+{"text": "The legs on one end was shorter then the others.", "labels": [[20, 23, "were", "grammar.agreement"], [32, 36, "than", "grammar.then_than"]], "source": "Original v1 · Piano lessons", "human_review": "pending", "annotation": "agent authored"}
+{"text": "He said it helped the music travel.", "labels": [], "source": "Original v1 · Piano lessons", "human_review": "pending", "annotation": "agent authored"}
+{"text": "“Travel where?” I asked.", "labels": [], "source": "Original v1 · Piano lessons", "human_review": "pending", "annotation": "agent authored"}
+{"text": "“Far enough.” he said.", "labels": [[11, 12, ",", "dialogue.tag_punctuation"]], "source": "Original v1 · Piano lessons", "human_review": "pending", "annotation": "agent authored"}
+{"text": "A string of blue beads were hanging from the lamp.", "labels": [[23, 27, "was", "grammar.agreement"]], "source": "Original v1 · Piano lessons", "human_review": "pending", "annotation": "agent authored"}
+{"text": "The woman upstairs had left them in the hallway.", "labels": [], "source": "Original v1 · Piano lessons", "human_review": "pending", "annotation": "agent authored"}
+{"text": "My father has wore the same coat since she died.", "labels": [[10, 18, "has worn", "grammar.participle"]], "source": "Original v1 · Piano lessons", "human_review": "pending", "annotation": "agent authored"}
+{"text": "His fingers smell of chalk.", "labels": [], "source": "Original v1 · Piano lessons", "human_review": "pending", "annotation": "agent authored"}
+{"text": "When I play the lowest note the kitchen windows shake.", "labels": [[27, 27, ",", "commas.intro_clause"]], "source": "Original v1 · Piano lessons", "human_review": "pending", "annotation": "agent authored"}
+{"text": "He hands me a envelope with no address.", "labels": [[12, 13, "an", "grammar.article"]], "source": "Original v1 · Piano lessons", "human_review": "pending", "annotation": "agent authored"}
+{"text": "The paper inside feel like a leaf.", "labels": [[17, 21, "feels", "grammar.agreement"]], "source": "Original v1 · Piano lessons", "human_review": "pending", "annotation": "agent authored"}
+{"text": "A thin line of ants marches across the floor.", "labels": [], "source": "Original v1 · Piano lessons", "human_review": "pending", "annotation": "agent authored"}
+{"text": "I have to look twice to see what they are carrying.", "labels": [], "source": "Original v1 · Piano lessons", "human_review": "pending", "annotation": "agent authored"}
+{"text": "The music begin again in the next room.", "labels": [[10, 15, "begins", "grammar.agreement"]], "source": "Original v1 · Piano lessons", "human_review": "pending", "annotation": "agent authored"}
+{"text": "We both turn to look.", "labels": [], "source": "Original v1 · Piano lessons", "human_review": "pending", "annotation": "agent authored"}
+{"text": "“That's her song he whispers.", "labels": [[16, 16, ",", "commas.tag_before"]], "source": "Original v1 · Piano lessons", "human_review": "pending", "annotation": "agent authored"}
+{"text": "The piano bench is empty, the keys are moving.", "labels": [[24, 25, ";", "commas.splice"]], "source": "Original v1 · Piano lessons", "human_review": "pending", "annotation": "agent authored"}
+{"text": "My father starts to sing along.", "labels": [], "source": "Original v1 · Piano lessons", "human_review": "pending", "annotation": "agent authored"}
+{"text": "Nobody who was there have ever spoken of it.", "labels": [[21, 25, "has", "grammar.agreement"]], "source": "Original v1 · Piano lessons", "human_review": "pending", "annotation": "agent authored"}
+{"text": "Visitors are required to declare all dreams at the border.", "labels": [], "source": "Original v1 · Port of entry", "human_review": "pending", "annotation": "agent authored"}
+{"text": "One of my passengers have nothing to declare.", "labels": [[21, 25, "has", "grammar.agreement"]], "source": "Original v1 · Port of entry", "human_review": "pending", "annotation": "agent authored"}
+{"text": "He takes off his hat. Two small clouds float out.", "labels": [], "source": "Original v1 · Port of entry", "human_review": "pending", "annotation": "agent authored"}
+{"text": "The customs officer do not smile.", "labels": [[20, 22, "does", "grammar.agreement"]], "source": "Original v1 · Port of entry", "human_review": "pending", "annotation": "agent authored"}
+{"text": "Outside the fence stands five armed guards.", "labels": [[18, 24, "stand", "grammar.agreement"]], "source": "Original v1 · Port of entry", "human_review": "pending", "annotation": "agent authored"}
+{"text": "A guard reads the date on my permit.", "labels": [], "source": "Original v1 · Port of entry", "human_review": "pending", "annotation": "agent authored"}
+{"text": "I lost the original on a bus in the capital.", "labels": [], "source": "Original v1 · Port of entry", "human_review": "pending", "annotation": "agent authored"}
+{"text": "“You could of told me sooner,” he says.", "labels": [], "source": "Original v1 · Port of entry", "human_review": "pending", "annotation": "agent authored"}
+{"text": "I could have, but I didn't.", "labels": [], "source": "Original v1 · Port of entry", "human_review": "pending", "annotation": "agent authored"}
+{"text": "The little clouds has joined together.", "labels": [[18, 21, "have", "grammar.agreement"]], "source": "Original v1 · Port of entry", "human_review": "pending", "annotation": "agent authored"}
+{"text": "A drop of rain darkens my sleeve.", "labels": [], "source": "Original v1 · Port of entry", "human_review": "pending", "annotation": "agent authored"}
+{"text": "It lands on the exact spot where the mayor signed his name.", "labels": [], "source": "Original v1 · Port of entry", "human_review": "pending", "annotation": "agent authored"}
+{"text": "The signature start to run.", "labels": [[14, 19, "starts", "grammar.agreement"]], "source": "Original v1 · Port of entry", "human_review": "pending", "annotation": "agent authored"}
+{"text": "My passenger laughs, the officer reaches for his whistle.", "labels": [[19, 20, ";", "commas.splice"]], "source": "Original v1 · Port of entry", "human_review": "pending", "annotation": "agent authored"}
+{"text": "Behind us a woman begins to pray.", "labels": [], "source": "Original v1 · Port of entry", "human_review": "pending", "annotation": "agent authored"}
+{"text": "I had forgoten the sound of rain.", "labels": [[6, 14, "forgotten", "spelling.dictionary"]], "source": "Original v1 · Port of entry", "human_review": "pending", "annotation": "agent authored"}
+{"text": "The guards lower their rifles and turn their faces to the sky.", "labels": [], "source": "Original v1 · Port of entry", "human_review": "pending", "annotation": "agent authored"}
+{"text": "The river below the bridge were dry an hour ago.", "labels": [[27, 31, "was", "grammar.agreement"]], "source": "Original v1 · Port of entry", "human_review": "pending", "annotation": "agent authored"}
+{"text": "“Come on.” The officer waves us through.", "labels": [], "source": "Original v1 · Port of entry", "human_review": "pending", "annotation": "agent authored"}
+{"text": "We walk the last mile in water up to our knees.", "labels": [], "source": "Original v1 · Port of entry", "human_review": "pending", "annotation": "agent authored"}
+{"text": "The crew are still arguing about the color of the flare.", "labels": [], "source": "Original v1 · The long watch", "human_review": "pending", "annotation": "agent authored"}
+{"text": "Half the deck is under water.", "labels": [], "source": "Original v1 · The long watch", "human_review": "pending", "annotation": "agent authored"}
+{"text": "The lamp above my bunk were swinging when I woke.", "labels": [[23, 27, "was", "grammar.agreement"]], "source": "Original v1 · The long watch", "human_review": "pending", "annotation": "agent authored"}
+{"text": "A white shape follows us at a distance.", "labels": [], "source": "Original v1 · The long watch", "human_review": "pending", "annotation": "agent authored"}
+{"text": "I take the glass from the captain.", "labels": [], "source": "Original v1 · The long watch", "human_review": "pending", "annotation": "agent authored"}
+{"text": "There are letters on it's surface.", "labels": [[21, 25, "its", "punctuation.its_possessive"]], "source": "Original v1 · The long watch", "human_review": "pending", "annotation": "agent authored"}
+{"text": "The captain says its been there since midnight.", "labels": [[17, 20, "it's", "punctuation.its_contraction"]], "source": "Original v1 · The long watch", "human_review": "pending", "annotation": "agent authored"}
+{"text": "I think it has been there much longer.", "labels": [], "source": "Original v1 · The long watch", "human_review": "pending", "annotation": "agent authored"}
+{"text": "One of the sailors has took a photograph.", "labels": [[19, 27, "has taken", "grammar.participle"]], "source": "Original v1 · The long watch", "human_review": "pending", "annotation": "agent authored"}
+{"text": "The photograph shows a long empty stretch of sea.", "labels": [], "source": "Original v1 · The long watch", "human_review": "pending", "annotation": "agent authored"}
+{"text": "A cold, dark room would be a comfort now.", "labels": [], "source": "Original v1 · The long watch", "human_review": "pending", "annotation": "agent authored"}
+{"text": "I close my eyes and count to ten.", "labels": [], "source": "Original v1 · The long watch", "human_review": "pending", "annotation": "agent authored"}
+{"text": "By the time I open them the watch is over.", "labels": [[23, 23, ",", "commas.intro_clause"]], "source": "Original v1 · The long watch", "human_review": "pending", "annotation": "agent authored"}
+{"text": "The glass slips from my hand but the captain catches it before it hits the deck.", "labels": [[28, 28, ",", "commas.compound"]], "source": "Original v1 · The long watch", "human_review": "pending", "annotation": "agent authored"}
+{"text": "His hand is colder then mine.", "labels": [[19, 23, "than", "grammar.then_than"]], "source": "Original v1 · The long watch", "human_review": "pending", "annotation": "agent authored"}
+{"text": "I see the letters again.", "labels": [], "source": "Original v1 · The long watch", "human_review": "pending", "annotation": "agent authored"}
+{"text": "They spell the name of an small island off the coast.", "labels": [[23, 25, "a", "grammar.article"]], "source": "Original v1 · The long watch", "human_review": "pending", "annotation": "agent authored"}
+{"text": "I would of given anything to be there.", "labels": [[2, 10, "would have", "grammar.would_have"]], "source": "Original v1 · The long watch", "human_review": "pending", "annotation": "agent authored"}
+{"text": "The last light goes out. No moon tonight.", "labels": [], "source": "Original v1 · The long watch", "human_review": "pending", "annotation": "agent authored"}
+{"text": "Below us, something knocks on the hull.", "labels": [], "source": "Original v1 · The long watch", "human_review": "pending", "annotation": "agent authored"}
+{"text": "At five the phones began to ring.", "labels": [], "source": "Original v1 · An empty office", "human_review": "pending", "annotation": "agent authored"}
+{"text": "None of us answered.", "labels": [], "source": "Original v1 · An empty office", "human_review": "pending", "annotation": "agent authored"}
+{"text": "The men who had installed them was already on the train home.", "labels": [[31, 34, "were", "grammar.agreement"]], "source": "Original v1 · An empty office", "human_review": "pending", "annotation": "agent authored"}
+{"text": "On the director's desk stood a row of clocks.", "labels": [], "source": "Original v1 · An empty office", "human_review": "pending", "annotation": "agent authored"}
+{"text": "Every clock showed a different time.", "labels": [], "source": "Original v1 · An empty office", "human_review": "pending", "annotation": "agent authored"}
+{"text": "I put my ear to the door and the ringing stopped all at once.", "labels": [[24, 24, ",", "commas.compound"]], "source": "Original v1 · An empty office", "human_review": "pending", "annotation": "agent authored"}
+{"text": "“Go on,” my sister said from the stairs.", "labels": [], "source": "Original v1 · An empty office", "human_review": "pending", "annotation": "agent authored"}
+{"text": "I knew she was afraid.", "labels": [], "source": "Original v1 · An empty office", "human_review": "pending", "annotation": "agent authored"}
+{"text": "The building had began to lean toward the street.", "labels": [[13, 22, "had begun", "grammar.participle"]], "source": "Original v1 · An empty office", "human_review": "pending", "annotation": "agent authored"}
+{"text": "Our coats were still hanging in the hall.", "labels": [], "source": "Original v1 · An empty office", "human_review": "pending", "annotation": "agent authored"}
+{"text": "My sister could of reached hers from the landing.", "labels": [[10, 18, "could have", "grammar.could_have"]], "source": "Original v1 · An empty office", "human_review": "pending", "annotation": "agent authored"}
+{"text": "She left it there.", "labels": [], "source": "Original v1 · An empty office", "human_review": "pending", "annotation": "agent authored"}
+{"text": "A little boy in an red cap stood in the doorway.", "labels": [[16, 18, "a", "grammar.article"]], "source": "Original v1 · An empty office", "human_review": "pending", "annotation": "agent authored"}
+{"text": "He looked at me as if I were his father.", "labels": [], "source": "Original v1 · An empty office", "human_review": "pending", "annotation": "agent authored"}
+{"text": "“Did you call me he asked.", "labels": [[16, 16, "?", "commas.tag_before"]], "source": "Original v1 · An empty office", "human_review": "pending", "annotation": "agent authored"}
+{"text": "I was suppose to be alone that night.", "labels": [[6, 13, "supposed", "grammar.supposed"]], "source": "Original v1 · An empty office", "human_review": "pending", "annotation": "agent authored"}
+{"text": "Then I remembered the letter in my pocket.", "labels": [], "source": "Original v1 · An empty office", "human_review": "pending", "annotation": "agent authored"}
+{"text": "The name on the envelope were the same as mine.", "labels": [[25, 29, "was", "grammar.agreement"]], "source": "Original v1 · An empty office", "human_review": "pending", "annotation": "agent authored"}
+{"text": "I handed it to him without a word.", "labels": [], "source": "Original v1 · An empty office", "human_review": "pending", "annotation": "agent authored"}
+{"text": "The phones began to ring again.", "labels": [], "source": "Original v1 · An empty office", "human_review": "pending", "annotation": "agent authored"}
+{"text": "We keep our summer memories in a box of snow.", "labels": [], "source": "Original v1 · Ice house", "human_review": "pending", "annotation": "agent authored"}
+{"text": "The keys to the box is sewn into my coat.", "labels": [[20, 22, "are", "grammar.agreement"]], "source": "Original v1 · Ice house", "human_review": "pending", "annotation": "agent authored"}
+{"text": "My cousin wants to see the lake again.", "labels": [], "source": "Original v1 · Ice house", "human_review": "pending", "annotation": "agent authored"}
+{"text": "I tell her the lake is gone.", "labels": [], "source": "Original v1 · Ice house", "human_review": "pending", "annotation": "agent authored"}
+{"text": "“Just for a minute.” she says.", "labels": [[18, 19, ",", "dialogue.tag_punctuation"]], "source": "Original v1 · Ice house", "human_review": "pending", "annotation": "agent authored"}
+{"text": "The door that leads to the cellar open inward.", "labels": [[34, 38, "opens", "grammar.agreement"]], "source": "Original v1 · Ice house", "human_review": "pending", "annotation": "agent authored"}
+{"text": "Two brass hooks hold back a yellow curtain.", "labels": [], "source": "Original v1 · Ice house", "human_review": "pending", "annotation": "agent authored"}
+{"text": "A smell of roses come through the gap.", "labels": [[17, 21, "comes", "grammar.agreement"]], "source": "Original v1 · Ice house", "human_review": "pending", "annotation": "agent authored"}
+{"text": "I turn the key twice.", "labels": [], "source": "Original v1 · Ice house", "human_review": "pending", "annotation": "agent authored"}
+{"text": "Inside, a little girl in a green dress is laughing.", "labels": [], "source": "Original v1 · Ice house", "human_review": "pending", "annotation": "agent authored"}
+{"text": "The children at the edge of the lake has never seen a boat.", "labels": [[37, 40, "have", "grammar.agreement"]], "source": "Original v1 · Ice house", "human_review": "pending", "annotation": "agent authored"}
+{"text": "My cousin give them a wave.", "labels": [[10, 14, "gives", "grammar.agreement"]], "source": "Original v1 · Ice house", "human_review": "pending", "annotation": "agent authored"}
+{"text": "If the snow melts we will have to start again.", "labels": [[17, 17, ",", "commas.intro_clause"]], "source": "Original v1 · Ice house", "human_review": "pending", "annotation": "agent authored"}
+{"text": "“Close it,” I say. “Please.”", "labels": [], "source": "Original v1 · Ice house", "human_review": "pending", "annotation": "agent authored"}
+{"text": "The room is warmer then it was a minute ago.", "labels": [[19, 23, "than", "grammar.then_than"]], "source": "Original v1 · Ice house", "human_review": "pending", "annotation": "agent authored"}
+{"text": "One hinge have come loose.", "labels": [[10, 14, "has", "grammar.agreement"]], "source": "Original v1 · Ice house", "human_review": "pending", "annotation": "agent authored"}
+{"text": "We push together until the lock clicks.", "labels": [], "source": "Original v1 · Ice house", "human_review": "pending", "annotation": "agent authored"}
+{"text": "I put the keys back in my pocket.", "labels": [], "source": "Original v1 · Ice house", "human_review": "pending", "annotation": "agent authored"}
+{"text": "My cousin takes a deep breth and lets it out slowly.", "labels": [[23, 28, "breath", "spelling.dictionary"]], "source": "Original v1 · Ice house", "human_review": "pending", "annotation": "agent authored"}
+{"text": "There is sand in her shoes.", "labels": [], "source": "Original v1 · Ice house", "human_review": "pending", "annotation": "agent authored"}

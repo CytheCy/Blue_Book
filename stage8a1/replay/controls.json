@@ -1,0 +1,722 @@
+{
+  "spelling.dictionary": {
+    "positive": "The mispelled word.",
+    "positive_count": 1,
+    "negative": "The misspelled word.",
+    "negative_count": 0
+  },
+  "commas.compound": {
+    "positive": "The sentinel opens the heavy gate and the children run into the courtyard.",
+    "positive_count": 1,
+    "negative": "The sentinel opens the heavy gate and walks into the courtyard.",
+    "negative_count": 0
+  },
+  "commas.splice": {
+    "positive": "The guard was tired, he was hungry.",
+    "positive_count": 1,
+    "negative": "The guard was tired, but he kept walking.",
+    "negative_count": 0
+  },
+  "commas.intro_clause": {
+    "positive": "When the lights fail we light candles.",
+    "positive_count": 1,
+    "negative": "We light candles when the lights fail.",
+    "negative_count": 0
+  },
+  "commas.intro_phrase": {
+    "positive": "Smiling at the nervous children he opened the gate.",
+    "positive_count": 1,
+    "negative": "Smiling at the nervous children, he opened the gate.",
+    "negative_count": 0
+  },
+  "commas.serial": {
+    "positive": "She gathers copper, silver and gold.",
+    "positive_count": 1,
+    "negative": "She gathers copper, silver, and gold.",
+    "negative_count": 0
+  },
+  "commas.series": {
+    "positive": "She found keys coins two lamps and a coat.",
+    "positive_count": 2,
+    "negative": "She found keys, coins, two lamps and a coat.",
+    "negative_count": 0
+  },
+  "commas.supplement": {
+    "positive": "The machine, which was damaged stopped.",
+    "positive_count": 1,
+    "negative": "The machine that was damaged stopped.",
+    "negative_count": 0
+  },
+  "commas.appositive": {
+    "positive": "The harp, Mae’s only treasure falls.",
+    "positive_count": 1,
+    "negative": "The harp, Mae’s only treasure, falls.",
+    "negative_count": 0
+  },
+  "commas.address": {
+    "positive": "Listen carefully Mara.",
+    "positive_count": 1,
+    "negative": "Mara listens carefully.",
+    "negative_count": 0
+  },
+  "commas.response": {
+    "positive": "Yes I can hear you.",
+    "positive_count": 1,
+    "negative": "No lantern survived.",
+    "negative_count": 0
+  },
+  "commas.transition": {
+    "positive": "However the guard was awake.",
+    "positive_count": 1,
+    "negative": "However hard she tried, it stayed shut.",
+    "negative_count": 0
+  },
+  "commas.tag_before": {
+    "positive": "“I found the key” she said.",
+    "positive_count": 1,
+    "negative": "“I found the key.” She smiled.",
+    "negative_count": 0
+  },
+  "commas.tag_after": {
+    "positive": "She said “We can leave now.”",
+    "positive_count": 1,
+    "negative": "She said that “we can leave now.”",
+    "negative_count": 0
+  },
+  "commas.subject": {
+    "positive": "The keeper, climbed the stairs, his boots echoing.",
+    "positive_count": 1,
+    "negative": "The keeper climbed the stairs, his boots echoing.",
+    "negative_count": 0
+  },
+  "commas.date": {
+    "positive": "On March 12 2140 the ship vanished.",
+    "positive_count": 1,
+    "negative": "In March 2140 the ship vanished.",
+    "negative_count": 0
+  },
+  "commas.suffix": {
+    "positive": "Dorian Vale, Jr. arrived.",
+    "positive_count": 1,
+    "negative": "Dorian Vale Jr. arrived.",
+    "negative_count": 0
+  },
+  "commas.tag_question": {
+    "positive": "He is ready isn’t he?",
+    "positive_count": 1,
+    "negative": "He is ready, isn’t he?",
+    "negative_count": 0
+  },
+  "commas.verb_object": {
+    "positive": "He lifted, his heavy pack.",
+    "positive_count": 1,
+    "negative": "He lifted his heavy pack.",
+    "negative_count": 0
+  },
+  "commas.preposition_object": {
+    "positive": "A wave crashed against, the tower.",
+    "positive_count": 1,
+    "negative": "A wave crashed against the tower.",
+    "negative_count": 0
+  },
+  "commas.modifier": {
+    "positive": "She wore a heavy, coat.",
+    "positive_count": 1,
+    "negative": "She wore a heavy coat.",
+    "negative_count": 0
+  },
+  "commas.predicate": {
+    "positive": "She opened the door, and closed it.",
+    "positive_count": 1,
+    "negative": "She opened the door, and her brother closed it.",
+    "negative_count": 0
+  },
+  "punctuation.period_abbreviation": {
+    "positive": "He called Dr.. Vale.",
+    "positive_count": 1,
+    "negative": "Dr. Vale weighs 3.5 kilograms.",
+    "negative_count": 0
+  },
+  "punctuation.question_period": {
+    "positive": "Who called?.",
+    "positive_count": 1,
+    "negative": "Who called?",
+    "negative_count": 0
+  },
+  "punctuation.direct_question": {
+    "positive": "Where are you going.",
+    "positive_count": 1,
+    "negative": "She knows where you are going.",
+    "negative_count": 0
+  },
+  "punctuation.indirect_question": {
+    "positive": "She asks where he is going?",
+    "positive_count": 1,
+    "negative": "Where is he going?",
+    "negative_count": 0
+  },
+  "punctuation.exclamation_period": {
+    "positive": "Run!.",
+    "positive_count": 1,
+    "negative": "Run!!",
+    "negative_count": 0
+  },
+  "punctuation.exclamation_comma": {
+    "positive": "“Run!,” she shouted.",
+    "positive_count": 1,
+    "negative": "“Run!” She opened the gate.",
+    "negative_count": 0
+  },
+  "punctuation.semicolon_dependent": {
+    "positive": "The lamp fails; because the wire is broken.",
+    "positive_count": 1,
+    "negative": "We met in Reno, Nevada; and Salem, Oregon.",
+    "negative_count": 0
+  },
+  "punctuation.semicolon_transition": {
+    "positive": "The lamp fails; however the door opens.",
+    "positive_count": 1,
+    "negative": "The lamp fails; however, the door opens.",
+    "negative_count": 0
+  },
+  "punctuation.colon_object": {
+    "positive": "She needs: batteries, wire, and tools.",
+    "positive_count": 1,
+    "negative": "She needs three things: batteries, wire, and tools.",
+    "negative_count": 0
+  },
+  "punctuation.its_contraction": {
+    "positive": "Its raining.",
+    "positive_count": 1,
+    "negative": "Its rain collector failed.",
+    "negative_count": 0
+  },
+  "punctuation.its_possessive": {
+    "positive": "It lost it's battery.",
+    "positive_count": 1,
+    "negative": "It lost its battery.",
+    "negative_count": 0
+  },
+  "punctuation.pronoun_possessive": {
+    "positive": "The lamp is your's.",
+    "positive_count": 1,
+    "negative": "The lamp is yours.",
+    "negative_count": 0
+  },
+  "punctuation.quote_period": {
+    "positive": "“I waited”.",
+    "positive_count": 1,
+    "negative": "“I waited.”",
+    "negative_count": 0
+  },
+  "punctuation.quote_comma": {
+    "positive": "“Wait”, she said.",
+    "positive_count": 1,
+    "negative": "“Wait,” she said.",
+    "negative_count": 0
+  },
+  "punctuation.question_comma": {
+    "positive": "“Who?”, she asked.",
+    "positive_count": 1,
+    "negative": "“Who?” she asked.",
+    "negative_count": 0
+  },
+  "punctuation.quote_unmatched": {
+    "positive": "“I waited.",
+    "positive_count": 1,
+    "negative": "“I waited.”",
+    "negative_count": 0
+  },
+  "punctuation.delimiter": {
+    "positive": "She waited (by the door].",
+    "positive_count": 1,
+    "negative": "She waited (by the door).",
+    "negative_count": 0
+  },
+  "punctuation.parenthesis_period": {
+    "positive": "She waited (by the door.)",
+    "positive_count": 1,
+    "negative": "She waited (by the door).",
+    "negative_count": 0
+  },
+  "punctuation.hyphen_adverb": {
+    "positive": "A highly-advanced machine waits.",
+    "positive_count": 1,
+    "negative": "A friendly-looking machine waits.",
+    "negative_count": 0
+  },
+  "punctuation.hyphen_age": {
+    "positive": "A five year old child waits.",
+    "positive_count": 1,
+    "negative": "The child is five years old.",
+    "negative_count": 0
+  },
+  "punctuation.hyphen_number": {
+    "positive": "She counted twenty three lamps.",
+    "positive_count": 1,
+    "negative": "She counted twenty-three lamps.",
+    "negative_count": 0
+  },
+  "punctuation.dash_spacing": {
+    "positive": "She waits — silently.",
+    "positive_count": 1,
+    "negative": "She waits—silently.",
+    "negative_count": 0
+  },
+  "punctuation.range_dash": {
+    "positive": "They lived there in 2100-2110.",
+    "positive_count": 1,
+    "negative": "They lived there in 2100–2110.",
+    "negative_count": 0
+  },
+  "punctuation.ellipsis_count": {
+    "positive": "“Well.. perhaps.”",
+    "positive_count": 1,
+    "negative": "“Well.... Perhaps.”",
+    "negative_count": 0
+  },
+  "punctuation.ellipsis_form": {
+    "positive": "“Well... perhaps.”",
+    "positive_count": 1,
+    "negative": "“Well… perhaps.”",
+    "negative_count": 0
+  },
+  "punctuation.spacing": {
+    "positive": "She waits.  He sleeps.",
+    "positive_count": 1,
+    "negative": "She waits. He sleeps.",
+    "negative_count": 0
+  },
+  "punctuation.missing_period": {
+    "positive": "The guard opens the heavy door",
+    "positive_count": 1,
+    "negative": "The guard opens the heavy door.",
+    "negative_count": 0
+  },
+  "punctuation.hyphen_compound": {
+    "positive": "A four legged drone.",
+    "positive_count": 1,
+    "negative": "A four-legged drone.",
+    "negative_count": 0
+  },
+  "grammar.agreement": {
+    "positive": "The container of batteries are cold.",
+    "positive_count": 1,
+    "negative": "The container of batteries is cold.",
+    "negative_count": 0
+  },
+  "grammar.existential": {
+    "positive": "There was three guards outside.",
+    "positive_count": 1,
+    "negative": "There were three guards outside.",
+    "negative_count": 0
+  },
+  "grammar.participle": {
+    "positive": "She had wrote the warning.",
+    "positive_count": 1,
+    "negative": "She had written the warning.",
+    "negative_count": 0
+  },
+  "grammar.modal_base": {
+    "positive": "The robot can moves independently.",
+    "positive_count": 1,
+    "negative": "The robot can move independently.",
+    "negative_count": 0
+  },
+  "grammar.do_base": {
+    "positive": "She didn't went outside.",
+    "positive_count": 1,
+    "negative": "She didn't go outside.",
+    "negative_count": 0
+  },
+  "grammar.progressive": {
+    "positive": "He is walk toward the hatch.",
+    "positive_count": 1,
+    "negative": "He is walking toward the hatch.",
+    "negative_count": 0
+  },
+  "grammar.subject_case": {
+    "positive": "Him and Jill enter the room.",
+    "positive_count": 1,
+    "negative": "He and Jill enter the room.",
+    "negative_count": 0
+  },
+  "grammar.object_case": {
+    "positive": "The robot follows Jeffrey and I.",
+    "positive_count": 1,
+    "negative": "The robot follows Jeffrey and me.",
+    "negative_count": 0
+  },
+  "grammar.reflexive": {
+    "positive": "The robots repair itself.",
+    "positive_count": 1,
+    "negative": "The robots repair themselves.",
+    "negative_count": 0
+  },
+  "grammar.who_subject": {
+    "positive": "Whomever needs it may enter.",
+    "positive_count": 1,
+    "negative": "Whoever needs it may enter.",
+    "negative_count": 0
+  },
+  "grammar.whom_formal": {
+    "positive": "To who does it belong?",
+    "positive_count": 1,
+    "negative": "To whom does it belong?",
+    "negative_count": 0
+  },
+  "grammar.comparison": {
+    "positive": "This is the most fastest robot.",
+    "positive_count": 1,
+    "negative": "This is the fastest robot.",
+    "negative_count": 0
+  },
+  "grammar.article": {
+    "positive": "She waits a hour.",
+    "positive_count": 1,
+    "negative": "She waits an hour.",
+    "negative_count": 0
+  },
+  "grammar.demonstrative": {
+    "positive": "This machines are broken.",
+    "positive_count": 1,
+    "negative": "These machines are broken.",
+    "negative_count": 0
+  },
+  "grammar.could_have": {
+    "positive": "She could of repaired it.",
+    "positive_count": 1,
+    "negative": "She could have repaired it.",
+    "negative_count": 0
+  },
+  "grammar.should_have": {
+    "positive": "She should of repaired it.",
+    "positive_count": 1,
+    "negative": "She should have repaired it.",
+    "negative_count": 0
+  },
+  "grammar.would_have": {
+    "positive": "She would of repaired it.",
+    "positive_count": 1,
+    "negative": "She would have repaired it.",
+    "negative_count": 0
+  },
+  "grammar.parallel": {
+    "positive": "She enjoys reading, writing, and to swim.",
+    "positive_count": 1,
+    "negative": "She enjoys reading, writing, and swimming.",
+    "negative_count": 0
+  },
+  "grammar.double_negative": {
+    "positive": "I don't have no batteries.",
+    "positive_count": 1,
+    "negative": "I don't have any batteries.",
+    "negative_count": 0
+  },
+  "grammar.fragment": {
+    "positive": "Because the door opens.",
+    "positive_count": 1,
+    "negative": "The door opens because she enters.",
+    "negative_count": 0
+  },
+  "grammar.redundant_at": {
+    "positive": "Where is she at?",
+    "positive_count": 1,
+    "negative": "Where is she?",
+    "negative_count": 0
+  },
+  "grammar.their": {
+    "positive": "Their going to the tower.",
+    "positive_count": 1,
+    "negative": "They're going to the tower.",
+    "negative_count": 0
+  },
+  "grammar.your": {
+    "positive": "Your holding the wrong container.",
+    "positive_count": 1,
+    "negative": "You're holding the wrong container.",
+    "negative_count": 0
+  },
+  "grammar.then_than": {
+    "positive": "The box is larger then the other one.",
+    "positive_count": 1,
+    "negative": "The box is larger than the other one.",
+    "negative_count": 0
+  },
+  "grammar.to_too": {
+    "positive": "The box is to heavy to move.",
+    "positive_count": 1,
+    "negative": "The box is too heavy to move.",
+    "negative_count": 0
+  },
+  "grammar.reflexive_case": {
+    "positive": "Please give the container to myself.",
+    "positive_count": 1,
+    "negative": "Please give the container to me.",
+    "negative_count": 0
+  },
+  "grammar.fused": {
+    "positive": "The door opens she enters.",
+    "positive_count": 1,
+    "negative": "The door opens; she enters.",
+    "negative_count": 0
+  },
+  "grammar.passed": {
+    "positive": "She ran passed a pier.",
+    "positive_count": 1,
+    "negative": "She ran past a pier.",
+    "negative_count": 0
+  },
+  "grammar.supposed": {
+    "positive": "You are suppose to wait.",
+    "positive_count": 1,
+    "negative": "You are supposed to wait.",
+    "negative_count": 0
+  },
+  "grammar.lose": {
+    "positive": "We might loose sight of land.",
+    "positive_count": 1,
+    "negative": "We might lose sight of land.",
+    "negative_count": 0
+  },
+  "grammar.affect": {
+    "positive": "It might effect our equipment.",
+    "positive_count": 1,
+    "negative": "It might effect a change.",
+    "negative_count": 0
+  },
+  "grammar.whose": {
+    "positive": "Whose wearing my hat?",
+    "positive_count": 1,
+    "negative": "Who's wearing my hat?",
+    "negative_count": 0
+  },
+  "grammar.were": {
+    "positive": "Were going home.",
+    "positive_count": 1,
+    "negative": "We're going home.",
+    "negative_count": 0
+  },
+  "dialogue.tag_punctuation": {
+    "positive": "“I understand.” she says.",
+    "positive_count": 1,
+    "negative": "“In a minute,” he answers.",
+    "negative_count": 0
+  },
+  "dialogue.tag_capitalization": {
+    "positive": "“Ready?” She asks.",
+    "positive_count": 1,
+    "negative": "“Are we lost?” She checks the map.",
+    "negative_count": 0
+  },
+  "dialogue.beat_punctuation": {
+    "positive": "“Ready,” she closes the door.",
+    "positive_count": 1,
+    "negative": "“Listen,” she whispers.",
+    "negative_count": 0
+  },
+  "dialogue.beat_capitalization": {
+    "positive": "“Ready?” she opens the door.",
+    "positive_count": 1,
+    "negative": "“Is that you?” he asks.",
+    "negative_count": 0
+  },
+  "dialogue.opening": {
+    "positive": "Jill says, “hello.”",
+    "positive_count": 1,
+    "negative": "“I wonder,” she says, “if he knows.”",
+    "negative_count": 0
+  },
+  "dialogue.resumption": {
+    "positive": "“I thought,” she says, “You were leaving.”",
+    "positive_count": 1,
+    "negative": "“I wonder,” she says, “if he knows.”",
+    "negative_count": 0
+  },
+  "dialogue.tags_after": {
+    "positive": "“Ready,” Jill says.",
+    "positive_count": 1,
+    "negative": "“No.” She turns away.",
+    "negative_count": 0
+  },
+  "dialogue.tags_before": {
+    "positive": "Jill says, “Ready.”",
+    "positive_count": 1,
+    "negative": "“Come in,” he whispers.",
+    "negative_count": 0
+  },
+  "dialogue.tags_interrupt": {
+    "positive": "“I thought,” she says, “you were leaving.”",
+    "positive_count": 1,
+    "negative": "“I might,” she says. “I might not.”",
+    "negative_count": 0
+  },
+  "dialogue.repeated_tags": {
+    "positive": "“One,” she says. “Two,” she says. “Three,” she says.",
+    "positive_count": 1,
+    "negative": "“Left,” she says. “Right,” he replies.",
+    "negative_count": 0
+  },
+  "dialogue.beats_before": {
+    "positive": "“Ready,” Jill says.",
+    "positive_count": 1,
+    "negative": "He opens the hatch. “Go.”",
+    "negative_count": 0
+  },
+  "dialogue.speakers": {
+    "positive": "“Yes,” Jill says. “No,” Jeffrey replies.",
+    "positive_count": 1,
+    "negative": "“Yes,” Mary says. “Yes,” Mary repeats.",
+    "negative_count": 0
+  },
+  "style.filter": {
+    "positive": "Jeffrey sees a robot standing beside the door.",
+    "positive_count": 1,
+    "negative": "The stone feels cold.",
+    "negative_count": 0
+  },
+  "style.weasel": {
+    "positive": "Perhaps the signal will return.",
+    "positive_count": 1,
+    "negative": "The weather is certain to change.",
+    "negative_count": 0
+  },
+  "style.filler": {
+    "positive": "The robot is very tall.",
+    "positive_count": 1,
+    "negative": "The bus just arrived.",
+    "negative_count": 0
+  },
+  "style.passive": {
+    "positive": "The container is opened by Jeffrey.",
+    "positive_count": 1,
+    "negative": "He has locked the gate.",
+    "negative_count": 0
+  },
+  "style.speech_adverb": {
+    "positive": "“Leave,” she says angrily.",
+    "positive_count": 1,
+    "negative": "“Wait.” She walks slowly.",
+    "negative_count": 0
+  },
+  "style.action_adverb": {
+    "positive": "She walks slowly.",
+    "positive_count": 1,
+    "negative": "“Hush,” she whispers softly.",
+    "negative_count": 0
+  },
+  "style.ly_adverb": {
+    "positive": "She walks slowly.",
+    "positive_count": 1,
+    "negative": "The lovely old steps creak.",
+    "negative_count": 0
+  },
+  "style.stacked_adverbs": {
+    "positive": "She walks very slowly.",
+    "positive_count": 1,
+    "negative": "She walks slowly but steadily.",
+    "negative_count": 0
+  },
+  "style.intensifier": {
+    "positive": "She is really tired.",
+    "positive_count": 1,
+    "negative": "The water is cold.",
+    "negative_count": 0
+  },
+  "style.redundant_adverb": {
+    "positive": "They whisper quietly.",
+    "positive_count": 1,
+    "negative": "They whisper urgently.",
+    "negative_count": 0
+  },
+  "style.redundancy": {
+    "positive": "She will return back.",
+    "positive_count": 1,
+    "negative": "She will return tomorrow.",
+    "negative_count": 0
+  },
+  "style.duplicate": {
+    "positive": "She opens the the door.",
+    "positive_count": 1,
+    "negative": "They had had enough.",
+    "negative_count": 0
+  },
+  "style.repetition": {
+    "positive": "The container opens. A container falls. Another container breaks.",
+    "positive_count": 1,
+    "negative": "A window opens. Another window closes.",
+    "negative_count": 0
+  },
+  "style.phrase_repetition": {
+    "positive": "The metal container opens. The metal container falls.",
+    "positive_count": 1,
+    "negative": "A silver key fits. A silver lock clicks.",
+    "negative_count": 0
+  },
+  "style.openings": {
+    "positive": "She opens doors. She opens boxes. She opens hatches.",
+    "positive_count": 1,
+    "negative": "I know her. I know him.",
+    "negative_count": 0
+  },
+  "style.weak": {
+    "positive": "Jeffrey begins to walk.",
+    "positive_count": 1,
+    "negative": "She climbs the ladder.",
+    "negative_count": 0
+  },
+  "style.length": {
+    "positive": "She opens the door and walks into the silent empty room.",
+    "positive_count": 1,
+    "negative": "She opens the door.",
+    "negative_count": 0
+  },
+  "style.fragment": {
+    "positive": "A large metal container beside the door.",
+    "positive_count": 1,
+    "negative": "The box on the table rattles.",
+    "negative_count": 0
+  },
+  "style.contractions": {
+    "positive": "They are not leaving.",
+    "positive_count": 1,
+    "negative": "“Yes, I am.”",
+    "negative_count": 0
+  },
+  "style.avoid_contractions": {
+    "positive": "They aren't leaving.",
+    "positive_count": 1,
+    "negative": "A guard found the captain’s boots.",
+    "negative_count": 0
+  },
+  "style.tense": {
+    "positive": "Jeffrey opens the door and walked inside.",
+    "positive_count": 1,
+    "negative": "She remembers what happened yesterday.",
+    "negative_count": 0
+  },
+  "style.emotion": {
+    "positive": "She feels nervous.",
+    "positive_count": 1,
+    "negative": "He swallowed hard.",
+    "negative_count": 0
+  },
+  "style.cliche": {
+    "positive": "The metal is cold as ice.",
+    "positive_count": 1,
+    "negative": "The ice crackles beneath us.",
+    "negative_count": 0
+  },
+  "style.wordiness": {
+    "positive": "She waits in order to see.",
+    "positive_count": 1,
+    "negative": "She waits to see.",
+    "negative_count": 0
+  },
+  "style.exclamations": {
+    "positive": "Run!!",
+    "positive_count": 1,
+    "negative": "“Watch out!”",
+    "negative_count": 0
+  }
+}

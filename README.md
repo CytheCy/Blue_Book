@@ -141,3 +141,7 @@ Stage 6 deterministic engineering is closed. Stage 7 awaits explicit authorizati
 ## Stage 8A deterministic refinement
 
 Open the [Stage 8A report](stage8a/README.md) for results, limitations, reproduction commands and links to the [original passage](stage8a/original.txt), [reference edit](stage8a/corrected.txt), [diagnostic comparison](stage8a/diagnostic.md) and [rule inventory](stage8a/rules.md). The production engine remains local and GUI-independent.
+
+## Stage 8A.1 targeted accuracy improvements
+
+The [completion report](stage8a1/README.md) links to the [91-case inventory](stage8a1/misses.jsonl), [accuracy evaluation](stage8a1/accuracy.md), [correction review](stage8a1/editorial-audit.md), [spelling benchmark](stage8a1/spelling.md) and [reproduction guide](stage8a1/verification.md).

@@ -1,0 +1,4085 @@
+[
+ {
+  "adjacent": {
+   "n": 51,
+   "top": [
+    49,
+    51,
+    51
+   ],
+   "mrr": 0.9803921568627451,
+   "missing": 0,
+   "flags": 51,
+   "median_ms": 14.75545,
+   "p95_ms": 20.968418
+  },
+  "apostrophe": {
+   "n": 3,
+   "top": [
+    2,
+    2,
+    2
+   ],
+   "mrr": 0.6666666666666666,
+   "missing": 1,
+   "flags": 3,
+   "median_ms": 7.939203,
+   "p95_ms": 18.646831
+  },
+  "capitalization": {
+   "n": 3,
+   "top": [
+    3,
+    3,
+    3
+   ],
+   "mrr": 1.0,
+   "missing": 0,
+   "flags": 3,
+   "median_ms": 14.223433,
+   "p95_ms": 18.065772
+  },
+  "context": {
+   "n": 4,
+   "top": [
+    0,
+    0,
+    0
+   ],
+   "mrr": 0,
+   "missing": 4,
+   "flags": 0,
+   "median_ms": 0.226014,
+   "p95_ms": 0.244946
+  },
+  "contraction": {
+   "n": 5,
+   "top": [
+    2,
+    3,
+    4
+   ],
+   "mrr": 0.5733333333333334,
+   "missing": 0,
+   "flags": 5,
+   "median_ms": 10.407029,
+   "p95_ms": 14.776422
+  },
+  "double": {
+   "n": 7,
+   "top": [
+    6,
+    6,
+    6
+   ],
+   "mrr": 0.8571428571428571,
+   "missing": 1,
+   "flags": 7,
+   "median_ms": 16.20108,
+   "p95_ms": 19.416657
+  },
+  "extra": {
+   "n": 48,
+   "top": [
+    47,
+    48,
+    48
+   ],
+   "mrr": 0.9895833333333334,
+   "missing": 0,
+   "flags": 48,
+   "median_ms": 16.699671,
+   "p95_ms": 24.605497
+  },
+  "fiction": {
+   "n": 1,
+   "top": [
+    0,
+    0,
+    0
+   ],
+   "mrr": 0,
+   "missing": 1,
+   "flags": 1,
+   "median_ms": 12.922051,
+   "p95_ms": 12.922051
+  },
+  "hyphen": {
+   "n": 3,
+   "top": [
+    2,
+    2,
+    2
+   ],
+   "mrr": 0.6666666666666666,
+   "missing": 1,
+   "flags": 3,
+   "median_ms": 20.818622,
+   "p95_ms": 25.936337
+  },
+  "missing": {
+   "n": 53,
+   "top": [
+    40,
+    49,
+    50
+   ],
+   "mrr": 0.8276729559748428,
+   "missing": 3,
+   "flags": 52,
+   "median_ms": 11.251099,
+   "p95_ms": 19.681553
+  },
+  "phonetic": {
+   "n": 3,
+   "top": [
+    0,
+    0,
+    0
+   ],
+   "mrr": 0,
+   "missing": 3,
+   "flags": 3,
+   "median_ms": 5.64516,
+   "p95_ms": 5.772229
+  },
+  "possessive": {
+   "n": 2,
+   "top": [
+    1,
+    1,
+    1
+   ],
+   "mrr": 0.5,
+   "missing": 1,
+   "flags": 2,
+   "median_ms": 16.5528725,
+   "p95_ms": 16.897511
+  },
+  "proper": {
+   "n": 3,
+   "top": [
+    3,
+    3,
+    3
+   ],
+   "mrr": 1.0,
+   "missing": 0,
+   "flags": 3,
+   "median_ms": 16.109623,
+   "p95_ms": 24.448714
+  },
+  "repeat": {
+   "n": 53,
+   "top": [
+    53,
+    53,
+    53
+   ],
+   "mrr": 1.0,
+   "missing": 0,
+   "flags": 53,
+   "median_ms": 16.658875,
+   "p95_ms": 22.399363
+  },
+  "spacing": {
+   "n": 4,
+   "top": [
+    3,
+    4,
+    4
+   ],
+   "mrr": 0.8333333333333334,
+   "missing": 0,
+   "flags": 4,
+   "median_ms": 15.365925,
+   "p95_ms": 19.201516
+  },
+  "transposition": {
+   "n": 49,
+   "top": [
+    48,
+    48,
+    48
+   ],
+   "mrr": 0.9795918367346939,
+   "missing": 1,
+   "flags": 49,
+   "median_ms": 13.882206,
+   "p95_ms": 22.981146
+  },
+  "valid": {
+   "n": 12,
+   "top": [
+    0,
+    0,
+    0
+   ],
+   "mrr": 0,
+   "missing": 12,
+   "flags": 0,
+   "median_ms": 0.1962825,
+   "p95_ms": 0.309649
+  },
+  "vowels": {
+   "n": 4,
+   "top": [
+    4,
+    4,
+    4
+   ],
+   "mrr": 1.0,
+   "missing": 0,
+   "flags": 4,
+   "median_ms": 17.1011925,
+   "p95_ms": 20.344882
+  },
+  "errors": {
+   "n": 292,
+   "top": [
+    263,
+    277,
+    279
+   ],
+   "mrr": 0.9231735159817351,
+   "missing": 12,
+   "flags": 291,
+   "median_ms": 15.2642785,
+   "p95_ms": 22.17973
+  }
+ },
+ [
+  {
+   "kind": "extra",
+   "input": "meonitor",
+   "expected": "monitor",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "monitor"
+   ],
+   "ms": 48.230189
+  },
+  {
+   "kind": "repeat",
+   "input": "summmer",
+   "expected": "summer",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "summer",
+    "summoner",
+    "rummer",
+    "mummer"
+   ],
+   "ms": 16.658875
+  },
+  {
+   "kind": "transposition",
+   "input": "teh",
+   "expected": "the",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "the",
+    "eh",
+    "tech",
+    "tee",
+    "tea",
+    "ten",
+    "tel",
+    "ted"
+   ],
+   "ms": 6.320794
+  },
+  {
+   "kind": "valid",
+   "input": "twenty-one",
+   "expected": "twenty-one",
+   "rank": 0,
+   "flag": false,
+   "choices": [],
+   "ms": 0.295051
+  },
+  {
+   "kind": "adjacent",
+   "input": "shelbes",
+   "expected": "shelves",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "shelves",
+    "shells"
+   ],
+   "ms": 17.774977
+  },
+  {
+   "kind": "transposition",
+   "input": "sunhsine",
+   "expected": "sunshine",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "sunshine",
+    "sunshiny"
+   ],
+   "ms": 22.000385
+  },
+  {
+   "kind": "transposition",
+   "input": "doctro",
+   "expected": "doctor",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "doctor",
+    "doctrine"
+   ],
+   "ms": 13.619518
+  },
+  {
+   "kind": "missing",
+   "input": "sttion",
+   "expected": "station",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "station",
+    "striation"
+   ],
+   "ms": 15.888649
+  },
+  {
+   "kind": "context",
+   "input": "their",
+   "expected": "their",
+   "rank": 0,
+   "flag": false,
+   "choices": [],
+   "ms": 0.244946
+  },
+  {
+   "kind": "adjacent",
+   "input": "floeer",
+   "expected": "flower",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "flower",
+    "floe er",
+    "floe-er",
+    "floe"
+   ],
+   "ms": 13.868174
+  },
+  {
+   "kind": "extra",
+   "input": "sheluves",
+   "expected": "shelves",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "shelves",
+    "shelve"
+   ],
+   "ms": 20.924081
+  },
+  {
+   "kind": "repeat",
+   "input": "enggineer",
+   "expected": "engineer",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "engineer",
+    "energizer",
+    "engine",
+    "sneering"
+   ],
+   "ms": 22.399363
+  },
+  {
+   "kind": "spacing",
+   "input": "eachother",
+   "expected": "each other",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "each other",
+    "each-other",
+    "headteacher",
+    "teacher"
+   ],
+   "ms": 19.201516
+  },
+  {
+   "kind": "repeat",
+   "input": "gaarden",
+   "expected": "garden",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "garden",
+    "warden"
+   ],
+   "ms": 13.711876
+  },
+  {
+   "kind": "missing",
+   "input": "sleping",
+   "expected": "sleeping",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "sleeping",
+    "seeping",
+    "sloping",
+    "slewing",
+    "slipping"
+   ],
+   "ms": 14.551149
+  },
+  {
+   "kind": "adjacent",
+   "input": "mrssage",
+   "expected": "message",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "message",
+    "massage",
+    "dressage"
+   ],
+   "ms": 13.370869
+  },
+  {
+   "kind": "apostrophe",
+   "input": "ca'nt",
+   "expected": "can't",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "can't",
+    "cant"
+   ],
+   "ms": 7.939203
+  },
+  {
+   "kind": "repeat",
+   "input": "stairrcase",
+   "expected": "staircase",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "staircase",
+    "StairMaster"
+   ],
+   "ms": 19.588153
+  },
+  {
+   "kind": "repeat",
+   "input": "reeading",
+   "expected": "reading",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "reading",
+    "rereading",
+    "readying"
+   ],
+   "ms": 17.10314
+  },
+  {
+   "kind": "apostrophe",
+   "input": "do’nt",
+   "expected": "don’t",
+   "rank": 0,
+   "flag": true,
+   "choices": [
+    "don't"
+   ],
+   "ms": 7.658619
+  },
+  {
+   "kind": "adjacent",
+   "input": "adbenture",
+   "expected": "adventure",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "adventure",
+    "debenture"
+   ],
+   "ms": 18.10761
+  },
+  {
+   "kind": "extra",
+   "input": "caalendar",
+   "expected": "calendar",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "calendar",
+    "legendary"
+   ],
+   "ms": 18.445855
+  },
+  {
+   "kind": "repeat",
+   "input": "flowwer",
+   "expected": "flower",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "flower",
+    "follower",
+    "overflow",
+    "lower"
+   ],
+   "ms": 12.931702
+  },
+  {
+   "kind": "missing",
+   "input": "preset",
+   "expected": "present",
+   "rank": 0,
+   "flag": false,
+   "choices": [],
+   "ms": 0.190466
+  },
+  {
+   "kind": "missing",
+   "input": "kithen",
+   "expected": "kitchen",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "kitchen",
+    "kitten",
+    "kit hen",
+    "kit-hen",
+    "kith en",
+    "kith-en",
+    "kith"
+   ],
+   "ms": 10.99461
+  },
+  {
+   "kind": "missing",
+   "input": "passnger",
+   "expected": "passenger",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "passenger",
+    "passer"
+   ],
+   "ms": 16.362063
+  },
+  {
+   "kind": "extra",
+   "input": "daughuter",
+   "expected": "daughter",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "daughter"
+   ],
+   "ms": 17.524136
+  },
+  {
+   "kind": "missing",
+   "input": "suddn",
+   "expected": "sudden",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "sudden"
+   ],
+   "ms": 7.426837
+  },
+  {
+   "kind": "repeat",
+   "input": "staation",
+   "expected": "station",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "station",
+    "starvation",
+    "staycation",
+    "striation",
+    "sanitation"
+   ],
+   "ms": 17.059467
+  },
+  {
+   "kind": "transposition",
+   "input": "frozne",
+   "expected": "frozen",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "frozen",
+    "froze"
+   ],
+   "ms": 10.549614
+  },
+  {
+   "kind": "vowels",
+   "input": "beleive",
+   "expected": "believe",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "believe",
+    "bevel"
+   ],
+   "ms": 13.577482
+  },
+  {
+   "kind": "adjacent",
+   "input": "undernesth",
+   "expected": "underneath",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "underneath",
+    "underclothes"
+   ],
+   "ms": 20.07861
+  },
+  {
+   "kind": "transposition",
+   "input": "cnetury",
+   "expected": "century",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "century"
+   ],
+   "ms": 13.882206
+  },
+  {
+   "kind": "extra",
+   "input": "ltibrary",
+   "expected": "library",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "library",
+    "literary"
+   ],
+   "ms": 16.037345
+  },
+  {
+   "kind": "extra",
+   "input": "sursprise",
+   "expected": "surprise",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "surprise",
+    "surprising"
+   ],
+   "ms": 18.020983
+  },
+  {
+   "kind": "double",
+   "input": "tommorow",
+   "expected": "tomorrow",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "tomorrow",
+    "morrow"
+   ],
+   "ms": 15.813442
+  },
+  {
+   "kind": "repeat",
+   "input": "siignal",
+   "expected": "signal",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "signal",
+    "signage"
+   ],
+   "ms": 13.515502
+  },
+  {
+   "kind": "missing",
+   "input": "eample",
+   "expected": "example",
+   "rank": 0,
+   "flag": true,
+   "choices": [
+    "ample",
+    "sample",
+    "e ample",
+    "plea"
+   ],
+   "ms": 11.05932
+  },
+  {
+   "kind": "missing",
+   "input": "wokshop",
+   "expected": "workshop",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "workshop",
+    "wok shop",
+    "wok-shop",
+    "woks hop",
+    "woks-hop",
+    "bookshop"
+   ],
+   "ms": 12.070588
+  },
+  {
+   "kind": "transposition",
+   "input": "msesage",
+   "expected": "message",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "message",
+    "massage"
+   ],
+   "ms": 13.510138
+  },
+  {
+   "kind": "adjacent",
+   "input": "rrading",
+   "expected": "reading",
+   "rank": 2,
+   "flag": true,
+   "choices": [
+    "trading",
+    "reading",
+    "grading",
+    "radioing",
+    "irradiating",
+    "radiating"
+   ],
+   "ms": 13.825078
+  },
+  {
+   "kind": "double",
+   "input": "begining",
+   "expected": "beginning",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "beginning",
+    "begging",
+    "begrudging",
+    "begin",
+    "ginning"
+   ],
+   "ms": 16.20108
+  },
+  {
+   "kind": "missing",
+   "input": "cntury",
+   "expected": "century",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "century",
+    "country"
+   ],
+   "ms": 10.586281
+  },
+  {
+   "kind": "valid",
+   "input": "radio",
+   "expected": "radio",
+   "rank": 0,
+   "flag": false,
+   "choices": [],
+   "ms": 0.173875
+  },
+  {
+   "kind": "valid",
+   "input": "reactor",
+   "expected": "reactor",
+   "rank": 0,
+   "flag": false,
+   "choices": [],
+   "ms": 0.161924
+  },
+  {
+   "kind": "missing",
+   "input": "rading",
+   "expected": "reading",
+   "rank": 2,
+   "flag": true,
+   "choices": [
+    "daring",
+    "reading",
+    "raiding",
+    "trading",
+    "grading",
+    "riding",
+    "raring",
+    "rating"
+   ],
+   "ms": 10.304636
+  },
+  {
+   "kind": "spacing",
+   "input": "aswell",
+   "expected": "as well",
+   "rank": 3,
+   "flag": true,
+   "choices": [
+    "swell",
+    "a swell",
+    "as well",
+    "as-well",
+    "weasel"
+   ],
+   "ms": 10.691428
+  },
+  {
+   "kind": "transposition",
+   "input": "mnoitor",
+   "expected": "monitor",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "monitor"
+   ],
+   "ms": 13.781151
+  },
+  {
+   "kind": "repeat",
+   "input": "islannd",
+   "expected": "island",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "island",
+    "landslid"
+   ],
+   "ms": 13.723225
+  },
+  {
+   "kind": "repeat",
+   "input": "daughtter",
+   "expected": "daughter",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "daughter",
+    "laughter"
+   ],
+   "ms": 17.664198
+  },
+  {
+   "kind": "transposition",
+   "input": "daughetr",
+   "expected": "daughter",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "daughter"
+   ],
+   "ms": 15.654358
+  },
+  {
+   "kind": "adjacent",
+   "input": "childten",
+   "expected": "children",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "children",
+    "child ten",
+    "child-ten",
+    "childlike"
+   ],
+   "ms": 16.302614
+  },
+  {
+   "kind": "repeat",
+   "input": "messengeer",
+   "expected": "messenger",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "messenger",
+    "meagerness"
+   ],
+   "ms": 19.821871
+  },
+  {
+   "kind": "transposition",
+   "input": "acheive",
+   "expected": "achieve",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "achieve"
+   ],
+   "ms": 13.817698
+  },
+  {
+   "kind": "adjacent",
+   "input": "daughyer",
+   "expected": "daughter",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "daughter"
+   ],
+   "ms": 15.231352
+  },
+  {
+   "kind": "double",
+   "input": "embarassed",
+   "expected": "embarrassed",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "embarrassed",
+    "embarrass",
+    "assembled"
+   ],
+   "ms": 19.416657
+  },
+  {
+   "kind": "repeat",
+   "input": "sillver",
+   "expected": "silver",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "silver",
+    "sillier"
+   ],
+   "ms": 13.860565
+  },
+  {
+   "kind": "double",
+   "input": "untill",
+   "expected": "until",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "until",
+    "until l"
+   ],
+   "ms": 10.882342
+  },
+  {
+   "kind": "transposition",
+   "input": "sginal",
+   "expected": "signal",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "signal",
+    "spinal"
+   ],
+   "ms": 11.003209
+  },
+  {
+   "kind": "transposition",
+   "input": "kitchne",
+   "expected": "kitchen",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "kitchen"
+   ],
+   "ms": 13.396801
+  },
+  {
+   "kind": "transposition",
+   "input": "staicrase",
+   "expected": "staircase",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "staircase",
+    "StairMaster"
+   ],
+   "ms": 18.714353
+  },
+  {
+   "kind": "repeat",
+   "input": "pllanet",
+   "expected": "planet",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "planet",
+    "plane"
+   ],
+   "ms": 14.707658
+  },
+  {
+   "kind": "extra",
+   "input": "visiable",
+   "expected": "visible",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "visible",
+    "viable",
+    "advisable"
+   ],
+   "ms": 16.360656
+  },
+  {
+   "kind": "adjacent",
+   "input": "wjisper",
+   "expected": "whisper",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "whisper"
+   ],
+   "ms": 13.073015
+  },
+  {
+   "kind": "adjacent",
+   "input": "caregul",
+   "expected": "careful",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "careful",
+    "regular"
+   ],
+   "ms": 13.965421
+  },
+  {
+   "kind": "adjacent",
+   "input": "wotkshop",
+   "expected": "workshop",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "workshop",
+    "hockshop"
+   ],
+   "ms": 14.664981
+  },
+  {
+   "kind": "extra",
+   "input": "pictutre",
+   "expected": "picture",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "picture"
+   ],
+   "ms": 16.343731
+  },
+  {
+   "kind": "extra",
+   "input": "hairvest",
+   "expected": "harvest",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "harvest",
+    "hairiest",
+    "hair vest",
+    "hair-vest"
+   ],
+   "ms": 16.802927
+  },
+  {
+   "kind": "missing",
+   "input": "visile",
+   "expected": "visible",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "visible",
+    "virile",
+    "vile"
+   ],
+   "ms": 10.931594
+  },
+  {
+   "kind": "repeat",
+   "input": "suddeen",
+   "expected": "sudden",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "sudden",
+    "scudded"
+   ],
+   "ms": 12.810465
+  },
+  {
+   "kind": "repeat",
+   "input": "narrrow",
+   "expected": "narrow",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "narrow",
+    "arrow"
+   ],
+   "ms": 13.029321
+  },
+  {
+   "kind": "repeat",
+   "input": "doctoor",
+   "expected": "doctor",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "doctor",
+    "proctor"
+   ],
+   "ms": 13.189433
+  },
+  {
+   "kind": "proper",
+   "input": "Frnace",
+   "expected": "France",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "France",
+    "Furnace"
+   ],
+   "ms": 14.760578
+  },
+  {
+   "kind": "repeat",
+   "input": "morniing",
+   "expected": "morning",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "morning",
+    "mourning",
+    "monitoring"
+   ],
+   "ms": 22.185772
+  },
+  {
+   "kind": "transposition",
+   "input": "muontain",
+   "expected": "mountain",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "mountain",
+    "maintain"
+   ],
+   "ms": 22.981146
+  },
+  {
+   "kind": "repeat",
+   "input": "hallwaay",
+   "expected": "hallway",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "hallway",
+    "halfway"
+   ],
+   "ms": 24.938095
+  },
+  {
+   "kind": "missing",
+   "input": "detecive",
+   "expected": "detective",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "detective",
+    "decisive",
+    "deceive"
+   ],
+   "ms": 29.448591
+  },
+  {
+   "kind": "missing",
+   "input": "libary",
+   "expected": "library",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "library",
+    "millibar"
+   ],
+   "ms": 18.177591
+  },
+  {
+   "kind": "extra",
+   "input": "msountain",
+   "expected": "mountain",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "mountain"
+   ],
+   "ms": 29.749931
+  },
+  {
+   "kind": "adjacent",
+   "input": "gsrden",
+   "expected": "garden",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "garden"
+   ],
+   "ms": 14.75545
+  },
+  {
+   "kind": "adjacent",
+   "input": "sundhine",
+   "expected": "sunshine",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "sunshine",
+    "gesundheit"
+   ],
+   "ms": 20.968418
+  },
+  {
+   "kind": "adjacent",
+   "input": "pictute",
+   "expected": "picture",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "picture"
+   ],
+   "ms": 17.203861
+  },
+  {
+   "kind": "transposition",
+   "input": "sciecne",
+   "expected": "science",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "science"
+   ],
+   "ms": 20.783712
+  },
+  {
+   "kind": "adjacent",
+   "input": "kitvhen",
+   "expected": "kitchen",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "kitchen",
+    "kitten"
+   ],
+   "ms": 16.137095
+  },
+  {
+   "kind": "extra",
+   "input": "careiful",
+   "expected": "careful",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "careful"
+   ],
+   "ms": 22.086894
+  },
+  {
+   "kind": "apostrophe",
+   "input": "would'nt",
+   "expected": "wouldn't",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "wouldn't",
+    "would've"
+   ],
+   "ms": 18.646831
+  },
+  {
+   "kind": "transposition",
+   "input": "recieve",
+   "expected": "receive",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "receive",
+    "relieve",
+    "reverie"
+   ],
+   "ms": 17.658218
+  },
+  {
+   "kind": "missing",
+   "input": "builing",
+   "expected": "building",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "building",
+    "bailing",
+    "boiling",
+    "bulling",
+    "bugling",
+    "beguiling"
+   ],
+   "ms": 17.511092
+  },
+  {
+   "kind": "capitalization",
+   "input": "america",
+   "expected": "America",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "America",
+    "americium",
+    "camera",
+    "cambric"
+   ],
+   "ms": 18.065772
+  },
+  {
+   "kind": "adjacent",
+   "input": "staitcase",
+   "expected": "staircase",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "staircase",
+    "suitcase"
+   ],
+   "ms": 23.894017
+  },
+  {
+   "kind": "contraction",
+   "input": "hasnt",
+   "expected": "hasn't",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "hasn't",
+    "haunt"
+   ],
+   "ms": 10.407029
+  },
+  {
+   "kind": "repeat",
+   "input": "surpprise",
+   "expected": "surprise",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "surprise",
+    "surprising"
+   ],
+   "ms": 22.17973
+  },
+  {
+   "kind": "missing",
+   "input": "panet",
+   "expected": "planet",
+   "rank": 3,
+   "flag": true,
+   "choices": [
+    "pane",
+    "pant",
+    "planet",
+    "panes",
+    "panel",
+    "Manet",
+    "pa net",
+    "pa-net"
+   ],
+   "ms": 10.925457
+  },
+  {
+   "kind": "transposition",
+   "input": "apoloyg",
+   "expected": "apology",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "apology",
+    "apologia"
+   ],
+   "ms": 16.950289
+  },
+  {
+   "kind": "valid",
+   "input": "cloud",
+   "expected": "cloud",
+   "rank": 0,
+   "flag": false,
+   "choices": [],
+   "ms": 0.255203
+  },
+  {
+   "kind": "repeat",
+   "input": "accross",
+   "expected": "across",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "across",
+    "ac cross",
+    "ac-cross",
+    "cross"
+   ],
+   "ms": 16.781122
+  },
+  {
+   "kind": "transposition",
+   "input": "sumemr",
+   "expected": "summer",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "summer",
+    "resume"
+   ],
+   "ms": 13.87599
+  },
+  {
+   "kind": "transposition",
+   "input": "slepeing",
+   "expected": "sleeping",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "sleeping",
+    "sleighing"
+   ],
+   "ms": 20.518506
+  },
+  {
+   "kind": "missing",
+   "input": "orit",
+   "expected": "orbit",
+   "rank": 3,
+   "flag": true,
+   "choices": [
+    "roti",
+    "trio",
+    "orbit",
+    "riot",
+    "orig",
+    "grit",
+    "omit",
+    "obit"
+   ],
+   "ms": 7.750126
+  },
+  {
+   "kind": "capitalization",
+   "input": "friday",
+   "expected": "Friday",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "Friday",
+    "friary"
+   ],
+   "ms": 14.223433
+  },
+  {
+   "kind": "repeat",
+   "input": "apologgy",
+   "expected": "apology",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "apology",
+    "apologia"
+   ],
+   "ms": 17.447561
+  },
+  {
+   "kind": "adjacent",
+   "input": "ecample",
+   "expected": "example",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "example",
+    "ample"
+   ],
+   "ms": 14.243703
+  },
+  {
+   "kind": "missing",
+   "input": "shadw",
+   "expected": "shadow",
+   "rank": 3,
+   "flag": true,
+   "choices": [
+    "shade",
+    "shad",
+    "shadow",
+    "shads",
+    "shady",
+    "shad w"
+   ],
+   "ms": 7.790711
+  },
+  {
+   "kind": "missing",
+   "input": "apoloy",
+   "expected": "apology",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "apology",
+    "apologia"
+   ],
+   "ms": 10.577672
+  },
+  {
+   "kind": "missing",
+   "input": "sumer",
+   "expected": "summer",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "summer",
+    "surer",
+    "super",
+    "sum er",
+    "sum-er",
+    "resume"
+   ],
+   "ms": 8.404465
+  },
+  {
+   "kind": "missing",
+   "input": "caendar",
+   "expected": "calendar",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "calendar",
+    "jacaranda"
+   ],
+   "ms": 14.15664
+  },
+  {
+   "kind": "extra",
+   "input": "mornsing",
+   "expected": "morning",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "morning",
+    "mornings",
+    "morn sing",
+    "morn-sing",
+    "mortising",
+    "monsignor"
+   ],
+   "ms": 16.487176
+  },
+  {
+   "kind": "extra",
+   "input": "wourkshop",
+   "expected": "workshop",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "workshop",
+    "hockshop"
+   ],
+   "ms": 16.194207
+  },
+  {
+   "kind": "adjacent",
+   "input": "natrow",
+   "expected": "narrow",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "narrow",
+    "patron"
+   ],
+   "ms": 11.185898
+  },
+  {
+   "kind": "extra",
+   "input": "apolorgy",
+   "expected": "apology",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "apology",
+    "apologia"
+   ],
+   "ms": 15.659019
+  },
+  {
+   "kind": "adjacent",
+   "input": "passrnger",
+   "expected": "passenger",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "passenger",
+    "paperhanger"
+   ],
+   "ms": 18.256091
+  },
+  {
+   "kind": "repeat",
+   "input": "carrriage",
+   "expected": "carriage",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "carriage",
+    "marriage",
+    "carrier"
+   ],
+   "ms": 18.174085
+  },
+  {
+   "kind": "missing",
+   "input": "kitchn",
+   "expected": "kitchen",
+   "rank": 0,
+   "flag": true,
+   "choices": [
+    "kitten"
+   ],
+   "ms": 0.203944
+  },
+  {
+   "kind": "missing",
+   "input": "cariage",
+   "expected": "carriage",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "carriage",
+    "carnage",
+    "cartage"
+   ],
+   "ms": 14.222383
+  },
+  {
+   "kind": "repeat",
+   "input": "sleeeping",
+   "expected": "sleeping",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "sleeping",
+    "sleeting",
+    "sleeking",
+    "sweeping"
+   ],
+   "ms": 18.286864
+  },
+  {
+   "kind": "repeat",
+   "input": "exxample",
+   "expected": "example",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "example",
+    "resample"
+   ],
+   "ms": 14.668508
+  },
+  {
+   "kind": "proper",
+   "input": "Calfornia",
+   "expected": "California",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "California",
+    "Fornicator"
+   ],
+   "ms": 24.448714
+  },
+  {
+   "kind": "extra",
+   "input": "msoment",
+   "expected": "moment",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "moment"
+   ],
+   "ms": 13.98077
+  },
+  {
+   "kind": "transposition",
+   "input": "undernetah",
+   "expected": "underneath",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "underneath",
+    "undertaker"
+   ],
+   "ms": 19.675475
+  },
+  {
+   "kind": "hyphen",
+   "input": "ice-codl",
+   "expected": "ice-cold",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "ice-cold",
+    "ice-cod",
+    "ice-col",
+    "ice-clod",
+    "ice-code",
+    "ice-cods",
+    "ice-coil",
+    "ice-coda"
+   ],
+   "ms": 20.818622
+  },
+  {
+   "kind": "possessive",
+   "input": "captin’s",
+   "expected": "captain’s",
+   "rank": 0,
+   "flag": true,
+   "choices": [
+    "captain's",
+    "cap tin's",
+    "cap-tin's",
+    "captive's"
+   ],
+   "ms": 16.208234
+  },
+  {
+   "kind": "adjacent",
+   "input": "matket",
+   "expected": "market",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "market"
+   ],
+   "ms": 10.766911
+  },
+  {
+   "kind": "extra",
+   "input": "buridge",
+   "expected": "bridge",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "bridge",
+    "bu ridge",
+    "bu-ridge",
+    "ridge"
+   ],
+   "ms": 13.264972
+  },
+  {
+   "kind": "extra",
+   "input": "floower",
+   "expected": "flower",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "flower",
+    "follower",
+    "lower",
+    "overflow"
+   ],
+   "ms": 13.524555
+  },
+  {
+   "kind": "extra",
+   "input": "keuyboard",
+   "expected": "keyboard",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "keyboard"
+   ],
+   "ms": 17.362855
+  },
+  {
+   "kind": "adjacent",
+   "input": "cartiage",
+   "expected": "carriage",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "carriage",
+    "cartage",
+    "cartilage",
+    "cartridge"
+   ],
+   "ms": 16.805882
+  },
+  {
+   "kind": "extra",
+   "input": "villarge",
+   "expected": "village",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "village",
+    "villager",
+    "villeinage"
+   ],
+   "ms": 16.647088
+  },
+  {
+   "kind": "missing",
+   "input": "enineer",
+   "expected": "engineer",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "engineer",
+    "nineteen",
+    "internee"
+   ],
+   "ms": 14.640145
+  },
+  {
+   "kind": "adjacent",
+   "input": "surorise",
+   "expected": "surprise",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "surprise"
+   ],
+   "ms": 16.563623
+  },
+  {
+   "kind": "missing",
+   "input": "surrise",
+   "expected": "surprise",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "surprise",
+    "sunrise",
+    "surmise",
+    "surrealism"
+   ],
+   "ms": 13.66191
+  },
+  {
+   "kind": "repeat",
+   "input": "laantern",
+   "expected": "lantern",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "lantern",
+    "planter"
+   ],
+   "ms": 16.944369
+  },
+  {
+   "kind": "adjacent",
+   "input": "agternoon",
+   "expected": "afternoon",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "afternoon"
+   ],
+   "ms": 18.651307
+  },
+  {
+   "kind": "extra",
+   "input": "sirlver",
+   "expected": "silver",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "silver"
+   ],
+   "ms": 14.273797
+  },
+  {
+   "kind": "hyphen",
+   "input": "self-awrae",
+   "expected": "self-aware",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "self-aware",
+    "selfsame"
+   ],
+   "ms": 25.936337
+  },
+  {
+   "kind": "contraction",
+   "input": "didnt",
+   "expected": "didn't",
+   "rank": 2,
+   "flag": true,
+   "choices": [
+    "dint",
+    "didn't"
+   ],
+   "ms": 8.060507
+  },
+  {
+   "kind": "extra",
+   "input": "lrantern",
+   "expected": "lantern",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "lantern",
+    "ranter"
+   ],
+   "ms": 17.194375
+  },
+  {
+   "kind": "missing",
+   "input": "qietly",
+   "expected": "quietly",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "quietly",
+    "priestly"
+   ],
+   "ms": 10.64403
+  },
+  {
+   "kind": "missing",
+   "input": "secod",
+   "expected": "second",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "second",
+    "codec"
+   ],
+   "ms": 8.485673
+  },
+  {
+   "kind": "missing",
+   "input": "sciece",
+   "expected": "science",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "science"
+   ],
+   "ms": 13.606866
+  },
+  {
+   "kind": "transposition",
+   "input": "villaeg",
+   "expected": "village",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "village",
+    "villa"
+   ],
+   "ms": 14.341776
+  },
+  {
+   "kind": "repeat",
+   "input": "worrkshop",
+   "expected": "workshop",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "workshop",
+    "workshy"
+   ],
+   "ms": 16.614187
+  },
+  {
+   "kind": "spacing",
+   "input": "thankyou",
+   "expected": "thank you",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "thank you",
+    "thank-you",
+    "thankful"
+   ],
+   "ms": 15.297205
+  },
+  {
+   "kind": "adjacent",
+   "input": "avross",
+   "expected": "across",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "across"
+   ],
+   "ms": 10.998282
+  },
+  {
+   "kind": "extra",
+   "input": "btroken",
+   "expected": "broken",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "broken"
+   ],
+   "ms": 14.972678
+  },
+  {
+   "kind": "valid",
+   "input": "morning",
+   "expected": "morning",
+   "rank": 0,
+   "flag": false,
+   "choices": [],
+   "ms": 0.202703
+  },
+  {
+   "kind": "repeat",
+   "input": "childrren",
+   "expected": "children",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "children"
+   ],
+   "ms": 18.336855
+  },
+  {
+   "kind": "adjacent",
+   "input": "sognal",
+   "expected": "signal",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "signal"
+   ],
+   "ms": 10.90449
+  },
+  {
+   "kind": "repeat",
+   "input": "detecttive",
+   "expected": "detective",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "detective",
+    "defective",
+    "detected",
+    "deductive",
+    "deceptive"
+   ],
+   "ms": 19.648349
+  },
+  {
+   "kind": "spacing",
+   "input": "ofcourse",
+   "expected": "of course",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "of course",
+    "of-course",
+    "concourse",
+    "recourse",
+    "course"
+   ],
+   "ms": 15.434645
+  },
+  {
+   "kind": "repeat",
+   "input": "liibrary",
+   "expected": "library",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "library",
+    "librarian"
+   ],
+   "ms": 15.891336
+  },
+  {
+   "kind": "valid",
+   "input": "Thursday",
+   "expected": "Thursday",
+   "rank": 0,
+   "flag": false,
+   "choices": [],
+   "ms": 0.17509
+  },
+  {
+   "kind": "vowels",
+   "input": "seperate",
+   "expected": "separate",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "separate",
+    "desperate",
+    "temperate",
+    "exasperate",
+    "serrate"
+   ],
+   "ms": 17.009263
+  },
+  {
+   "kind": "transposition",
+   "input": "capatin",
+   "expected": "captain",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "captain",
+    "patina"
+   ],
+   "ms": 14.150692
+  },
+  {
+   "kind": "phonetic",
+   "input": "nite",
+   "expected": "night",
+   "rank": 0,
+   "flag": true,
+   "choices": [
+    "tine",
+    "bite",
+    "mite",
+    "note",
+    "nit",
+    "niter",
+    "unite",
+    "nits"
+   ],
+   "ms": 5.64516
+  },
+  {
+   "kind": "extra",
+   "input": "messenguer",
+   "expected": "messenger",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "messenger",
+    "merengue",
+    "guesser"
+   ],
+   "ms": 19.560341
+  },
+  {
+   "kind": "adjacent",
+   "input": "unoverse",
+   "expected": "universe",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "universe",
+    "overseen",
+    "overseer",
+    "oversee",
+    "overuse"
+   ],
+   "ms": 16.087357
+  },
+  {
+   "kind": "transposition",
+   "input": "detecitve",
+   "expected": "detective",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "detective",
+    "detected"
+   ],
+   "ms": 18.030577
+  },
+  {
+   "kind": "contraction",
+   "input": "dont",
+   "expected": "don't",
+   "rank": 6,
+   "flag": true,
+   "choices": [
+    "font",
+    "dint",
+    "don",
+    "dot",
+    "donut",
+    "don't",
+    "done",
+    "dent"
+   ],
+   "ms": 5.313995
+  },
+  {
+   "kind": "extra",
+   "input": "caprtain",
+   "expected": "captain",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "captain"
+   ],
+   "ms": 16.453845
+  },
+  {
+   "kind": "repeat",
+   "input": "picturre",
+   "expected": "picture",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "picture",
+    "epicure"
+   ],
+   "ms": 16.046555
+  },
+  {
+   "kind": "phonetic",
+   "input": "wuz",
+   "expected": "was",
+   "rank": 0,
+   "flag": true,
+   "choices": [
+    "wuss"
+   ],
+   "ms": 0.195103
+  },
+  {
+   "kind": "repeat",
+   "input": "visibble",
+   "expected": "visible",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "visible",
+    "visibly"
+   ],
+   "ms": 15.391019
+  },
+  {
+   "kind": "extra",
+   "input": "hallwsay",
+   "expected": "hallway",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "hallway",
+    "hallways",
+    "halfway"
+   ],
+   "ms": 15.010154
+  },
+  {
+   "kind": "missing",
+   "input": "narow",
+   "expected": "narrow",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "narrow",
+    "arrow"
+   ],
+   "ms": 8.328157
+  },
+  {
+   "kind": "adjacent",
+   "input": "mornong",
+   "expected": "morning",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "morning",
+    "mourning"
+   ],
+   "ms": 13.376939
+  },
+  {
+   "kind": "valid",
+   "input": "windows",
+   "expected": "windows",
+   "rank": 0,
+   "flag": false,
+   "choices": [],
+   "ms": 0.189862
+  },
+  {
+   "kind": "repeat",
+   "input": "coorridor",
+   "expected": "corridor",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "corridor",
+    "coordinator"
+   ],
+   "ms": 17.962142
+  },
+  {
+   "kind": "transposition",
+   "input": "visilbe",
+   "expected": "visible",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "visible"
+   ],
+   "ms": 13.787005
+  },
+  {
+   "kind": "valid",
+   "input": "mother",
+   "expected": "mother",
+   "rank": 0,
+   "flag": false,
+   "choices": [],
+   "ms": 0.220606
+  },
+  {
+   "kind": "vowels",
+   "input": "independant",
+   "expected": "independent",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "independent",
+    "independence",
+    "interdependent",
+    "dependent",
+    "defendant"
+   ],
+   "ms": 20.344882
+  },
+  {
+   "kind": "repeat",
+   "input": "buildding",
+   "expected": "building",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "building",
+    "build ding",
+    "build-ding",
+    "budding"
+   ],
+   "ms": 17.336347
+  },
+  {
+   "kind": "transposition",
+   "input": "presetn",
+   "expected": "present",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "present",
+    "preset",
+    "presets",
+    "preset n",
+    "pretense"
+   ],
+   "ms": 14.272206
+  },
+  {
+   "kind": "missing",
+   "input": "childen",
+   "expected": "children",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "children",
+    "child en",
+    "child-en",
+    "child"
+   ],
+   "ms": 14.750794
+  },
+  {
+   "kind": "extra",
+   "input": "underneiath",
+   "expected": "underneath",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "underneath",
+    "underweight"
+   ],
+   "ms": 20.217777
+  },
+  {
+   "kind": "double",
+   "input": "dissapear",
+   "expected": "disappear",
+   "rank": 0,
+   "flag": true,
+   "choices": [
+    "dispensary"
+   ],
+   "ms": 18.406189
+  },
+  {
+   "kind": "transposition",
+   "input": "mirorr",
+   "expected": "mirror",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "mirror",
+    "minor"
+   ],
+   "ms": 10.406731
+  },
+  {
+   "kind": "extra",
+   "input": "passrenger",
+   "expected": "passenger",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "passenger",
+    "paperhanger"
+   ],
+   "ms": 19.712184
+  },
+  {
+   "kind": "transposition",
+   "input": "childern",
+   "expected": "children",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "children",
+    "childminder"
+   ],
+   "ms": 16.303731
+  },
+  {
+   "kind": "repeat",
+   "input": "villagge",
+   "expected": "village",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "village",
+    "villeinage"
+   ],
+   "ms": 15.298086
+  },
+  {
+   "kind": "extra",
+   "input": "builtding",
+   "expected": "building",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "building",
+    "built ding",
+    "built-ding"
+   ],
+   "ms": 17.845503
+  },
+  {
+   "kind": "extra",
+   "input": "yerllow",
+   "expected": "yellow",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "yellow"
+   ],
+   "ms": 13.290512
+  },
+  {
+   "kind": "extra",
+   "input": "violsin",
+   "expected": "violin",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "violin",
+    "violins",
+    "viol sin",
+    "viol-sin",
+    "viols in",
+    "viols-in"
+   ],
+   "ms": 13.512562
+  },
+  {
+   "kind": "transposition",
+   "input": "ordinray",
+   "expected": "ordinary",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "ordinary",
+    "ordinarily"
+   ],
+   "ms": 16.326659
+  },
+  {
+   "kind": "extra",
+   "input": "grarden",
+   "expected": "garden",
+   "rank": 2,
+   "flag": true,
+   "choices": [
+    "grander",
+    "garden",
+    "grenade"
+   ],
+   "ms": 13.865347
+  },
+  {
+   "kind": "missing",
+   "input": "violn",
+   "expected": "violin",
+   "rank": 2,
+   "flag": true,
+   "choices": [
+    "viol",
+    "violin",
+    "viols",
+    "viola",
+    "viol n"
+   ],
+   "ms": 8.025624
+  },
+  {
+   "kind": "missing",
+   "input": "adenture",
+   "expected": "adventure",
+   "rank": 2,
+   "flag": true,
+   "choices": [
+    "denture",
+    "adventure",
+    "denature",
+    "a denture",
+    "debenture"
+   ],
+   "ms": 16.759923
+  },
+  {
+   "kind": "missing",
+   "input": "muntain",
+   "expected": "mountain",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "mountain",
+    "maintain",
+    "taint"
+   ],
+   "ms": 13.681389
+  },
+  {
+   "kind": "missing",
+   "input": "sunhine",
+   "expected": "sunshine",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "sunshine",
+    "sunshiny"
+   ],
+   "ms": 13.48059
+  },
+  {
+   "kind": "valid",
+   "input": "iron",
+   "expected": "iron",
+   "rank": 0,
+   "flag": false,
+   "choices": [],
+   "ms": 0.309649
+  },
+  {
+   "kind": "missing",
+   "input": "bounday",
+   "expected": "boundary",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "boundary",
+    "bound"
+   ],
+   "ms": 19.681553
+  },
+  {
+   "kind": "transposition",
+   "input": "oepning",
+   "expected": "opening",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "opening",
+    "pinning"
+   ],
+   "ms": 20.281131
+  },
+  {
+   "kind": "transposition",
+   "input": "shelevs",
+   "expected": "shelves",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "shelves"
+   ],
+   "ms": 21.628989
+  },
+  {
+   "kind": "adjacent",
+   "input": "lobrary",
+   "expected": "library",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "library"
+   ],
+   "ms": 22.095564
+  },
+  {
+   "kind": "adjacent",
+   "input": "hatvest",
+   "expected": "harvest",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "harvest",
+    "hat vest",
+    "hat-vest"
+   ],
+   "ms": 18.714836
+  },
+  {
+   "kind": "extra",
+   "input": "orebit",
+   "expected": "orbit",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "orbit",
+    "ore bit",
+    "ore-bit",
+    "rarebit"
+   ],
+   "ms": 14.660502
+  },
+  {
+   "kind": "repeat",
+   "input": "yelllow",
+   "expected": "yellow",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "yellow",
+    "yell low",
+    "yell-low",
+    "bellow"
+   ],
+   "ms": 13.955876
+  },
+  {
+   "kind": "repeat",
+   "input": "uniiverse",
+   "expected": "universe",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "universe",
+    "universal",
+    "university"
+   ],
+   "ms": 18.216695
+  },
+  {
+   "kind": "repeat",
+   "input": "wiindow",
+   "expected": "window",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "window",
+    "downwind",
+    "windrow",
+    "widow"
+   ],
+   "ms": 12.660405
+  },
+  {
+   "kind": "extra",
+   "input": "adaventure",
+   "expected": "adventure",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "adventure"
+   ],
+   "ms": 19.372939
+  },
+  {
+   "kind": "missing",
+   "input": "doctr",
+   "expected": "doctor",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "doctor",
+    "do ctr",
+    "do-ctr",
+    "doc tr",
+    "doc-tr",
+    "doctrine"
+   ],
+   "ms": 9.033967
+  },
+  {
+   "kind": "adjacent",
+   "input": "visinle",
+   "expected": "visible",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "visible",
+    "sinless"
+   ],
+   "ms": 14.178155
+  },
+  {
+   "kind": "missing",
+   "input": "keboard",
+   "expected": "keyboard",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "keyboard",
+    "wakeboard",
+    "board"
+   ],
+   "ms": 13.671053
+  },
+  {
+   "kind": "extra",
+   "input": "rueading",
+   "expected": "reading",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "reading",
+    "pleading"
+   ],
+   "ms": 16.704855
+  },
+  {
+   "kind": "extra",
+   "input": "srignal",
+   "expected": "signal",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "signal"
+   ],
+   "ms": 13.902478
+  },
+  {
+   "kind": "adjacent",
+   "input": "keuboard",
+   "expected": "keyboard",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "keyboard",
+    "wakeboard"
+   ],
+   "ms": 15.734858
+  },
+  {
+   "kind": "transposition",
+   "input": "oribt",
+   "expected": "orbit",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "orbit"
+   ],
+   "ms": 8.346295
+  },
+  {
+   "kind": "extra",
+   "input": "sumsmer",
+   "expected": "summer",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "summer",
+    "summers"
+   ],
+   "ms": 13.269085
+  },
+  {
+   "kind": "transposition",
+   "input": "pokcet",
+   "expected": "pocket",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "pocket"
+   ],
+   "ms": 10.398901
+  },
+  {
+   "kind": "adjacent",
+   "input": "doctpr",
+   "expected": "doctor",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "doctor"
+   ],
+   "ms": 10.520796
+  },
+  {
+   "kind": "missing",
+   "input": "poket",
+   "expected": "pocket",
+   "rank": 5,
+   "flag": true,
+   "choices": [
+    "poker",
+    "pokey",
+    "poke",
+    "poet",
+    "pocket",
+    "pokes",
+    "poked",
+    "poke t"
+   ],
+   "ms": 8.086853
+  },
+  {
+   "kind": "adjacent",
+   "input": "loghtning",
+   "expected": "lightning",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "lightning",
+    "nightlong"
+   ],
+   "ms": 19.619355
+  },
+  {
+   "kind": "context",
+   "input": "here",
+   "expected": "here",
+   "rank": 0,
+   "flag": false,
+   "choices": [],
+   "ms": 0.209891
+  },
+  {
+   "kind": "repeat",
+   "input": "brridge",
+   "expected": "bridge",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "bridge",
+    "ridge"
+   ],
+   "ms": 14.626956
+  },
+  {
+   "kind": "missing",
+   "input": "floer",
+   "expected": "flower",
+   "rank": 3,
+   "flag": true,
+   "choices": [
+    "flier",
+    "floe",
+    "flower",
+    "floes",
+    "floor",
+    "flour",
+    "floe r",
+    "flouter"
+   ],
+   "ms": 8.707364
+  },
+  {
+   "kind": "valid",
+   "input": "ship's",
+   "expected": "ship's",
+   "rank": 0,
+   "flag": false,
+   "choices": [],
+   "ms": 0.177515
+  },
+  {
+   "kind": "fiction",
+   "input": "Fab-al",
+   "expected": "Fab-all",
+   "rank": 0,
+   "flag": true,
+   "choices": [
+    "Fab-AL",
+    "Fab-la",
+    "Fab-Al",
+    "Fab-a",
+    "Fab-l",
+    "Fab-ale",
+    "Fab-ail",
+    "Fab-alt"
+   ],
+   "ms": 12.922051
+  },
+  {
+   "kind": "transposition",
+   "input": "mmoent",
+   "expected": "moment",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "moment",
+    "monument"
+   ],
+   "ms": 10.812095
+  },
+  {
+   "kind": "transposition",
+   "input": "messengre",
+   "expected": "messenger",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "messenger",
+    "congressmen"
+   ],
+   "ms": 18.336235
+  },
+  {
+   "kind": "adjacent",
+   "input": "villahe",
+   "expected": "village",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "village",
+    "villa he",
+    "villa-he",
+    "villa"
+   ],
+   "ms": 13.329552
+  },
+  {
+   "kind": "transposition",
+   "input": "becuase",
+   "expected": "because",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "because",
+    "barbecue"
+   ],
+   "ms": 13.796732
+  },
+  {
+   "kind": "possessive",
+   "input": "engien's",
+   "expected": "engine's",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "engine's",
+    "engineer's",
+    "ginseng's",
+    "ensign's"
+   ],
+   "ms": 16.897511
+  },
+  {
+   "kind": "repeat",
+   "input": "kitcheen",
+   "expected": "kitchen",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "kitchen"
+   ],
+   "ms": 15.928448
+  },
+  {
+   "kind": "adjacent",
+   "input": "btidge",
+   "expected": "bridge",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "bridge"
+   ],
+   "ms": 10.524098
+  },
+  {
+   "kind": "vowels",
+   "input": "calender",
+   "expected": "calendar",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "calendar",
+    "ca lender",
+    "ca-lender",
+    "lender",
+    "candler",
+    "caldera",
+    "caller"
+   ],
+   "ms": 17.193122
+  },
+  {
+   "kind": "repeat",
+   "input": "quuietly",
+   "expected": "quietly",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "quietly",
+    "quiescently"
+   ],
+   "ms": 15.172283
+  },
+  {
+   "kind": "adjacent",
+   "input": "suddrn",
+   "expected": "sudden",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "sudden"
+   ],
+   "ms": 19.815087
+  },
+  {
+   "kind": "repeat",
+   "input": "mirrror",
+   "expected": "mirror",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "mirror",
+    "horror"
+   ],
+   "ms": 23.001187
+  },
+  {
+   "kind": "transposition",
+   "input": "kebyoard",
+   "expected": "keyboard",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "keyboard",
+    "wakeboard"
+   ],
+   "ms": 24.634803
+  },
+  {
+   "kind": "transposition",
+   "input": "caelndar",
+   "expected": "calendar",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "calendar",
+    "candelabra"
+   ],
+   "ms": 23.993459
+  },
+  {
+   "kind": "repeat",
+   "input": "emppty",
+   "expected": "empty",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "empty",
+    "emptily"
+   ],
+   "ms": 12.970931
+  },
+  {
+   "kind": "missing",
+   "input": "daugher",
+   "expected": "daughter",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "daughter"
+   ],
+   "ms": 16.059357
+  },
+  {
+   "kind": "adjacent",
+   "input": "ordinsry",
+   "expected": "ordinary",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "ordinary",
+    "ordinarily"
+   ],
+   "ms": 16.6775
+  },
+  {
+   "kind": "transposition",
+   "input": "birdge",
+   "expected": "bridge",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "bridge",
+    "birdie",
+    "birdcage"
+   ],
+   "ms": 10.748908
+  },
+  {
+   "kind": "double",
+   "input": "sucess",
+   "expected": "success",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "success"
+   ],
+   "ms": 10.385291
+  },
+  {
+   "kind": "valid",
+   "input": "cupboard",
+   "expected": "cupboard",
+   "rank": 0,
+   "flag": false,
+   "choices": [],
+   "ms": 0.173852
+  },
+  {
+   "kind": "transposition",
+   "input": "wtaer",
+   "expected": "water",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "water"
+   ],
+   "ms": 8.532574
+  },
+  {
+   "kind": "phonetic",
+   "input": "enuf",
+   "expected": "enough",
+   "rank": 0,
+   "flag": true,
+   "choices": [
+    "ennui"
+   ],
+   "ms": 5.772229
+  },
+  {
+   "kind": "missing",
+   "input": "lghtning",
+   "expected": "lightning",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "lightning",
+    "lightening"
+   ],
+   "ms": 15.648916
+  },
+  {
+   "kind": "missing",
+   "input": "villae",
+   "expected": "village",
+   "rank": 2,
+   "flag": true,
+   "choices": [
+    "villa",
+    "village",
+    "villas",
+    "villa e"
+   ],
+   "ms": 10.980066
+  },
+  {
+   "kind": "adjacent",
+   "input": "presemt",
+   "expected": "present",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "present",
+    "preset"
+   ],
+   "ms": 13.941162
+  },
+  {
+   "kind": "adjacent",
+   "input": "crntury",
+   "expected": "century",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "century",
+    "country"
+   ],
+   "ms": 13.498066
+  },
+  {
+   "kind": "transposition",
+   "input": "lgihtning",
+   "expected": "lightning",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "lightning",
+    "nightingale"
+   ],
+   "ms": 17.515163
+  },
+  {
+   "kind": "hyphen",
+   "input": "high-spped",
+   "expected": "high-speed",
+   "rank": 0,
+   "flag": true,
+   "choices": [
+    "high-tipped",
+    "highlighted"
+   ],
+   "ms": 17.475482
+  },
+  {
+   "kind": "missing",
+   "input": "mnitor",
+   "expected": "monitor",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "monitor"
+   ],
+   "ms": 11.2324
+  },
+  {
+   "kind": "adjacent",
+   "input": "islamd",
+   "expected": "island",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "island"
+   ],
+   "ms": 10.845292
+  },
+  {
+   "kind": "transposition",
+   "input": "wnidow",
+   "expected": "window",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "window",
+    "widow",
+    "downtown",
+    "down"
+   ],
+   "ms": 10.01321
+  },
+  {
+   "kind": "extra",
+   "input": "scieence",
+   "expected": "science",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "science",
+    "quiescence",
+    "senescence"
+   ],
+   "ms": 16.443136
+  },
+  {
+   "kind": "repeat",
+   "input": "brroken",
+   "expected": "broken",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "broken",
+    "broke"
+   ],
+   "ms": 13.183135
+  },
+  {
+   "kind": "extra",
+   "input": "ensgineer",
+   "expected": "engineer",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "engineer",
+    "energizer"
+   ],
+   "ms": 18.568237
+  },
+  {
+   "kind": "repeat",
+   "input": "poccket",
+   "expected": "pocket",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "pocket"
+   ],
+   "ms": 12.673095
+  },
+  {
+   "kind": "capitalization",
+   "input": "monday",
+   "expected": "Monday",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "Monday",
+    "noonday"
+   ],
+   "ms": 10.561868
+  },
+  {
+   "kind": "adjacent",
+   "input": "qiietly",
+   "expected": "quietly",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "quietly",
+    "priestly"
+   ],
+   "ms": 13.024454
+  },
+  {
+   "kind": "adjacent",
+   "input": "mpuntain",
+   "expected": "mountain",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "mountain",
+    "maintain"
+   ],
+   "ms": 15.769631
+  },
+  {
+   "kind": "missing",
+   "input": "ordinry",
+   "expected": "ordinary",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "ordinary",
+    "ordinarily"
+   ],
+   "ms": 13.671864
+  },
+  {
+   "kind": "adjacent",
+   "input": "povket",
+   "expected": "pocket",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "pocket"
+   ],
+   "ms": 10.011771
+  },
+  {
+   "kind": "repeat",
+   "input": "ordinaary",
+   "expected": "ordinary",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "ordinary",
+    "ordinarily"
+   ],
+   "ms": 18.504545
+  },
+  {
+   "kind": "extra",
+   "input": "oepening",
+   "expected": "opening",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "opening",
+    "pepping"
+   ],
+   "ms": 16.843895
+  },
+  {
+   "kind": "transposition",
+   "input": "suddne",
+   "expected": "sudden",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "sudden",
+    "sunned"
+   ],
+   "ms": 10.151999
+  },
+  {
+   "kind": "repeat",
+   "input": "oppening",
+   "expected": "opening",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "opening",
+    "popping"
+   ],
+   "ms": 16.051851
+  },
+  {
+   "kind": "extra",
+   "input": "cientury",
+   "expected": "century",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "century",
+    "centurion"
+   ],
+   "ms": 16.694487
+  },
+  {
+   "kind": "repeat",
+   "input": "moountain",
+   "expected": "mountain",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "mountain",
+    "fountain",
+    "tantamount"
+   ],
+   "ms": 18.179405
+  },
+  {
+   "kind": "extra",
+   "input": "frozaen",
+   "expected": "frozen",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "frozen",
+    "froze"
+   ],
+   "ms": 13.456199
+  },
+  {
+   "kind": "transposition",
+   "input": "wierd",
+   "expected": "weird",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "weird",
+    "wired",
+    "wider",
+    "wield"
+   ],
+   "ms": 8.332992
+  },
+  {
+   "kind": "transposition",
+   "input": "lnatern",
+   "expected": "lantern",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "lantern",
+    "alternate",
+    "paternal",
+    "fraternal",
+    "maternal"
+   ],
+   "ms": 14.500525
+  },
+  {
+   "kind": "contraction",
+   "input": "couldnt",
+   "expected": "couldn't",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "couldn't",
+    "could"
+   ],
+   "ms": 13.311717
+  },
+  {
+   "kind": "extra",
+   "input": "emspty",
+   "expected": "empty",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "empty"
+   ],
+   "ms": 10.478728
+  },
+  {
+   "kind": "adjacent",
+   "input": "secomd",
+   "expected": "second",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "second"
+   ],
+   "ms": 10.979045
+  },
+  {
+   "kind": "missing",
+   "input": "goverment",
+   "expected": "government",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "government"
+   ],
+   "ms": 18.648016
+  },
+  {
+   "kind": "repeat",
+   "input": "kitcchen",
+   "expected": "kitchen",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "kitchen"
+   ],
+   "ms": 15.568803
+  },
+  {
+   "kind": "missing",
+   "input": "wter",
+   "expected": "water",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "water",
+    "weer",
+    "wt er",
+    "wt-er",
+    "pewter"
+   ],
+   "ms": 5.978759
+  },
+  {
+   "kind": "context",
+   "input": "weather",
+   "expected": "weather",
+   "rank": 0,
+   "flag": false,
+   "choices": [],
+   "ms": 0.172568
+  },
+  {
+   "kind": "adjacent",
+   "input": "enhineer",
+   "expected": "engineer",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "engineer"
+   ],
+   "ms": 17.331588
+  },
+  {
+   "kind": "missing",
+   "input": "crridor",
+   "expected": "corridor",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "corridor",
+    "horrid"
+   ],
+   "ms": 13.244833
+  },
+  {
+   "kind": "adjacent",
+   "input": "shadpw",
+   "expected": "shadow",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "shadow"
+   ],
+   "ms": 10.048351
+  },
+  {
+   "kind": "missing",
+   "input": "maket",
+   "expected": "market",
+   "rank": 3,
+   "flag": true,
+   "choices": [
+    "maker",
+    "make",
+    "market",
+    "makes",
+    "make t"
+   ],
+   "ms": 8.323083
+  },
+  {
+   "kind": "extra",
+   "input": "cuorridor",
+   "expected": "corridor",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "corridor",
+    "cuspidor"
+   ],
+   "ms": 17.613753
+  },
+  {
+   "kind": "transposition",
+   "input": "eaxmple",
+   "expected": "example",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "example"
+   ],
+   "ms": 12.978079
+  },
+  {
+   "kind": "missing",
+   "input": "underneth",
+   "expected": "underneath",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "underneath",
+    "undertone"
+   ],
+   "ms": 18.366464
+  },
+  {
+   "kind": "transposition",
+   "input": "graden",
+   "expected": "garden",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "garden",
+    "grade",
+    "grades",
+    "grader",
+    "graded",
+    "graven",
+    "grad en",
+    "grad-en"
+   ],
+   "ms": 11.470651
+  },
+  {
+   "kind": "missing",
+   "input": "pictue",
+   "expected": "picture",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "picture",
+    "depict"
+   ],
+   "ms": 11.086868
+  },
+  {
+   "kind": "missing",
+   "input": "sheles",
+   "expected": "shelves",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "shelves",
+    "shells",
+    "shoeless",
+    "shell",
+    "fleshes",
+    "heelless"
+   ],
+   "ms": 11.251099
+  },
+  {
+   "kind": "missing",
+   "input": "intresting",
+   "expected": "interesting",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "interesting",
+    "int resting",
+    "int-resting",
+    "ingesting",
+    "restringing",
+    "entreating",
+    "restring"
+   ],
+   "ms": 21.511791
+  },
+  {
+   "kind": "repeat",
+   "input": "meessage",
+   "expected": "message",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "message",
+    "massage",
+    "meagerness"
+   ],
+   "ms": 15.81442
+  },
+  {
+   "kind": "extra",
+   "input": "aefternoon",
+   "expected": "afternoon",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "afternoon"
+   ],
+   "ms": 19.627422
+  },
+  {
+   "kind": "proper",
+   "input": "Japaen",
+   "expected": "Japan",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "Japan"
+   ],
+   "ms": 16.109623
+  },
+  {
+   "kind": "missing",
+   "input": "miror",
+   "expected": "mirror",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "mirror",
+    "minor"
+   ],
+   "ms": 9.578105
+  },
+  {
+   "kind": "extra",
+   "input": "unsiverse",
+   "expected": "universe",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "universe",
+    "university"
+   ],
+   "ms": 18.847038
+  },
+  {
+   "kind": "extra",
+   "input": "detecstive",
+   "expected": "detective",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "detective",
+    "detectives",
+    "destructive"
+   ],
+   "ms": 19.994021
+  },
+  {
+   "kind": "transposition",
+   "input": "floewr",
+   "expected": "flower",
+   "rank": 0,
+   "flag": true,
+   "choices": [
+    "floor",
+    "flour"
+   ],
+   "ms": 0.213346
+  },
+  {
+   "kind": "transposition",
+   "input": "pictuer",
+   "expected": "picture",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "picture"
+   ],
+   "ms": 14.249717
+  },
+  {
+   "kind": "repeat",
+   "input": "harrvest",
+   "expected": "harvest",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "harvest",
+    "harshest",
+    "starve"
+   ],
+   "ms": 17.309078
+  },
+  {
+   "kind": "transposition",
+   "input": "lbirary",
+   "expected": "library",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "library"
+   ],
+   "ms": 13.585003
+  },
+  {
+   "kind": "adjacent",
+   "input": "builfing",
+   "expected": "building",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "building",
+    "fulfilling"
+   ],
+   "ms": 20.867334
+  },
+  {
+   "kind": "extra",
+   "input": "wuater",
+   "expected": "water",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "water"
+   ],
+   "ms": 18.914338
+  },
+  {
+   "kind": "adjacent",
+   "input": "sikver",
+   "expected": "silver",
+   "rank": 2,
+   "flag": true,
+   "choices": [
+    "skiver",
+    "silver"
+   ],
+   "ms": 16.386989
+  },
+  {
+   "kind": "transposition",
+   "input": "wokrshop",
+   "expected": "workshop",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "workshop",
+    "woodshop"
+   ],
+   "ms": 18.625676
+  },
+  {
+   "kind": "valid",
+   "input": "android",
+   "expected": "android",
+   "rank": 0,
+   "flag": false,
+   "choices": [],
+   "ms": 0.259719
+  },
+  {
+   "kind": "contraction",
+   "input": "arent",
+   "expected": "aren't",
+   "rank": 5,
+   "flag": true,
+   "choices": [
+    "rent",
+    "ardent",
+    "argent",
+    "parent",
+    "aren't",
+    "arena",
+    "anent",
+    "agent"
+   ],
+   "ms": 14.776422
+  },
+  {
+   "kind": "context",
+   "input": "then",
+   "expected": "then",
+   "rank": 0,
+   "flag": false,
+   "choices": [],
+   "ms": 0.242137
+  },
+  {
+   "kind": "extra",
+   "input": "sleteping",
+   "expected": "sleeping",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "sleeping",
+    "sleeting"
+   ],
+   "ms": 24.605497
+  },
+  {
+   "kind": "repeat",
+   "input": "whhisper",
+   "expected": "whisper",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "whisper",
+    "whipper"
+   ],
+   "ms": 18.170358
+  },
+  {
+   "kind": "adjacent",
+   "input": "kitchrn",
+   "expected": "kitchen",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "kitchen"
+   ],
+   "ms": 13.35282
+  },
+  {
+   "kind": "repeat",
+   "input": "affternoon",
+   "expected": "afternoon",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "afternoon",
+    "afterburner"
+   ],
+   "ms": 18.888051
+  },
+  {
+   "kind": "double",
+   "input": "accomodate",
+   "expected": "accommodate",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "accommodate",
+    "accommodating"
+   ],
+   "ms": 18.93676
+  },
+  {
+   "kind": "repeat",
+   "input": "advventure",
+   "expected": "adventure",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "adventure",
+    "adv venture",
+    "adv-venture",
+    "adventurist",
+    "adventurous",
+    "adventurism",
+    "venture"
+   ],
+   "ms": 18.809008
+  },
+  {
+   "kind": "adjacent",
+   "input": "messengrr",
+   "expected": "messenger",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "messenger",
+    "messeigneurs"
+   ],
+   "ms": 18.012556
+  },
+  {
+   "kind": "missing",
+   "input": "aternoon",
+   "expected": "afternoon",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "afternoon",
+    "paternoster"
+   ],
+   "ms": 17.014203
+  },
+  {
+   "kind": "adjacent",
+   "input": "emoty",
+   "expected": "empty",
+   "rank": 1,
+   "flag": true,
+   "choices": [
+    "empty",
+    "emote"
+   ],
+   "ms": 8.315425
+  }
+ ]
+]

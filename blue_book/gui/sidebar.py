@@ -92,6 +92,9 @@ class Sidebar(QWidget):
                     checkbox.toggled.connect(lambda value, n=name: self._option(settings, n, value))
                     self.spelling_options[name] = checkbox
                     controls.addWidget(checkbox)
+                button = QPushButton('Enable all implemented rules')
+                button.clicked.connect(self._spelling_all)
+                controls.addWidget(button)
                 controls.addWidget(QLabel('Delay after typing (ms)'))
                 delay = QSpinBox()
                 delay.setRange(50, 5000)
@@ -158,6 +161,7 @@ class Sidebar(QWidget):
                 panel = QWidget()
                 options = QVBoxLayout(panel)
                 self.punctuation_rules = {}
+                self.punctuation_groups = {}
                 groups = {}
                 for rule in PUNCTUATION_RULES:
                     if rule.subcategory not in groups:
@@ -171,6 +175,7 @@ class Sidebar(QWidget):
                         body.hide()
                         options.addWidget(group)
                         groups[rule.subcategory] = body_layout
+                        self.punctuation_groups[rule.subcategory] = group
                     box = QCheckBox(rule.name)
                     box.setToolTip(rule.description)
                     box.setAccessibleDescription(rule.description)
@@ -207,6 +212,7 @@ class Sidebar(QWidget):
                 panel = QWidget()
                 options = QVBoxLayout(panel)
                 self.grammar_rules = {}
+                self.grammar_groups = {}
                 groups = {}
                 for rule in GRAMMAR_RULES:
                     if rule.subcategory not in groups:
@@ -220,6 +226,7 @@ class Sidebar(QWidget):
                         body.hide()
                         options.addWidget(group)
                         groups[rule.subcategory] = body_layout
+                        self.grammar_groups[rule.subcategory] = group
                     box = QCheckBox(rule.name)
                     box.setToolTip(rule.description)
                     box.setAccessibleDescription(rule.description)
@@ -258,6 +265,8 @@ class Sidebar(QWidget):
                 options = QVBoxLayout(panel)
                 boxes = {}
                 groups = {}
+                group_boxes = {}
+                option_boxes = []
                 for rule in FICTION_RULES:
                     if rule.category != category: continue
                     if rule.subcategory not in groups:
@@ -271,6 +280,7 @@ class Sidebar(QWidget):
                         body.hide()
                         options.addWidget(group)
                         groups[rule.subcategory] = inner
+                        group_boxes[rule.subcategory] = group
                     box = QCheckBox(rule.name)
                     box.setChecked(settings.boolean('rules/'+rule.identifier,rule.enabled))
                     box.setToolTip(rule.description)
@@ -282,7 +292,7 @@ class Sidebar(QWidget):
                 else: self.style_rules=boxes
                 for label,value in [('Enable all implemented rules',True),('Disable all rules',False),('Restore recommended defaults',None)]:
                     button=QPushButton(label)
-                    button.clicked.connect(lambda checked=False,v=value,bs=boxes:self._fiction_all(settings,bs,v))
+                    button.clicked.connect(lambda checked=False,v=value,bs=boxes,gs=group_boxes,opts=option_boxes:self._fiction_all(settings,bs,gs,opts,v))
                     options.addWidget(button)
                 if category==Category.DIALOGUE:
                     import json
@@ -298,12 +308,12 @@ class Sidebar(QWidget):
                     for name,label,default in [('style_narration','Check narration',True),('style_dialogue','Check dialogue',False),('style_suggestions','Show editorial suggestions',True),('style_observations','Show informational observations',False)]:
                         box=QCheckBox(label);box.setChecked(saved.get(name,default))
                         box.toggled.connect(lambda v,n=name:self._editorial_option(settings,n,v))
-                        options.addWidget(box)
+                        options.addWidget(box);option_boxes.append(box)
                     for name,label,default in [('max_sentence_words','Narration word threshold',40),('dialogue_max_words','Dialogue word threshold',60),('max_total_clauses','Total clause threshold',8),('max_subordinate_clauses','Subordinate clause threshold',4),('max_nesting_depth','Nesting depth threshold',4),('repetition_min_length','Minimum repeated word length',5),('repetition_count','Repetition count',3),('repetition_distance','Repetition word window',100)]:
                         options.addWidget(QLabel(label));spin=QSpinBox();spin.setRange(1,10000);spin.setValue(saved.get(name,default))
                         spin.valueChanged.connect(lambda v,n=name:self._editorial_option(settings,n,v));options.addWidget(spin)
                     for name,label,default in [('repetition_case_sensitive','Case sensitive repetition',False),('repetition_inflections','Match limited inflections',False),('repetition_narration','Repetition in narration',True),('repetition_dialogue','Repetition in dialogue',False),('repetition_exclude_names','Exclude capitalized words',True)]:
-                        box=QCheckBox(label);box.setChecked(saved.get(name,default));box.toggled.connect(lambda v,n=name:self._editorial_option(settings,n,v));options.addWidget(box)
+                        box=QCheckBox(label);box.setChecked(saved.get(name,default));box.toggled.connect(lambda v,n=name:self._editorial_option(settings,n,v));options.addWidget(box);option_boxes.append(box)
                     combo=QComboBox();combo.addItems(['words','sentences']);combo.setCurrentText(saved.get('repetition_window','words'));combo.setAccessibleName('Repetition window measurement');combo.currentTextChanged.connect(lambda v:self._editorial_option(settings,'repetition_window',v));options.addWidget(combo)
                     button=QPushButton('Editorial rules and profiles…')
                     button.clicked.connect(self.editorialRequested);options.addWidget(button)
@@ -312,26 +322,46 @@ class Sidebar(QWidget):
 
     def _grammar_all(self, settings, value):
         from blue_book_engine.catalog import GRAMMAR_RULES
+        if value is True:
+            for group in self.grammar_groups.values():
+                group.setChecked(True)
         for rule in GRAMMAR_RULES:
             enabled = rule.enabled if value is None else value
             with QSignalBlocker(self.grammar_rules[rule.identifier]):
                 self.grammar_rules[rule.identifier].setChecked(enabled)
             settings.store.setValue("rules/"+rule.identifier, enabled)
+        if value is True:
+            for box in self.grammar_options.values():
+                box.setChecked(True)
         self.configurationChanged.emit()
 
     def _punctuation_all(self, settings, value):
         from blue_book_engine.catalog import PUNCTUATION_RULES
+        if value is True:
+            for group in self.punctuation_groups.values():
+                group.setChecked(True)
         for rule in PUNCTUATION_RULES:
             enabled = rule.enabled if value is None else value
             box = self.punctuation_rules[rule.identifier]
             with QSignalBlocker(box): box.setChecked(enabled)
             settings.store.setValue("rules/"+rule.identifier, enabled)
+        if value is True:
+            for box in self.punctuation_options.values():
+                box.setChecked(True)
         self.configurationChanged.emit()
 
     def _comma_all(self, value):
         from blue_book_engine.catalog import COMMA_RULES
         for rule in COMMA_RULES:
             self.comma_rules[rule.identifier].setChecked(rule.enabled if value is None else value)
+        if value is True:
+            for box in self.comma_options.values():
+                box.setChecked(True)
+
+    def _spelling_all(self):
+        self.spelling_rule.setChecked(True)
+        for box in self.spelling_options.values():
+            box.setChecked(True)
 
     def _comma_option(self, settings, key, value):
         settings.store.setValue(key,value)
@@ -345,9 +375,13 @@ class Sidebar(QWidget):
         settings.set_category(category, enabled)
         self.configurationChanged.emit()
 
-    def _fiction_all(self,settings,boxes,value):
+    def _fiction_all(self,settings,boxes,groups,options,value):
         from blue_book_engine.fiction import RULE_MAP
+        if value is True:
+            for group in groups.values(): group.setChecked(True)
         for rid,box in boxes.items(): box.setChecked(RULE_MAP[rid].enabled if value is None else value)
+        if value is True:
+            for box in options: box.setChecked(True)
 
     def _editorial_option(self,settings,name,value):
         import json

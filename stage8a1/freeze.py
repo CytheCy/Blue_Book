@@ -1,5 +1,6 @@
 """Build evaluation v1 without importing the checker. Refuse to replace a freeze."""
 import hashlib
+import sys
 import json
 from pathlib import Path
 import random
@@ -20,7 +21,11 @@ def record(text, labels, source, annotation):
     seen.add(text)
     rows.append(dict(text=text,labels=labels,source=source,human_review='pending',annotation=annotation))
 
-for line in (root/'scenes.txt').read_text().splitlines():
+confirmation = '--confirmation' in sys.argv
+if confirmation:
+    seen.update(json.loads(l)['text'] for l in (root/'unseen.jsonl').open())
+    seen.update(json.loads(l)['text'] for l in Path('tools/stage7a/data/holdout-v1.jsonl').open())
+for line in (root/('confirmation.txt' if confirmation else 'scenes.txt')).read_text().splitlines():
     if line.startswith('# '):
         title = line[2:]
         continue
@@ -36,6 +41,11 @@ for line in (root/'scenes.txt').read_text().splitlines():
     assert '[' not in text and ']' not in text
     record(text,labels,'Original v1 · '+title,'agent authored')
 print(len(rows))
+if confirmation:
+    assert len(rows)==120
+    with (root/'confirmation.jsonl').open('x') as file:
+        for row in rows:print(json.dumps(row,ensure_ascii=False),file=file)
+    sys.exit()
 assert len(rows)==150
 mutations=[
     (r'\b(?:he|she|it) (was)\b','were','G'),

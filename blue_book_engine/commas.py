@@ -51,6 +51,13 @@ class CommaAnalyzer:
         quotes = quoted_ranges(text,continuation)
         def emit(key, start, end, replacement, why, classification="probable", edits=None):
             if key not in enabled or cancelled(): return
+            if key == "compound" and any(lo < start < hi and not text[lo+1:start].strip()
+                                         for lo, hi in quotes):
+                # A resumed quotation can begin with its own conjunction.
+                return
+            if key == "splice" and re.match(r'\s*(?:the\s+)?(?:\w+\s+){1,3}of\s+(?:which|whom)\b',text[end:],re.I):
+                # A relative supplement cannot stand alone after a semicolon.
+                return
             if start==end and replacement=="," and (text[start:start+1]=="," or text[max(0,start-1):start]==","):
                 return
             dialogue = any(a <= start < b for a,b in quotes) or key.startswith("tag_") and key != "tag_question"
@@ -304,7 +311,10 @@ class CommaAnalyzer:
                             if (not main and end+1==t.head and ts[t.head].tag=="VB" and ts[t.head].dep=="ROOT"
                                     and ts[lo].text.lower() in ("if","when","unless") and ts[end].tag=="VBG"):
                                 emit("intro_clause",ts[end].end,ts[end].end,",",f"The condition ending in “{ts[end].text}” precedes the command “{ts[t.head].text}”.")
-                            if main and end < min(main) and finite(t.head) and ts[t.head].text.lower() not in ("'re","’re","'m","’m"):
+                            if (main and end < min(main) and finite(t.head)
+                                    and ts[t.head].text.lower() not in ("'re","’re","'m","’m")
+                                    and ts[end+1].text.lower() not in ("again","too","either")
+                                    and not any(x.text in ("--",";") for x in ts[i:end+1])):
                                 at=ts[end].end
                                 emit("intro_clause",at,at,",",f"The opening ‘{ts[lo].text}’ clause ends before the main subject.")
                     if "intro_phrase" in needed and t.tag in ("VBG","VBN") and t.dep in ("advcl","csubj") and (i==lo or i==lo+1 and ts[lo].pos=="ADV") and min(subtree(i))==lo and t.head>i and finite(t.head):
@@ -321,7 +331,7 @@ class CommaAnalyzer:
                             simple = all(j < i and ts[j].dep in (
                                 "nsubj", "nsubjpass", "det", "amod", "compound",
                                 "poss", "case", "nummod", "quantmod") for j in modifiers)
-                            if connected and finite(predicate) and simple and not (
+                            if connected and finite(predicate) and simple and ts[lo].tag!="UH" and not (
                                     right.tag in ('VBN','VBG') and any(x.text==',' for x in ts[i+1:predicate])):
                                 emit("subject", t.start, t.end, "",
                                      f"‘{left.text}’ is the parsed subject of ‘{ts[predicate].text}’; no intervening supplement explains this comma.")
@@ -373,7 +383,9 @@ class CommaAnalyzer:
                                 and ts[j-1].pos=="ADJ" and ts[j-1].head==i+1
                                 and all(ts[k].pos in ("ADJ","ADV","CCONJ") for k in range(j+1,i))
                                 for j in range(lo,i))
-                            if not paired_modifier:
+                            address = (right.pos=="PROPN" and i+2<hi and ts[i+2].text in (",","!","?",".")
+                                       and any(a<=t.start<b for a,b in quotes))
+                            if not paired_modifier and not address:
                                 emit("modifier", t.start, t.end, "",
                                      f"‘{left.text}’ directly modifies ‘{right.text}’; this comma splits the modifier from its noun.")
                     if "address" in needed and t.pos=="PROPN" and t.dep=="npadvmod" and i==hi-2 and ts[lo].tag=="VB" and ts[lo].dep=="ROOT" and not subject(lo):

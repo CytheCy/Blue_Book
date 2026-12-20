@@ -157,7 +157,8 @@ class GrammarAnalyzer:
                 # the main verb. Require a local pronoun after its own comma.
                 local_aside = i>0 and ts[i-1].text==',' and t.tag=='PRP' and t.end+1==verb.start
                 if ((len(v.subject(t.head)) != 1 and not local_aside) or vw == 'be'
-                        or h.dep in ('aux','auxpass')
+                        or (h.dep in ('aux','auxpass') and not
+                            (t.tag=='PRP' and vw in ('is','are','have','has','do','does') and i+1==t.head))
                         or (h.dep in ('xcomp','ccomp') and verb.tag in ('VB','VBP')
                             and ts[h.head].text.lower() in ('see','saw','watch','watched','hear','heard','let','make','made','help','helped'))):
                     n=None
@@ -215,6 +216,11 @@ class GrammarAnalyzer:
                 emit('subject_case',t.start,t.end,{'me':'I','him':'he','us':'we','them':'they'}[w],f'“{t.text}” belongs to the subject of a parsed clause.')
             if (role in ('dobj','pobj','dative') and w in ('i','he','she','we','they')
                     and ts[t.head].text.lower() not in ('than','as')
+                    # A final particle can be mistaken for a preposition in
+                    # "as the train rolled by he waved".
+                    and not (role=='pobj' and i+1<len(ts) and ts[i+1].tag in
+                             ('VBD','VBZ','VBP','MD') and ts[t.head].text.lower() in
+                             ('by','past','through','over','around','off','out'))
                     and not (t.head==i-1 and i>=2 and ts[i-2].text in ('”','"'))):
                 emit('object_case',t.start,token_end,{'i':'me','he':'him','she':'her','we':'us','they':'them'}[w],f'“{t.text}” belongs to a parsed object, so object case applies.')
             if role=='dobj' and w.endswith(('self','selves')):
@@ -235,6 +241,11 @@ class GrammarAnalyzer:
                     subjects=v.subject(i)
                     if len(subjects)==1 and v.subject(t.head):
                         subject=ts[subjects[0]]
+                        # "opens it's wings" has a possessive error, not a
+                        # missing clause boundary before a new statement.
+                        if (subject.text.lower()=='it' and t.text.lower() in ("'s","’s")
+                                and i+1<len(ts) and ts[i+1].tag in ('NN','NNS','JJ')):
+                            continue
                         gap=text[ts[t.head].end:subject.start]
                         if gap.isspace() and subject.text.lower() in ('he','she','it','they','we','i'):
                             count=len(out)

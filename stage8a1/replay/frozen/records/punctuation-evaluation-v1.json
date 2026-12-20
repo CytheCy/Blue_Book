@@ -370,17 +370,17 @@
     }
   },
   "by_group": {
-    "Parentheses and brackets": {
-      "tp": 2,
+    "Question marks": {
+      "tp": 3,
       "fp": 0,
-      "fn": 0,
+      "fn": 1,
       "precision": 1.0,
-      "recall": 1.0,
+      "recall": 0.75,
       "correct_words": 293,
       "false_positives_per_1000_correct_words": 0.0
     },
-    "Colons": {
-      "tp": 1,
+    "Hyphens": {
+      "tp": 3,
       "fp": 0,
       "fn": 0,
       "precision": 1.0,
@@ -397,7 +397,52 @@
       "correct_words": 293,
       "false_positives_per_1000_correct_words": 0.0
     },
+    "Parentheses and brackets": {
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "correct_words": 293,
+      "false_positives_per_1000_correct_words": 0.0
+    },
+    "Quotation marks": {
+      "tp": 4,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "correct_words": 293,
+      "false_positives_per_1000_correct_words": 0.0
+    },
     "Periods": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "correct_words": 293,
+      "false_positives_per_1000_correct_words": 0.0
+    },
+    "Other punctuation": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "correct_words": 293,
+      "false_positives_per_1000_correct_words": 0.0
+    },
+    "Dashes": {
+      "tp": 2,
+      "fp": 3,
+      "fn": 0,
+      "precision": 0.4,
+      "recall": 1.0,
+      "correct_words": 293,
+      "false_positives_per_1000_correct_words": 10.238907849829351
+    },
+    "Colons": {
       "tp": 1,
       "fp": 0,
       "fn": 0,
@@ -415,23 +460,14 @@
       "correct_words": 293,
       "false_positives_per_1000_correct_words": 0.0
     },
-    "Hyphens": {
-      "tp": 3,
-      "fp": 0,
+    "Ellipses": {
+      "tp": 2,
+      "fp": 1,
       "fn": 0,
-      "precision": 1.0,
+      "precision": 0.6666666666666666,
       "recall": 1.0,
       "correct_words": 293,
-      "false_positives_per_1000_correct_words": 0.0
-    },
-    "Question marks": {
-      "tp": 3,
-      "fp": 0,
-      "fn": 1,
-      "precision": 1.0,
-      "recall": 0.75,
-      "correct_words": 293,
-      "false_positives_per_1000_correct_words": 0.0
+      "false_positives_per_1000_correct_words": 3.4129692832764507
     },
     "Apostrophes": {
       "tp": 4,
@@ -441,42 +477,6 @@
       "recall": 0.6666666666666666,
       "correct_words": 293,
       "false_positives_per_1000_correct_words": 0.0
-    },
-    "Other punctuation": {
-      "tp": 1,
-      "fp": 0,
-      "fn": 0,
-      "precision": 1.0,
-      "recall": 1.0,
-      "correct_words": 293,
-      "false_positives_per_1000_correct_words": 0.0
-    },
-    "Quotation marks": {
-      "tp": 4,
-      "fp": 0,
-      "fn": 0,
-      "precision": 1.0,
-      "recall": 1.0,
-      "correct_words": 293,
-      "false_positives_per_1000_correct_words": 0.0
-    },
-    "Dashes": {
-      "tp": 2,
-      "fp": 3,
-      "fn": 0,
-      "precision": 0.4,
-      "recall": 1.0,
-      "correct_words": 293,
-      "false_positives_per_1000_correct_words": 10.238907849829351
-    },
-    "Ellipses": {
-      "tp": 2,
-      "fp": 1,
-      "fn": 0,
-      "precision": 0.6666666666666666,
-      "recall": 1.0,
-      "correct_words": 293,
-      "false_positives_per_1000_correct_words": 3.4129692832764507
     }
   },
   "records": [

@@ -1,0 +1,9 @@
+general-repeated
+general-unique
+qt.qpa.wayland: Failed to create grabbing popup. Ensure popup  QWidgetWindow(0x556a7ca7fff0, name="QMenuClassWindow") has a transientParent set and that parent window has received input.
+strict-repeated
+qt.qpa.wayland: Failed to create grabbing popup. Ensure popup  QWidgetWindow(0x559afc5c1490, name="QMenuClassWindow") has a transientParent set and that parent window has received input.
+strict-unique
+qt.qpa.wayland: Failed to create grabbing popup. Ensure popup  QWidgetWindow(0x55c96b8f27c0, name="QMenuClassWindow") has a transientParent set and that parent window has received input.
+author-repeated
+qt.qpa.wayland: Failed to create grabbing popup. Ensure popup  QWidgetWindow(0x55c22b9de970, name="QMenuClassWindow") has a transientParent set and that parent window has received input.
