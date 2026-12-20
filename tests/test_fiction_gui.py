@@ -1,7 +1,7 @@
 import json
 from dataclasses import replace
-from PySide6.QtCore import QSettings
-from PySide6.QtGui import QTextCursor
+from PySide6.QtCore import QSettings, Qt
+from PySide6.QtGui import QColor, QTextCursor
 from blue_book_engine import Category,CheckConfig
 from blue_book_engine.editorial import built_in_profiles,CustomRule,export_rules
 from blue_book_engine.statistics import DocumentIndex,document_statistics
@@ -13,6 +13,53 @@ def settle(qtbot,w):
  qtbot.waitUntil(lambda:all(not c.active and not c.dirty and not c.timer.isActive() for c in (w.checking,w.checking.grammar)),timeout=30000)
 def load(qtbot,w,text):w.editor.load(LoadedFile(text,()));settle(qtbot,w)
 def marks(w):return [(b,f) for b,f in w.checking.findings() if f.category in (Category.DIALOGUE,Category.STYLE)]
+
+def test_click_keeps_fragment_until_edited(qtbot, window):
+    w = window
+    w.sidebar.style_rules['style.fragment'].setChecked(True)
+    w.sidebar.punctuation_rules['punctuation.missing_period'].setChecked(True)
+    w.sidebar.punctuation_options['optional'].setChecked(True)
+    text = 'We arrived.\nWe left. My as look like us. We stayed.\n\nWe slept.'
+    load(qtbot, w, text)
+
+    def fragments():
+        return [(b, f) for b, f in marks(w) if f.rule_id == 'style.fragment']
+
+    [(block, finding)] = fragments()
+    assert finding.original_text == 'My as look like us.'
+    count = len(list(w.checking.findings()))
+    cursor = w.checking.anchor(block, finding)
+    point = QTextCursor(cursor)
+    point.setPosition(cursor.selectionStart() + 3)
+    qtbot.mouseClick(w.editor.viewport(), Qt.LeftButton, pos=w.editor.cursorRect(point).center())
+    assert w.editor.textCursor().block() == block
+    settle(qtbot, w)
+    if w.checking.popup:
+        w.checking.popup.close()
+    assert fragments() == [(block, finding)]
+    assert len(list(w.checking.findings())) == count
+    assert list(w.editor.style_underline_segments(preference=True))
+    assert not w.editor.document().isModified()
+
+    cursor.insertText('We came back.')
+    w.editor.moveCursor(QTextCursor.End)
+    settle(qtbot, w)
+    assert not fragments()
+
+def test_style_dots_have_visible_thickness(qtbot,window):
+ w=window;w.sidebar.style_rules['style.filler'].setChecked(True)
+ load(qtbot,w,'The robot is very tall.')
+ assert any(f.rule_id=='style.filler' for _,f in w.checking.grammar.findings())
+ first,last=next(iter(w.editor.style_underline_segments()))
+ image=w.editor.viewport().grab().toImage()
+ yellow=QColor('#e8c57c' if w.editor.palette().base().color().lightness()<128 else '#805600')
+ scale=image.devicePixelRatio()
+ y=round(first.y()*scale)
+ def matches(x,row):
+  color=image.pixelColor(x,row)
+  return all(abs(a-b)<35 for a,b in zip(color.getRgb()[:3],yellow.getRgb()[:3]))
+ assert any(sum(matches(x,row) for row in range(max(0,y-4),min(image.height(),y+5)))>=2
+            for x in range(max(0,round(first.x()*scale)),min(image.width(),round(last.x()*scale))))
 
 def test_dialogue_style_correction_safety(qtbot,window):
  w=window;load(qtbot,w,'😀 “I understand.” she says.')

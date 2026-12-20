@@ -63,6 +63,15 @@ class Sidebar(QWidget):
     dictionaryRequested = Signal()
     editorialRequested = Signal()
 
+    @staticmethod
+    def _restore_group(settings, category, subcategory, group, body):
+        key = f"sidebar/groups/{category.value}/{subcategory}"
+        expanded = settings.boolean(key, False)
+        group.setChecked(expanded)
+        body.setVisible(expanded)
+        group.toggled.connect(body.setVisible)
+        group.toggled.connect(lambda value: settings.store.setValue(key, value))
+
     def __init__(self, settings, parent=None):
         super().__init__(parent)
         self.setMinimumWidth(190)
@@ -170,9 +179,7 @@ class Sidebar(QWidget):
                         body = QWidget()
                         body_layout = QVBoxLayout(body)
                         QVBoxLayout(group).addWidget(body)
-                        group.toggled.connect(body.setVisible)
-                        group.setChecked(False)
-                        body.hide()
+                        self._restore_group(settings, category, rule.subcategory, group, body)
                         options.addWidget(group)
                         groups[rule.subcategory] = body_layout
                         self.punctuation_groups[rule.subcategory] = group
@@ -221,9 +228,7 @@ class Sidebar(QWidget):
                         body = QWidget()
                         body_layout = QVBoxLayout(body)
                         QVBoxLayout(group).addWidget(body)
-                        group.toggled.connect(body.setVisible)
-                        group.setChecked(False)
-                        body.hide()
+                        self._restore_group(settings, category, rule.subcategory, group, body)
                         options.addWidget(group)
                         groups[rule.subcategory] = body_layout
                         self.grammar_groups[rule.subcategory] = group
@@ -275,9 +280,7 @@ class Sidebar(QWidget):
                         body = QWidget()
                         inner = QVBoxLayout(body)
                         QVBoxLayout(group).addWidget(body)
-                        group.toggled.connect(body.setVisible)
-                        group.setChecked(False)
-                        body.hide()
+                        self._restore_group(settings, category, rule.subcategory, group, body)
                         options.addWidget(group)
                         groups[rule.subcategory] = inner
                         group_boxes[rule.subcategory] = group

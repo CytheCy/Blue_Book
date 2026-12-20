@@ -4,7 +4,7 @@ Primary source: [GrammarBook punctuation index](https://www.grammarbook.com/punc
 
 ## Shared policy
 
-Live text never receives missing-opening-closure or terminal insertion merely because typing pauses. The library’s `completed=True` opts into finalized checks. The desktop treats a paragraph as finalized only when the cursor has moved away and a following nonempty paragraph supplies a boundary; a following opening quotation prevents premature closure of continuing dialogue. Open cross-paragraph parentheses are retained as boundary context. The final manuscript paragraph remains conservative.
+The library’s `completed=True` opts into finalized checks. The desktop defers these checks while you edit a paragraph, even if you pause typing. Leaving the edited paragraph allows the checks to run. Moving the cursor back into unchanged text keeps the findings visible. A following nonempty paragraph supplies the required boundary, unless it starts with an opening quotation that could continue dialogue. Open cross-paragraph parentheses are retained as boundary context. The final manuscript paragraph remains conservative.
 
 Markdown headings, bullets, numbered lists, blockquotes, fenced/code paragraphs, links, URLs, common file extensions and paths bypass patterns. This coarse policy sacrifices recall. Unknown mathematical or programming notation outside those forms may still be mistaken for prose. Single quotation/apostrophe nesting, semantic quotation scope, and ambiguous lexical compounds are deferred. Ordinary apostrophes and nested valid quotations are accepted without broad normalization.
 

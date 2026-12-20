@@ -1,5 +1,4 @@
 from PySide6.QtCore import QSettings
-from PySide6.QtGui import QTextCharFormat
 from blue_book_engine import Category, Correction,TextEdit
 from blue_book.settings import Settings
 from test_comma_gui import settle,load
@@ -11,7 +10,6 @@ def test_grammar_controls_correction_stale_undo(qtbot,window):
  load(qtbot,w,'😀 The machines is running.')
  b,f=marks(w)[0]
  assert f.original_text=='is' and f.display_end-f.display_start==2
- assert any(r.format.underlineStyle()==QTextCharFormat.DashUnderline for r in b.layout().formats())
  assert not w.editor.document().isModified()
  anchor=c.anchor(b,f);generation=c.generation
  c.correct(anchor,f,f.corrections[0],generation);settle(qtbot,w)

@@ -8,6 +8,7 @@ from PySide6.QtGui import (QTextBlockUserData, QSyntaxHighlighter, QTextCharForm
                           QColor, QTextCursor, QDesktopServices)
 from PySide6.QtWidgets import QMenu, QWidgetAction, QLabel
 from blue_book_engine import Category, to_qt_position, Correction
+from blue_book_engine.catalog import METADATA
 from blue_book_engine.commas import CommaAnalyzer
 from blue_book_engine.punctuation import PunctuationAnalyzer
 from blue_book_engine.grammar import GrammarAnalyzer
@@ -120,18 +121,19 @@ class Decorations(QSyntaxHighlighter):
                     from PySide6.QtWidgets import QApplication
                     dark = QApplication.palette().base().color().lightness() < 128
                     fmt.setUnderlineColor(QColor("#e5acff" if dark else "#793a91"))
-                    fmt.setUnderlineStyle(QTextCharFormat.UnderlineStyle.DashDotLine)
                 if finding.category == Category.GRAMMAR:
                     from PySide6.QtWidgets import QApplication
                     dark = QApplication.palette().base().color().lightness() < 128
                     fmt.setUnderlineColor(QColor("#8de5bc" if dark else "#006b49"))
-                    fmt.setUnderlineStyle(QTextCharFormat.UnderlineStyle.DashUnderline)
                 if finding.category in (Category.DIALOGUE, Category.STYLE):
                     from PySide6.QtWidgets import QApplication
                     dark = QApplication.palette().base().color().lightness() < 128
                     fmt.setUnderlineColor(QColor('#e8c57c' if dark else '#805600'))
-                    fmt.setUnderlineStyle(QTextCharFormat.UnderlineStyle.DotLine if finding.category==Category.STYLE else QTextCharFormat.UnderlineStyle.DashDotDotLine)
-                    if finding.classification=='preference': fmt.setUnderlineStyle(QTextCharFormat.UnderlineStyle.SingleUnderline)
+                    # The editor paints style dots with a wider stroke than Qt's built-in underline.
+                    if finding.category == Category.DIALOGUE:
+                        fmt.setUnderlineStyle(QTextCharFormat.UnderlineStyle.DashDotDotLine)
+                    if finding.category == Category.DIALOGUE and finding.classification == 'preference':
+                        fmt.setUnderlineStyle(QTextCharFormat.UnderlineStyle.SingleUnderline)
                 if finding.category == Category.SPELLING:
                     overlap = any(other.category != Category.SPELLING and a < end and b > start
                                   for a,b,other in data.ranges)
@@ -189,7 +191,7 @@ class CheckingController(QObject):
         self.fenced = set()
         editor.document().contentsChange.connect(self.changed)
         editor.documentReplaced.connect(self.replaced)
-        self.cursor_block = editor.textCursor().block()
+        self.editing_block = None
         if grammar:
             editor.cursorPositionChanged.connect(self.cursor_moved)
         if not grammar:
@@ -202,18 +204,16 @@ class CheckingController(QObject):
             self.grammar.error.connect(self.error)
 
     def cursor_moved(self):
-        current = self.editor.textCursor().block()
-        if current == self.cursor_block: return
-        previous, self.cursor_block = self.cursor_block, current
-        if not self.enabled or self.editor._loading: return
-        config = self.config
-        from blue_book_engine.punctuation import RULE_MAP
-        if not config.punctuation_optional or not any(config.is_enabled(RULE_MAP[k])
-                for k in ('missing_period','quote_unmatched')): return
-        # Context-sensitive findings in both old and new cursor blocks must refresh.
+        # Leaving edited text allows completion checks. Entering a paragraph
+        # to inspect a finding does not make its text unfinished again.
+        block = self.editing_block
+        if block is None or self.editor._loading or block == self.editor.textCursor().block():
+            return
+        self.editing_block = None
+        if not self.enabled or not block.isValid() or not block.next().isValid():
+            return
         self.invalidate()
-        for block in (previous,current):
-            if block.isValid(): self.dirty[id(self.data(block))] = block
+        self.dirty[id(self.data(block))] = block
         self.timer.start(self.settings.debounce_ms)
 
     def owns(self, finding):
@@ -275,6 +275,7 @@ class CheckingController(QObject):
         self.findingsChanged.emit()
 
     def replaced(self):
+        self.editing_block = None
         self.revision += 1
         self.invalidate()
         self.ignored_once.clear()
@@ -292,6 +293,10 @@ class CheckingController(QObject):
         doc = self.editor.document()
         block = doc.findBlock(position)
         last = doc.findBlock(min(position+added, doc.characterCount()-1)).blockNumber()
+        if self.grammar_mode:
+            current = self.editor.textCursor().block()
+            if block.blockNumber() <= current.blockNumber() <= last:
+                self.editing_block = current
         fence_changed = bool(self.fenced)
         while block.isValid() and block.blockNumber() <= last:
             data = self.data(block)
@@ -370,13 +375,13 @@ class CheckingController(QObject):
         fenced = self.fenced.copy()
         items = [(text, block.blockNumber() in fenced) for block, text in selected]
         boundary_states = [contexts.get(block.blockNumber(), DelimiterState()) for block, _ in selected]
-        finalized = [block != self.editor.textCursor().block() and block.next().isValid()
+        finalized = [block != self.editing_block and block.next().isValid()
             and bool(block.next().text().strip()) and not block.next().text().lstrip().startswith(('“','"'))
             and not self.data(block).punctuation_state.brackets for block,_ in selected]
         # A punctuated paragraph before a blank line is complete for style
         # observations. Keep stricter lookahead for quote and bracket repairs.
         style_finalized = [
-            complete or (block != self.editor.textCursor().block() and block.next().isValid()
+            complete or (block != self.editing_block and block.next().isValid()
                          and not block.next().text().strip() and text.rstrip().endswith(('.', '!', '?')))
             for (block, text), complete in zip(selected, finalized)]
         self.cancel = cancelled = Event()
@@ -569,7 +574,15 @@ class CheckingController(QObject):
         generation = self.generation
         menu = self.popup = QMenu(self.editor)
         menu.setAttribute(Qt.WidgetAttribute.WA_DeleteOnClose)
-        menu.addSection(f'{finding.category.value.title()}: {finding.original_text}')
+        rule_metadata = METADATA.get(finding.rule_id, {})
+        group = rule_metadata.get('group')
+        if finding.rule_id.startswith('custom.'):
+            group = next((rule.group for rule in self.config.custom_rules
+                          if rule.identifier == finding.rule_id), group)
+        heading = ', '.join(part for part in (
+            finding.category.value.title(), group,
+            finding.rule_name or rule_metadata.get('name')) if part)
+        menu.addSection(heading)
         explanation = QWidgetAction(menu)
         label = QLabel(finding.explanation)
         label.setTextFormat(Qt.TextFormat.PlainText)
@@ -580,9 +593,8 @@ class CheckingController(QObject):
         explanation.setDefaultWidget(label)
         menu.addAction(explanation)
         if finding.category != Category.SPELLING:
-            menu.addAction(f'{finding.rule_name} · {finding.classification}').setEnabled(False)
+            menu.addAction(finding.classification.title()).setEnabled(False)
         if finding.source_reference:
-            from blue_book_engine.catalog import METADATA
             source_url = METADATA.get(finding.rule_id, {}).get("source_url")
             if source_url:
                 menu.addAction(finding.source_reference, lambda: QDesktopServices.openUrl(QUrl(source_url)))

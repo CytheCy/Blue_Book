@@ -112,6 +112,25 @@ def test_persistence(window, qtbot):
     assert store.contains("window/geometry")
 
 
+def test_grammar_group_selection_survives_restart(window, qtbot):
+    groups = list(window.sidebar.grammar_groups.items())
+    assert len(groups) >= 2
+    enabled_name, enabled_group = groups[0]
+    disabled_name, disabled_group = groups[1]
+    enabled_group.setChecked(True)
+    assert not disabled_group.isChecked()
+
+    settings_path = window.settings.store.fileName()
+    window.close()
+    reopened = MainWindow(Settings(QSettings(settings_path, QSettings.Format.IniFormat)))
+    qtbot.addWidget(reopened)
+    reopened.show()
+
+    assert reopened.sidebar.grammar_groups[enabled_name].isChecked()
+    assert not reopened.sidebar.grammar_groups[disabled_name].isChecked()
+    assert reopened.sidebar.controls[Category.GRAMMAR].switch.isChecked()
+
+
 @pytest.mark.parametrize("text, expected", [("", 0), ("Hello, world!", 2), ("Don't re-write Mary’s tale.", 4), ("😀 — …", 0), ("漢字 café\nthree\t4", 4)])
 def test_words(text, expected):
     assert word_count(text) == expected

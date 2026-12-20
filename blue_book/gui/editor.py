@@ -36,8 +36,11 @@ class Editor(QPlainTextEdit):
         self.document().contentsChange.connect(self._changed)
 
     COMMA_UNDERLINE_WIDTH = 2.5
+    PUNCTUATION_UNDERLINE_WIDTH = 2.5
+    GRAMMAR_UNDERLINE_WIDTH = 2.5
+    STYLE_UNDERLINE_WIDTH = 2.5
 
-    def comma_underline_segments(self):
+    def _underline_segments(self, category, preference=None):
         """Visible underline geometry from live Qt layouts (UTF-16 ranges)."""
         block = self.firstVisibleBlock()
         offset = self.contentOffset()
@@ -46,7 +49,9 @@ class Editor(QPlainTextEdit):
             if top > self.viewport().height():
                 break
             data = block.userData()
-            ranges = [r for r in getattr(data, "ranges", ()) if r[2].category == Category.COMMAS]
+            ranges = [r for r in getattr(data, "ranges", ())
+                      if r[2].category == category and
+                      (preference is None or (r[2].classification == 'preference') == preference)]
             if block.isVisible() and ranges:
                 layout = block.layout()
                 for index in range(layout.lineCount()):
@@ -64,6 +69,18 @@ class Editor(QPlainTextEdit):
                         yield QPointF(left,y), QPointF(right,y)
             block = block.next()
 
+    def comma_underline_segments(self):
+        return self._underline_segments(Category.COMMAS)
+
+    def punctuation_underline_segments(self):
+        return self._underline_segments(Category.PUNCTUATION)
+
+    def grammar_underline_segments(self):
+        return self._underline_segments(Category.GRAMMAR)
+
+    def style_underline_segments(self, preference=False):
+        return self._underline_segments(Category.STYLE, preference)
+
     def paintEvent(self, event):
         super().paintEvent(event)
         painter = QPainter(self.viewport())
@@ -73,6 +90,24 @@ class Editor(QPlainTextEdit):
         pen = QPen(color, self.COMMA_UNDERLINE_WIDTH, Qt.PenStyle.SolidLine, Qt.PenCapStyle.RoundCap)
         painter.setPen(pen)
         for first, last in self.comma_underline_segments():
+            painter.drawLine(first,last)
+        dark = self.palette().base().color().lightness() < 128
+        color = QColor('#e5acff' if dark else '#793a91')
+        painter.setPen(QPen(color, self.PUNCTUATION_UNDERLINE_WIDTH,
+                            Qt.PenStyle.DashDotLine, Qt.PenCapStyle.RoundCap))
+        for first, last in self.punctuation_underline_segments():
+            painter.drawLine(first,last)
+        color = QColor('#8de5bc' if dark else '#006b49')
+        painter.setPen(QPen(color, self.GRAMMAR_UNDERLINE_WIDTH,
+                            Qt.PenStyle.DashLine, Qt.PenCapStyle.RoundCap))
+        for first, last in self.grammar_underline_segments():
+            painter.drawLine(first,last)
+        color = QColor('#e8c57c' if dark else '#805600')
+        painter.setPen(QPen(color, self.STYLE_UNDERLINE_WIDTH, Qt.PenStyle.DotLine, Qt.PenCapStyle.RoundCap))
+        for first, last in self.style_underline_segments():
+            painter.drawLine(first,last)
+        painter.setPen(QPen(color, self.STYLE_UNDERLINE_WIDTH, Qt.PenStyle.SolidLine, Qt.PenCapStyle.RoundCap))
+        for first, last in self.style_underline_segments(preference=True):
             painter.drawLine(first,last)
         painter.end()
 

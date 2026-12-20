@@ -1,6 +1,6 @@
 import pytest
 from PySide6.QtCore import QSettings
-from PySide6.QtGui import QTextCharFormat, QTextCursor
+from PySide6.QtGui import QTextCursor
 from blue_book_engine import Category
 from blue_book.settings import Settings
 from blue_book.files import LoadedFile
@@ -15,7 +15,6 @@ def test_activation_persistence_ignore_undo(qtbot,window):
  b,f=marks(w)[0]
  assert f.original_text=='Its' and not w.editor.document().isModified()
  data=b.userData();assert any(x[2] is f for x in data.ranges)
- assert any(r.format.underlineStyle()==QTextCharFormat.DashDotLine for r in b.layout().formats())
  cursor=c.anchor(b,f);generation=c.generation
  c.correct(cursor,f,f.corrections[0],generation);settle(qtbot,w)
  assert w.editor.snapshot()=="😀 It's raining."
@@ -116,6 +115,12 @@ def test_finalized_quote_and_statement(qtbot,window):
  assert any(f.rule_id=='punctuation.quote_unmatched' for b,f in marks(w))
  # A continued quotation keeps later paragraphs in dialogue; use separate finalized narration.
  w.editor.load(LoadedFile('The guard opens the heavy door\nThe lamps burn.',()))
+ w.editor.moveCursor(QTextCursor.End);settle(qtbot,w)
+ assert any(f.rule_id=='punctuation.missing_period' for b,f in marks(w))
+ w.editor.moveCursor(QTextCursor.Start);settle(qtbot,w)
+ assert any(f.rule_id=='punctuation.missing_period' for b,f in marks(w))
+ w.editor.insertPlainText('Today ');settle(qtbot,w)
+ assert not any(f.rule_id=='punctuation.missing_period' for b,f in marks(w))
  w.editor.moveCursor(QTextCursor.End);settle(qtbot,w)
  assert any(f.rule_id=='punctuation.missing_period' for b,f in marks(w))
 
