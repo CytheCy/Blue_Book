@@ -42,7 +42,8 @@ def groups(rid,region):
 def holdout(dataset='holdout'):
     rows=read(dataset+'.jsonl')
     results={}
-    for version in ('before','first','after'):
+    versions = ('before','first','after')
+    for version in versions:
         records=read(version+'-'+dataset+'.jsonl')
         assert len(records)==3*len(rows)
         for profile in dict.fromkeys(x[1] for x in records):
@@ -51,6 +52,8 @@ def holdout(dataset='holdout'):
             hits=[]
             review=[]
             alerts=Counter()
+            definite=defaultdict(Counter)
+            supplied=Counter()
             for i,n,fs in records:
                 if n!=profile:continue
                 t=rows[i]['text']
@@ -66,7 +69,11 @@ def holdout(dataset='holdout'):
                                 (x[0]<=a<=x[1] if a==b else max(a,x[0])<min(b,x[1]))),None)
                     for g in groups(rid,region(a)):
                         counts[g]['tp' if match else 'fp']+=1
+                    if f['definite']:
+                        for scope in groups(rid,region(a)):
+                            definite[scope]['tp' if match else 'fp']+=1
                     if match:
+                        supplied['with_edit' if fixes else 'explanation_only']+=1
                         remaining.remove(match)
                         left,right,repair,_=match
                         hits.append([i,rid,left])
@@ -80,8 +87,11 @@ def holdout(dataset='holdout'):
                 counts[r.identifier]
                 counts[r.category.value]
             table={g:metrics(c['tp'],c['fp'],c['fn'],word.get(g,sum(word.values()))) for g,c in counts.items()}
+            for c in definite.values():
+                c['precision']=round(c['tp']/(c['tp']+c['fp']),5)
             baseline=results.get('before',{}).get(profile,{}).get('hits',hits)
             results.setdefault(version,{})[profile]=dict(scores=table,hits=hits,review=review,raw_alerts=alerts,
+                definite_alerts=definite,matched_corrections=supplied,
                 added=[h for h in hits if h not in baseline],lost=[h for h in baseline if h not in hits])
             print(version,profile,table['all'],len(results[version][profile]['lost']))
     (root/('accuracy.json' if dataset=='holdout' else dataset+'-scores.json')).write_text(json.dumps(results,indent=2,ensure_ascii=False)+'\n')
@@ -147,9 +157,15 @@ def diagnostic():
                 c=data['counts']
                 line(f"|{v}|{name}|{c['error']}/{sum(x[1]=='error' for x in items)}|{c['probable']}/{sum(x[1]=='probable' for x in items)}|{len(data['fp'])}|{len(data['edit_disagreements'])}|")
         line('\nThe baseline inserted a comma where the question needed a question mark, and treated “and what appears” as a new statement. Its tag after “this” left the pronoun capitalized. The revised tag repair combines the two edits. Crem counts as an unmatched spelling alert with empty personal vocabulary. Add it to the dictionary to recognize it. See diagnostic.json for offsets and the fixture JSONL files for explanations, edits, classifications and ranges.\n')
+        line('## Profile and explanation review\n')
+        line('General marks the four supported attribution and action errors without additional style advice. Strict also reports the doubled article, the repeated intensifier and “small little”. Only the article duplication has an executable deletion. The two uses of “very” could be emphasis.\n')
+        line('Custom adds eight perception or thought observations, two filler flags, three passive readings, one fragment and five preferred-vocabulary suggestions. It also calls out five following tags, five opportunities for a preceding beat and one interrupting tag. Some of these describe the same passage. The “appears” findings can express genuine uncertainty, and “be damaged” can describe a state. Removing those words mechanically would risk changing meaning. The profile does not rewrite them.\n')
+        line('The four spoken grammar errors are visible with the diagnostic All configuration. “Would of” and “could of” need the auxiliary have before participles. “Suppose” follows a form of be, and “Your” introduces a construction that means “you are going to”. These checks are separate from attribution punctuation. The built-ins preserve spoken grammar.\n')
+        line('## Reference choices\n')
         line('The reference applies error and probable rows only. It preserves deliberate emphasis, interrupted speech, the identity of the unspecified walker, the fragment and the voice of the conditional. “If we had brought” is another reading. The dangling opening needs author input. Formal singular neither and present we’re are editorial assumptions. No personal Fem substitution is made in the reference.')
 if __name__=='__main__':
     holdout()
     holdout('reserve')
     holdout('final')
+    holdout('independent')
     diagnostic()

@@ -45,7 +45,7 @@ def replay(w):
     counts=Counter()
     seen=set()
     c=w.checking
-    for data in ('fixture','holdout','reserve','final'):
+    for data in ('fixture','holdout','reserve','final','independent'):
         texts=[(root/'original.txt').read_text()] if data=='fixture' else [
             r['text'] for r in map(json.loads,(root/(data+'.jsonl')).open())]
         for i,n,fs in map(json.loads,(root/('after-'+data+'.jsonl')).open()):

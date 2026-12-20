@@ -1,0 +1,970 @@
+{
+  "corpus_version": 1,
+  "sentences": 75,
+  "words": 450,
+  "all": {
+    "tp": 26,
+    "fp": 1,
+    "fn": 2,
+    "precision": 0.9629629629629629,
+    "recall": 0.9285714285714286,
+    "correct_words": 269,
+    "false_positives_per_1000_correct_words": 3.717472118959108
+  },
+  "by_classification": {
+    "definite": {
+      "tp": 10,
+      "fp": 0,
+      "fn": 18,
+      "precision": 1.0,
+      "recall": 0.35714285714285715,
+      "correct_words": 269,
+      "false_positives_per_1000_correct_words": 0.0
+    },
+    "probable": {
+      "tp": 13,
+      "fp": 0,
+      "fn": 15,
+      "precision": 1.0,
+      "recall": 0.4642857142857143,
+      "correct_words": 269,
+      "false_positives_per_1000_correct_words": 0.0
+    },
+    "optional": {
+      "tp": 3,
+      "fp": 1,
+      "fn": 25,
+      "precision": 0.75,
+      "recall": 0.10714285714285714,
+      "correct_words": 269,
+      "false_positives_per_1000_correct_words": 3.717472118959108
+    }
+  },
+  "by_rule": {
+    "commas.compound": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "correct_words": 269,
+      "false_positives_per_1000_correct_words": 0.0
+    },
+    "commas.splice": {
+      "tp": 2,
+      "fp": 1,
+      "fn": 0,
+      "precision": 0.6666666666666666,
+      "recall": 1.0,
+      "correct_words": 269,
+      "false_positives_per_1000_correct_words": 3.717472118959108
+    },
+    "commas.intro_clause": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 1,
+      "precision": 1.0,
+      "recall": 0.5,
+      "correct_words": 269,
+      "false_positives_per_1000_correct_words": 0.0
+    },
+    "commas.intro_phrase": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "correct_words": 269,
+      "false_positives_per_1000_correct_words": 0.0
+    },
+    "commas.serial": {
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "correct_words": 269,
+      "false_positives_per_1000_correct_words": 0.0
+    },
+    "commas.series": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "precision": null,
+      "recall": null,
+      "correct_words": 269,
+      "false_positives_per_1000_correct_words": 0.0
+    },
+    "commas.supplement": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "correct_words": 269,
+      "false_positives_per_1000_correct_words": 0.0
+    },
+    "commas.appositive": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "precision": null,
+      "recall": null,
+      "correct_words": 269,
+      "false_positives_per_1000_correct_words": 0.0
+    },
+    "commas.address": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "correct_words": 269,
+      "false_positives_per_1000_correct_words": 0.0
+    },
+    "commas.response": {
+      "tp": 4,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "correct_words": 269,
+      "false_positives_per_1000_correct_words": 0.0
+    },
+    "commas.transition": {
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "correct_words": 269,
+      "false_positives_per_1000_correct_words": 0.0
+    },
+    "commas.tag_before": {
+      "tp": 3,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "correct_words": 269,
+      "false_positives_per_1000_correct_words": 0.0
+    },
+    "commas.tag_after": {
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "correct_words": 269,
+      "false_positives_per_1000_correct_words": 0.0
+    },
+    "commas.subject": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "precision": null,
+      "recall": 0.0,
+      "correct_words": 269,
+      "false_positives_per_1000_correct_words": 0.0
+    },
+    "commas.date": {
+      "tp": 4,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "correct_words": 269,
+      "false_positives_per_1000_correct_words": 0.0
+    },
+    "commas.suffix": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "correct_words": 269,
+      "false_positives_per_1000_correct_words": 0.0
+    },
+    "commas.tag_question": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "correct_words": 269,
+      "false_positives_per_1000_correct_words": 0.0
+    },
+    "commas.verb_object": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "precision": null,
+      "recall": null,
+      "correct_words": 269,
+      "false_positives_per_1000_correct_words": 0.0
+    },
+    "commas.preposition_object": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "precision": null,
+      "recall": null,
+      "correct_words": 269,
+      "false_positives_per_1000_correct_words": 0.0
+    },
+    "commas.modifier": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "precision": null,
+      "recall": null,
+      "correct_words": 269,
+      "false_positives_per_1000_correct_words": 0.0
+    },
+    "commas.predicate": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "precision": null,
+      "recall": null,
+      "correct_words": 269,
+      "false_positives_per_1000_correct_words": 0.0
+    }
+  },
+  "by_mode": {
+    "narration": {
+      "tp": 14,
+      "fp": 1,
+      "fn": 2,
+      "precision": 0.9333333333333333,
+      "recall": 0.875,
+      "correct_words": 218,
+      "false_positives_per_1000_correct_words": 4.587155963302752
+    },
+    "dialogue": {
+      "tp": 12,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "correct_words": 51,
+      "false_positives_per_1000_correct_words": 0.0
+    }
+  },
+  "records": [
+    {
+      "id": "h001",
+      "text": "The courier carried a parcel across the bridge and the old watchman followed her through the rain.",
+      "expected": [
+        "commas.compound"
+      ],
+      "mode": "narration",
+      "predicted": [
+        {
+          "rule": "commas.compound",
+          "classification": "probable"
+        }
+      ]
+    },
+    {
+      "id": "h002",
+      "text": "Although we knew the route we lost our way.",
+      "expected": [
+        "commas.intro_clause"
+      ],
+      "mode": "narration",
+      "predicted": []
+    },
+    {
+      "id": "h003",
+      "text": "While I was sleeping she repaired the radio.",
+      "expected": [
+        "commas.intro_clause"
+      ],
+      "mode": "narration",
+      "predicted": [
+        {
+          "rule": "commas.intro_clause",
+          "classification": "probable"
+        }
+      ]
+    },
+    {
+      "id": "h004",
+      "text": "The singer was exhausted, her voice was hoarse.",
+      "expected": [
+        "commas.splice"
+      ],
+      "mode": "narration",
+      "predicted": [
+        {
+          "rule": "commas.splice",
+          "classification": "probable"
+        }
+      ]
+    },
+    {
+      "id": "h005",
+      "text": "The bridge was narrow, the river was deep.",
+      "expected": [
+        "commas.splice"
+      ],
+      "mode": "narration",
+      "predicted": [
+        {
+          "rule": "commas.splice",
+          "classification": "probable"
+        }
+      ]
+    },
+    {
+      "id": "h006",
+      "text": "Staring at the empty platform he counted the hours.",
+      "expected": [
+        "commas.intro_phrase"
+      ],
+      "mode": "narration",
+      "predicted": [
+        {
+          "rule": "commas.intro_phrase",
+          "classification": "probable"
+        }
+      ]
+    },
+    {
+      "id": "h007",
+      "text": "The engine, which had failed started.",
+      "expected": [
+        "commas.supplement"
+      ],
+      "mode": "narration",
+      "predicted": [
+        {
+          "rule": "commas.supplement",
+          "classification": "probable"
+        }
+      ]
+    },
+    {
+      "id": "h008",
+      "text": "She packed bread, cheese and apples.",
+      "expected": [
+        "commas.serial"
+      ],
+      "mode": "narration",
+      "predicted": [
+        {
+          "rule": "commas.serial",
+          "classification": "optional"
+        }
+      ]
+    },
+    {
+      "id": "h009",
+      "text": "He bought rope, candles and matches.",
+      "expected": [
+        "commas.serial"
+      ],
+      "mode": "narration",
+      "predicted": [
+        {
+          "rule": "commas.serial",
+          "classification": "optional"
+        }
+      ]
+    },
+    {
+      "id": "h010",
+      "text": "Come here Selene.",
+      "expected": [
+        "commas.address"
+      ],
+      "mode": "dialogue",
+      "predicted": [
+        {
+          "rule": "commas.address",
+          "classification": "optional"
+        }
+      ]
+    },
+    {
+      "id": "h011",
+      "text": "Yes we found the missing prism.",
+      "expected": [
+        "commas.response"
+      ],
+      "mode": "dialogue",
+      "predicted": [
+        {
+          "rule": "commas.response",
+          "classification": "probable"
+        }
+      ]
+    },
+    {
+      "id": "h012",
+      "text": "No they cannot enter the vault.",
+      "expected": [
+        "commas.response"
+      ],
+      "mode": "dialogue",
+      "predicted": [
+        {
+          "rule": "commas.response",
+          "classification": "probable"
+        }
+      ]
+    },
+    {
+      "id": "h013",
+      "text": "Well I never expected a welcome.",
+      "expected": [
+        "commas.response"
+      ],
+      "mode": "dialogue",
+      "predicted": [
+        {
+          "rule": "commas.response",
+          "classification": "probable"
+        }
+      ]
+    },
+    {
+      "id": "h014",
+      "text": "Meanwhile the snow covered their tracks.",
+      "expected": [
+        "commas.transition"
+      ],
+      "mode": "narration",
+      "predicted": [
+        {
+          "rule": "commas.transition",
+          "classification": "probable"
+        }
+      ]
+    },
+    {
+      "id": "h015",
+      "text": "Nevertheless she kept her promise.",
+      "expected": [
+        "commas.transition"
+      ],
+      "mode": "narration",
+      "predicted": [
+        {
+          "rule": "commas.transition",
+          "classification": "probable"
+        }
+      ]
+    },
+    {
+      "id": "h016",
+      "text": "\u201cThe storm is passing\u201d he said.",
+      "expected": [
+        "commas.tag_before"
+      ],
+      "mode": "dialogue",
+      "predicted": [
+        {
+          "rule": "commas.tag_before",
+          "classification": "definite"
+        }
+      ]
+    },
+    {
+      "id": "h017",
+      "text": "\"We have enough fuel.\" they replied.",
+      "expected": [
+        "commas.tag_before"
+      ],
+      "mode": "dialogue",
+      "predicted": [
+        {
+          "rule": "commas.tag_before",
+          "classification": "definite"
+        }
+      ]
+    },
+    {
+      "id": "h018",
+      "text": "\u201cGo\u201d she whispered.",
+      "expected": [
+        "commas.tag_before"
+      ],
+      "mode": "dialogue",
+      "predicted": [
+        {
+          "rule": "commas.tag_before",
+          "classification": "definite"
+        }
+      ]
+    },
+    {
+      "id": "h019",
+      "text": "He asked \u201cCan we trust the ferryman?\u201d",
+      "expected": [
+        "commas.tag_after"
+      ],
+      "mode": "dialogue",
+      "predicted": [
+        {
+          "rule": "commas.tag_after",
+          "classification": "definite"
+        }
+      ]
+    },
+    {
+      "id": "h020",
+      "text": "Selene said \"The map is wrong.\"",
+      "expected": [
+        "commas.tag_after"
+      ],
+      "mode": "dialogue",
+      "predicted": [
+        {
+          "rule": "commas.tag_after",
+          "classification": "definite"
+        }
+      ]
+    },
+    {
+      "id": "h021",
+      "text": "The captain, waited by the window.",
+      "expected": [
+        "commas.subject"
+      ],
+      "mode": "narration",
+      "predicted": []
+    },
+    {
+      "id": "h022",
+      "text": "On October 24 2091 we returned.",
+      "expected": [
+        "commas.date"
+      ],
+      "mode": "narration",
+      "predicted": [
+        {
+          "rule": "commas.date",
+          "classification": "definite"
+        }
+      ]
+    },
+    {
+      "id": "h023",
+      "text": "The September 3, 2088 voyage was canceled.",
+      "expected": [
+        "commas.date"
+      ],
+      "mode": "narration",
+      "predicted": [
+        {
+          "rule": "commas.date",
+          "classification": "definite"
+        }
+      ]
+    },
+    {
+      "id": "h024",
+      "text": "February 8 2177 was the final day.",
+      "expected": [
+        "commas.date"
+      ],
+      "mode": "narration",
+      "predicted": [
+        {
+          "rule": "commas.date",
+          "classification": "definite"
+        }
+      ]
+    },
+    {
+      "id": "h025",
+      "text": "Orin Hale, Sr. was waiting.",
+      "expected": [
+        "commas.suffix"
+      ],
+      "mode": "narration",
+      "predicted": [
+        {
+          "rule": "commas.suffix",
+          "classification": "definite"
+        }
+      ]
+    },
+    {
+      "id": "h026",
+      "text": "She can see us can\u2019t she?",
+      "expected": [
+        "commas.tag_question"
+      ],
+      "mode": "dialogue",
+      "predicted": [
+        {
+          "rule": "commas.tag_question",
+          "classification": "probable"
+        }
+      ]
+    },
+    {
+      "id": "h027",
+      "text": "The door opened and closed.",
+      "expected": [],
+      "mode": "narration",
+      "predicted": []
+    },
+    {
+      "id": "h028",
+      "text": "I sang and she danced.",
+      "expected": [],
+      "mode": "narration",
+      "predicted": []
+    },
+    {
+      "id": "h029",
+      "text": "She touched the wall and listened.",
+      "expected": [],
+      "mode": "narration",
+      "predicted": []
+    },
+    {
+      "id": "h030",
+      "text": "They stayed because the river flooded.",
+      "expected": [],
+      "mode": "narration",
+      "predicted": []
+    },
+    {
+      "id": "h031",
+      "text": "The metal that glowed was dangerous.",
+      "expected": [],
+      "mode": "narration",
+      "predicted": []
+    },
+    {
+      "id": "h032",
+      "text": "The ship which carried the medicine returned.",
+      "expected": [],
+      "mode": "narration",
+      "predicted": []
+    },
+    {
+      "id": "h033",
+      "text": "The scout, who knew the mountain, guided them.",
+      "expected": [],
+      "mode": "narration",
+      "predicted": []
+    },
+    {
+      "id": "h034",
+      "text": "Her friend Selene was waiting.",
+      "expected": [],
+      "mode": "narration",
+      "predicted": []
+    },
+    {
+      "id": "h035",
+      "text": "Captain Orin Hale was waiting.",
+      "expected": [],
+      "mode": "narration",
+      "predicted": []
+    },
+    {
+      "id": "h036",
+      "text": "Three tiny bronze bells rang.",
+      "expected": [],
+      "mode": "narration",
+      "predicted": []
+    },
+    {
+      "id": "h037",
+      "text": "A cold blue light filled the chamber.",
+      "expected": [],
+      "mode": "narration",
+      "predicted": []
+    },
+    {
+      "id": "h038",
+      "text": "Into the still water she gazed.",
+      "expected": [],
+      "mode": "narration",
+      "predicted": []
+    },
+    {
+      "id": "h039",
+      "text": "After sunset we waited.",
+      "expected": [],
+      "mode": "narration",
+      "predicted": []
+    },
+    {
+      "id": "h040",
+      "text": "In the house beyond the dark pine forest she slept.",
+      "expected": [],
+      "mode": "narration",
+      "predicted": []
+    },
+    {
+      "id": "h041",
+      "text": "No stars tonight.",
+      "expected": [],
+      "mode": "dialogue",
+      "predicted": []
+    },
+    {
+      "id": "h042",
+      "text": "Well chosen, captain.",
+      "expected": [],
+      "mode": "dialogue",
+      "predicted": []
+    },
+    {
+      "id": "h043",
+      "text": "Oh, I remember.",
+      "expected": [],
+      "mode": "dialogue",
+      "predicted": []
+    },
+    {
+      "id": "h044",
+      "text": "\u201cWho goes there?\u201d he asked.",
+      "expected": [],
+      "mode": "dialogue",
+      "predicted": []
+    },
+    {
+      "id": "h045",
+      "text": "\u201cLeave!\u201d she shouted.",
+      "expected": [],
+      "mode": "dialogue",
+      "predicted": []
+    },
+    {
+      "id": "h046",
+      "text": "\u201cThe moon is gone.\u201d He closed the curtain.",
+      "expected": [],
+      "mode": "dialogue",
+      "predicted": []
+    },
+    {
+      "id": "h047",
+      "text": "He said \"Wait.\"",
+      "expected": [],
+      "mode": "dialogue",
+      "predicted": []
+    },
+    {
+      "id": "h048",
+      "text": "She wondered whether \"enough\" meant three or four.",
+      "expected": [],
+      "mode": "narration",
+      "predicted": []
+    },
+    {
+      "id": "h049",
+      "text": "\u201cI don't\u2014\u201d",
+      "expected": [],
+      "mode": "dialogue",
+      "predicted": []
+    },
+    {
+      "id": "h050",
+      "text": "A shiver. A whisper. Gone.",
+      "expected": [],
+      "mode": "narration",
+      "predicted": []
+    },
+    {
+      "id": "h051",
+      "text": "\u201cMe? Ain\u2019t seen him.\u201d",
+      "expected": [],
+      "mode": "dialogue",
+      "predicted": []
+    },
+    {
+      "id": "h052",
+      "text": "He called her Selene.",
+      "expected": [],
+      "mode": "narration",
+      "predicted": []
+    },
+    {
+      "id": "h053",
+      "text": "Selene brought the tools.",
+      "expected": [],
+      "mode": "narration",
+      "predicted": []
+    },
+    {
+      "id": "h054",
+      "text": "Hale Jr. was waiting.",
+      "expected": [],
+      "mode": "narration",
+      "predicted": []
+    },
+    {
+      "id": "h055",
+      "text": "Orin Hale, Jr., had returned.",
+      "expected": [],
+      "mode": "narration",
+      "predicted": []
+    },
+    {
+      "id": "h056",
+      "text": "In October 2091 the ship returned.",
+      "expected": [],
+      "mode": "narration",
+      "predicted": []
+    },
+    {
+      "id": "h057",
+      "text": "On 24 October 2091 the ship returned.",
+      "expected": [],
+      "mode": "narration",
+      "predicted": []
+    },
+    {
+      "id": "h058",
+      "text": "On October 24, 2091, the ship returned.",
+      "expected": [],
+      "mode": "narration",
+      "predicted": []
+    },
+    {
+      "id": "h059",
+      "text": "She bought apples, pears, and plums.",
+      "expected": [],
+      "mode": "narration",
+      "predicted": []
+    },
+    {
+      "id": "h060",
+      "text": "She bought salt and pepper and bread.",
+      "expected": [],
+      "mode": "narration",
+      "predicted": []
+    },
+    {
+      "id": "h061",
+      "text": "She waited, listening to the wind.",
+      "expected": [],
+      "mode": "narration",
+      "predicted": []
+    },
+    {
+      "id": "h062",
+      "text": "The voice was low, almost inaudible.",
+      "expected": [],
+      "mode": "narration",
+      "predicted": []
+    },
+    {
+      "id": "h063",
+      "text": "The sentinel stood motionless; the children passed.",
+      "expected": [],
+      "mode": "narration",
+      "predicted": []
+    },
+    {
+      "id": "h064",
+      "text": "\u201cI know, I know,\u201d she murmured.",
+      "expected": [],
+      "mode": "dialogue",
+      "predicted": []
+    },
+    {
+      "id": "h065",
+      "text": "A zyralon coiled around Xyrr\u2019s wrist.",
+      "expected": [],
+      "mode": "narration",
+      "predicted": []
+    },
+    {
+      "id": "h066",
+      "text": "\u201cThe zyralon\u2019s hungry\u2026\u201d",
+      "expected": [],
+      "mode": "dialogue",
+      "predicted": []
+    },
+    {
+      "id": "h067",
+      "text": "The pale light, not the noise, woke him.",
+      "expected": [],
+      "mode": "narration",
+      "predicted": []
+    },
+    {
+      "id": "h068",
+      "text": "She, too, wanted answers.",
+      "expected": [],
+      "mode": "narration",
+      "predicted": []
+    },
+    {
+      "id": "h069",
+      "text": "However far we walked, the lights stayed distant.",
+      "expected": [],
+      "mode": "narration",
+      "predicted": [
+        {
+          "rule": "commas.splice",
+          "classification": "optional"
+        }
+      ]
+    },
+    {
+      "id": "h070",
+      "text": "\u201cYes, we can.\u201d",
+      "expected": [],
+      "mode": "dialogue",
+      "predicted": []
+    },
+    {
+      "id": "h071",
+      "text": "\u201cAre you ready?\u201d Selene asked.",
+      "expected": [],
+      "mode": "dialogue",
+      "predicted": []
+    },
+    {
+      "id": "h072",
+      "text": "He read the chapter titled \"The Empty Shore.\"",
+      "expected": [],
+      "mode": "narration",
+      "predicted": []
+    },
+    {
+      "id": "h073",
+      "text": "When the rain stopped, he opened the shutters.",
+      "expected": [],
+      "mode": "narration",
+      "predicted": []
+    },
+    {
+      "id": "h074",
+      "text": "The ship hummed, and the crew prepared for landing.",
+      "expected": [],
+      "mode": "narration",
+      "predicted": []
+    },
+    {
+      "id": "h075",
+      "text": "Yes we arrived on November 6 2182.",
+      "expected": [
+        "commas.response",
+        "commas.date"
+      ],
+      "mode": "dialogue",
+      "predicted": [
+        {
+          "rule": "commas.response",
+          "classification": "probable"
+        },
+        {
+          "rule": "commas.date",
+          "classification": "definite"
+        }
+      ]
+    }
+  ]
+}

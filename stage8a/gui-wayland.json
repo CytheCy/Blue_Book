@@ -11,7 +11,8 @@
     ],
     "editor_only": [],
     "stats": "{\n  \"words\": 458,\n  \"sentences_estimate\": 50,\n  \"paragraphs\": 30,\n  \"average_sentence_words_estimate\": 9.16,\n  \"longest_sentence_words_estimate\": 21,\n  \"dialogue_percentage_estimate\": 15.065502183406114,\n  \"narration_percentage_estimate\": 84.93449781659389,\n  \"filter_findings\": 0,\n  \"passive_findings\": 0,\n  \"adverb_findings\": 0,\n  \"repetition_findi",
-    "popup": false
+    "popup": true,
+    "after_accept": 31
   },
   "Strict Copy Editing": {
     "visible": 35,
@@ -27,36 +28,26 @@
     "stats": "{\n  \"words\": 458,\n  \"sentences_estimate\": 50,\n  \"paragraphs\": 30,\n  \"average_sentence_words_estimate\": 9.16,\n  \"longest_sentence_words_estimate\": 21,\n  \"dialogue_percentage_estimate\": 15.065502183406114,\n  \"narration_percentage_estimate\": 84.93449781659389,\n  \"filter_findings\": 0,\n  \"passive_findings\": 0,\n  \"adverb_findings\": 0,\n  \"repetition_findi"
   },
   "Custom Author Profile": {
-    "visible": 61,
+    "visible": 62,
     "engine": 63,
     "engine_only": [
       [
         "commas.tag_before",
         486,
         487
-      ],
-      [
-        "style.fragment",
-        2116,
-        2134
       ]
     ],
     "editor_only": [],
     "stats": "{\n  \"words\": 458,\n  \"sentences_estimate\": 50,\n  \"paragraphs\": 30,\n  \"average_sentence_words_estimate\": 9.16,\n  \"longest_sentence_words_estimate\": 21,\n  \"dialogue_percentage_estimate\": 15.065502183406114,\n  \"narration_percentage_estimate\": 84.93449781659389,\n  \"filter_findings\": 8,\n  \"passive_findings\": 3,\n  \"adverb_findings\": 0,\n  \"repetition_findi"
   },
   "All": {
-    "visible": 116,
+    "visible": 117,
     "engine": 118,
     "engine_only": [
       [
         "commas.tag_before",
         486,
         487
-      ],
-      [
-        "style.fragment",
-        2116,
-        2134
       ]
     ],
     "editor_only": [],

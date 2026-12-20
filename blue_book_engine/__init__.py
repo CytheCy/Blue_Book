@@ -151,8 +151,7 @@ def check(text: str, config: CheckConfig | None = None) -> list[Finding]:
         from .dictionary import Hunspell
         dictionary = Hunspell()
         try:
-            from .editorial import vocabulary
-            result.extend(SpellingAnalyzer(dictionary).check(text, config, personal=vocabulary(config.custom_rules)))
+            result.extend(SpellingAnalyzer(dictionary).check(text, config))
         finally:
             dictionary.close()
     from .parser import SpacyParser

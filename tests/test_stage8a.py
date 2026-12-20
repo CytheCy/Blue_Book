@@ -191,6 +191,7 @@ def test_diagnostic_editor(window,qtbot):
         c.configure()
         settle(qtbot,w)
         assert find(rid)
+    assert find("style.fragment")
 
 
 @pytest.mark.parametrize('text',[
@@ -330,3 +331,60 @@ def test_no_break_inside_contracted_relative(providers):
 ])
 def test_coordinated_complements(providers,text):
     assert not [f for f in providers['commas'].check(text) if f.rule_id=='commas.compound']
+
+
+@pytest.mark.parametrize('text,expected',[
+    ('“Do you remember.” she asked.', '“Do you remember?” she asked.'),
+    ('"Please wait. Where are you going." he asks.', '"Please wait. Where are you going?" he asks.'),
+    ('“Why did we stop.” it says.', '“Why did we stop?” it says.'),
+    ('“You can leave.” he said.', '“You can leave,” he said.'),
+])
+def test_tag_repairs_agree(providers,text,expected):
+    results={}
+    for provider in ('dialogue','commas','punctuation'):
+        for f in providers[provider].check(text,CheckConfig(punctuation_optional=True)):
+            if f.rule_id in ('commas.tag_before','dialogue.tag_punctuation','punctuation.direct_question'):
+                results[f.rule_id]=f.corrections[0].apply(text)
+    assert {'commas.tag_before','dialogue.tag_punctuation'}<=results.keys()
+    assert set(results.values())=={expected}
+
+
+def test_no_question_repairs_on_attribution_or_beat(providers):
+    for text in ('“Why did you leave,” he asked, “before dawn?”',
+                 '“You can leave.” He says that every time.',
+                 '“May I come in?” It opens the door.'):
+        for name in ('dialogue','commas','punctuation'):
+            assert not any(f.corrections for f in providers[name].check(text,CheckConfig(punctuation_optional=True)))
+
+
+@pytest.mark.parametrize('text,expected',[
+    ('She do not want to.', 'She does not want to.'),
+    ('The children listen to him.', 'The children listen to him.'),
+    ('A boy waited for him to do the work.', 'A boy waited for him to do the work.'),
+])
+def test_finite_auxiliary_not_stranded_infinitive(providers,text,expected):
+    fs=providers['grammar'].check(text)
+    assert len(fs)==int(text!=expected)
+    for f in fs:
+        assert f.corrections[0].apply(text)==expected
+
+
+@pytest.mark.parametrize('text,expected',[
+    ('When the bell rings I don’t move.', 'When the bell rings, I don’t move.'),
+    ('If you see my brother don’t mention the accident.', 'If you see my brother, don’t mention the accident.'),
+    ('We turn off the light and the last part of the show begins.', 'We turn off the light, and the last part of the show begins.'),
+    ('“Are there enough tickets” he asked.', '“Are there enough tickets?” he asked.'),
+    ('You know the answer, I suppose.', None),
+    ('He still remembers, she thinks.', None),
+    ('They turn off the lights and the fans.', None),
+    ('If you see my brother, don’t say anything.', None),
+])
+def test_comment_and_clause_boundaries(providers,text,expected):
+    for optional in (False,True):
+        fs=providers['commas'].check(text,CheckConfig(show_optional=optional))
+        assert [f.corrections[0].apply(text) for f in fs]==([expected] if expected else [])
+
+
+def test_possible_finite_predicate(providers):
+    assert not providers['style'].check('The lamp on the desk flickers.',
+        CheckConfig(rule_overrides={'style.fragment':True}), completed=True)

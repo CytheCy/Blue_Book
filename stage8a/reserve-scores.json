@@ -2631,6 +2631,79 @@
         "grammar.could_have": 3,
         "grammar.article": 1
       },
+      "definite_alerts": {
+        "all": {
+          "tp": 134,
+          "fp": 92,
+          "precision": 0.59292
+        },
+        "spelling.dictionary": {
+          "tp": 30,
+          "fp": 81,
+          "precision": 0.27027
+        },
+        "spelling": {
+          "tp": 30,
+          "fp": 81,
+          "precision": 0.27027
+        },
+        "narration": {
+          "tp": 110,
+          "fp": 73,
+          "precision": 0.60109
+        },
+        "grammar.would_have": {
+          "tp": 11,
+          "precision": 1.0
+        },
+        "grammar": {
+          "tp": 80,
+          "fp": 6,
+          "precision": 0.93023
+        },
+        "grammar.agreement": {
+          "tp": 61,
+          "fp": 1,
+          "precision": 0.98387
+        },
+        "grammar.should_have": {
+          "tp": 4,
+          "precision": 1.0
+        },
+        "dialogue.tag_punctuation": {
+          "tp": 24,
+          "precision": 1.0
+        },
+        "dialogue": {
+          "tp": 24,
+          "fp": 5,
+          "precision": 0.82759
+        },
+        "spoken": {
+          "tp": 24,
+          "fp": 19,
+          "precision": 0.55814
+        },
+        "dialogue.opening": {
+          "fp": 5,
+          "precision": 0.0
+        },
+        "grammar.subject_case": {
+          "fp": 5,
+          "precision": 0.0
+        },
+        "grammar.could_have": {
+          "tp": 3,
+          "precision": 1.0
+        },
+        "grammar.article": {
+          "tp": 1,
+          "precision": 1.0
+        }
+      },
+      "matched_corrections": {
+        "with_edit": 134
+      },
       "added": [],
       "lost": []
     },
@@ -5416,6 +5489,79 @@
         "grammar.could_have": 3,
         "grammar.article": 1
       },
+      "definite_alerts": {
+        "all": {
+          "tp": 134,
+          "fp": 92,
+          "precision": 0.59292
+        },
+        "spelling.dictionary": {
+          "tp": 30,
+          "fp": 81,
+          "precision": 0.27027
+        },
+        "spelling": {
+          "tp": 30,
+          "fp": 81,
+          "precision": 0.27027
+        },
+        "narration": {
+          "tp": 110,
+          "fp": 73,
+          "precision": 0.60109
+        },
+        "grammar.would_have": {
+          "tp": 11,
+          "precision": 1.0
+        },
+        "grammar": {
+          "tp": 80,
+          "fp": 6,
+          "precision": 0.93023
+        },
+        "grammar.agreement": {
+          "tp": 61,
+          "fp": 1,
+          "precision": 0.98387
+        },
+        "grammar.should_have": {
+          "tp": 4,
+          "precision": 1.0
+        },
+        "dialogue.tag_punctuation": {
+          "tp": 24,
+          "precision": 1.0
+        },
+        "dialogue": {
+          "tp": 24,
+          "fp": 5,
+          "precision": 0.82759
+        },
+        "spoken": {
+          "tp": 24,
+          "fp": 19,
+          "precision": 0.55814
+        },
+        "dialogue.opening": {
+          "fp": 5,
+          "precision": 0.0
+        },
+        "grammar.subject_case": {
+          "fp": 5,
+          "precision": 0.0
+        },
+        "grammar.could_have": {
+          "tp": 3,
+          "precision": 1.0
+        },
+        "grammar.article": {
+          "tp": 1,
+          "precision": 1.0
+        }
+      },
+      "matched_corrections": {
+        "with_edit": 164
+      },
       "added": [],
       "lost": []
     },
@@ -8059,6 +8205,79 @@
         "style.tense": 3,
         "grammar.could_have": 3,
         "grammar.article": 1
+      },
+      "definite_alerts": {
+        "all": {
+          "tp": 134,
+          "fp": 92,
+          "precision": 0.59292
+        },
+        "spelling.dictionary": {
+          "tp": 30,
+          "fp": 81,
+          "precision": 0.27027
+        },
+        "spelling": {
+          "tp": 30,
+          "fp": 81,
+          "precision": 0.27027
+        },
+        "narration": {
+          "tp": 110,
+          "fp": 73,
+          "precision": 0.60109
+        },
+        "grammar.would_have": {
+          "tp": 11,
+          "precision": 1.0
+        },
+        "grammar": {
+          "tp": 80,
+          "fp": 6,
+          "precision": 0.93023
+        },
+        "grammar.agreement": {
+          "tp": 61,
+          "fp": 1,
+          "precision": 0.98387
+        },
+        "grammar.should_have": {
+          "tp": 4,
+          "precision": 1.0
+        },
+        "dialogue.tag_punctuation": {
+          "tp": 24,
+          "precision": 1.0
+        },
+        "dialogue": {
+          "tp": 24,
+          "fp": 5,
+          "precision": 0.82759
+        },
+        "spoken": {
+          "tp": 24,
+          "fp": 19,
+          "precision": 0.55814
+        },
+        "dialogue.opening": {
+          "fp": 5,
+          "precision": 0.0
+        },
+        "grammar.subject_case": {
+          "fp": 5,
+          "precision": 0.0
+        },
+        "grammar.could_have": {
+          "tp": 3,
+          "precision": 1.0
+        },
+        "grammar.article": {
+          "tp": 1,
+          "precision": 1.0
+        }
+      },
+      "matched_corrections": {
+        "with_edit": 134
       },
       "added": [],
       "lost": []
@@ -10774,6 +10993,83 @@
         "commas.predicate": 1,
         "grammar.could_have": 3,
         "grammar.article": 1
+      },
+      "definite_alerts": {
+        "all": {
+          "tp": 159,
+          "fp": 87,
+          "precision": 0.64634
+        },
+        "spelling.dictionary": {
+          "tp": 30,
+          "fp": 81,
+          "precision": 0.27027
+        },
+        "spelling": {
+          "tp": 30,
+          "fp": 81,
+          "precision": 0.27027
+        },
+        "narration": {
+          "tp": 135,
+          "fp": 68,
+          "precision": 0.66502
+        },
+        "grammar.would_have": {
+          "tp": 11,
+          "precision": 1.0
+        },
+        "grammar": {
+          "tp": 80,
+          "fp": 1,
+          "precision": 0.98765
+        },
+        "grammar.agreement": {
+          "tp": 61,
+          "fp": 1,
+          "precision": 0.98387
+        },
+        "grammar.should_have": {
+          "tp": 4,
+          "precision": 1.0
+        },
+        "punctuation.spacing": {
+          "tp": 25,
+          "precision": 1.0
+        },
+        "punctuation": {
+          "tp": 25,
+          "precision": 1.0
+        },
+        "dialogue.tag_punctuation": {
+          "tp": 24,
+          "precision": 1.0
+        },
+        "dialogue": {
+          "tp": 24,
+          "fp": 5,
+          "precision": 0.82759
+        },
+        "spoken": {
+          "tp": 24,
+          "fp": 19,
+          "precision": 0.55814
+        },
+        "dialogue.opening": {
+          "fp": 5,
+          "precision": 0.0
+        },
+        "grammar.could_have": {
+          "tp": 3,
+          "precision": 1.0
+        },
+        "grammar.article": {
+          "tp": 1,
+          "precision": 1.0
+        }
+      },
+      "matched_corrections": {
+        "with_edit": 159
       },
       "added": [
         [
@@ -13765,6 +14061,83 @@
         "grammar.could_have": 3,
         "grammar.article": 1
       },
+      "definite_alerts": {
+        "all": {
+          "tp": 159,
+          "fp": 87,
+          "precision": 0.64634
+        },
+        "spelling.dictionary": {
+          "tp": 30,
+          "fp": 81,
+          "precision": 0.27027
+        },
+        "spelling": {
+          "tp": 30,
+          "fp": 81,
+          "precision": 0.27027
+        },
+        "narration": {
+          "tp": 135,
+          "fp": 68,
+          "precision": 0.66502
+        },
+        "grammar.would_have": {
+          "tp": 11,
+          "precision": 1.0
+        },
+        "grammar": {
+          "tp": 80,
+          "fp": 1,
+          "precision": 0.98765
+        },
+        "grammar.agreement": {
+          "tp": 61,
+          "fp": 1,
+          "precision": 0.98387
+        },
+        "grammar.should_have": {
+          "tp": 4,
+          "precision": 1.0
+        },
+        "punctuation.spacing": {
+          "tp": 25,
+          "precision": 1.0
+        },
+        "punctuation": {
+          "tp": 25,
+          "precision": 1.0
+        },
+        "dialogue.tag_punctuation": {
+          "tp": 24,
+          "precision": 1.0
+        },
+        "dialogue": {
+          "tp": 24,
+          "fp": 5,
+          "precision": 0.82759
+        },
+        "spoken": {
+          "tp": 24,
+          "fp": 19,
+          "precision": 0.55814
+        },
+        "dialogue.opening": {
+          "fp": 5,
+          "precision": 0.0
+        },
+        "grammar.could_have": {
+          "tp": 3,
+          "precision": 1.0
+        },
+        "grammar.article": {
+          "tp": 1,
+          "precision": 1.0
+        }
+      },
+      "matched_corrections": {
+        "with_edit": 189
+      },
       "added": [
         [
           29,
@@ -16614,6 +16987,83 @@
         "grammar.could_have": 3,
         "grammar.article": 1
       },
+      "definite_alerts": {
+        "all": {
+          "tp": 159,
+          "fp": 87,
+          "precision": 0.64634
+        },
+        "spelling.dictionary": {
+          "tp": 30,
+          "fp": 81,
+          "precision": 0.27027
+        },
+        "spelling": {
+          "tp": 30,
+          "fp": 81,
+          "precision": 0.27027
+        },
+        "narration": {
+          "tp": 135,
+          "fp": 68,
+          "precision": 0.66502
+        },
+        "grammar.would_have": {
+          "tp": 11,
+          "precision": 1.0
+        },
+        "grammar": {
+          "tp": 80,
+          "fp": 1,
+          "precision": 0.98765
+        },
+        "grammar.agreement": {
+          "tp": 61,
+          "fp": 1,
+          "precision": 0.98387
+        },
+        "grammar.should_have": {
+          "tp": 4,
+          "precision": 1.0
+        },
+        "punctuation.spacing": {
+          "tp": 25,
+          "precision": 1.0
+        },
+        "punctuation": {
+          "tp": 25,
+          "precision": 1.0
+        },
+        "dialogue.tag_punctuation": {
+          "tp": 24,
+          "precision": 1.0
+        },
+        "dialogue": {
+          "tp": 24,
+          "fp": 5,
+          "precision": 0.82759
+        },
+        "spoken": {
+          "tp": 24,
+          "fp": 19,
+          "precision": 0.55814
+        },
+        "dialogue.opening": {
+          "fp": 5,
+          "precision": 0.0
+        },
+        "grammar.could_have": {
+          "tp": 3,
+          "precision": 1.0
+        },
+        "grammar.article": {
+          "tp": 1,
+          "precision": 1.0
+        }
+      },
+      "matched_corrections": {
+        "with_edit": 159
+      },
       "added": [
         [
           29,
@@ -19399,6 +19849,76 @@
         "grammar.could_have": 3,
         "commas.compound": 3,
         "grammar.article": 1
+      },
+      "definite_alerts": {
+        "all": {
+          "tp": 159,
+          "fp": 81,
+          "precision": 0.6625
+        },
+        "spelling.dictionary": {
+          "tp": 30,
+          "fp": 81,
+          "precision": 0.27027
+        },
+        "spelling": {
+          "tp": 30,
+          "fp": 81,
+          "precision": 0.27027
+        },
+        "narration": {
+          "tp": 135,
+          "fp": 67,
+          "precision": 0.66832
+        },
+        "grammar.would_have": {
+          "tp": 11,
+          "precision": 1.0
+        },
+        "grammar": {
+          "tp": 80,
+          "precision": 1.0
+        },
+        "grammar.agreement": {
+          "tp": 61,
+          "precision": 1.0
+        },
+        "grammar.should_have": {
+          "tp": 4,
+          "precision": 1.0
+        },
+        "punctuation.spacing": {
+          "tp": 25,
+          "precision": 1.0
+        },
+        "punctuation": {
+          "tp": 25,
+          "precision": 1.0
+        },
+        "dialogue.tag_punctuation": {
+          "tp": 24,
+          "precision": 1.0
+        },
+        "dialogue": {
+          "tp": 24,
+          "precision": 1.0
+        },
+        "spoken": {
+          "tp": 24,
+          "fp": 14,
+          "precision": 0.63158
+        },
+        "grammar.could_have": {
+          "tp": 3,
+          "precision": 1.0
+        },
+        "grammar.article": {
+          "tp": 1,
+          "precision": 1.0
+        }
+      },
+      "matched_corrections": {
+        "with_edit": 159
       },
       "added": [
         [
@@ -22335,6 +22855,76 @@
         "commas.compound": 3,
         "grammar.article": 1
       },
+      "definite_alerts": {
+        "all": {
+          "tp": 159,
+          "fp": 81,
+          "precision": 0.6625
+        },
+        "spelling.dictionary": {
+          "tp": 30,
+          "fp": 81,
+          "precision": 0.27027
+        },
+        "spelling": {
+          "tp": 30,
+          "fp": 81,
+          "precision": 0.27027
+        },
+        "narration": {
+          "tp": 135,
+          "fp": 67,
+          "precision": 0.66832
+        },
+        "grammar.would_have": {
+          "tp": 11,
+          "precision": 1.0
+        },
+        "grammar": {
+          "tp": 80,
+          "precision": 1.0
+        },
+        "grammar.agreement": {
+          "tp": 61,
+          "precision": 1.0
+        },
+        "grammar.should_have": {
+          "tp": 4,
+          "precision": 1.0
+        },
+        "punctuation.spacing": {
+          "tp": 25,
+          "precision": 1.0
+        },
+        "punctuation": {
+          "tp": 25,
+          "precision": 1.0
+        },
+        "dialogue.tag_punctuation": {
+          "tp": 24,
+          "precision": 1.0
+        },
+        "dialogue": {
+          "tp": 24,
+          "precision": 1.0
+        },
+        "spoken": {
+          "tp": 24,
+          "fp": 14,
+          "precision": 0.63158
+        },
+        "grammar.could_have": {
+          "tp": 3,
+          "precision": 1.0
+        },
+        "grammar.article": {
+          "tp": 1,
+          "precision": 1.0
+        }
+      },
+      "matched_corrections": {
+        "with_edit": 189
+      },
       "added": [
         [
           29,
@@ -25128,6 +25718,76 @@
         "grammar.could_have": 3,
         "commas.compound": 3,
         "grammar.article": 1
+      },
+      "definite_alerts": {
+        "all": {
+          "tp": 159,
+          "fp": 81,
+          "precision": 0.6625
+        },
+        "spelling.dictionary": {
+          "tp": 30,
+          "fp": 81,
+          "precision": 0.27027
+        },
+        "spelling": {
+          "tp": 30,
+          "fp": 81,
+          "precision": 0.27027
+        },
+        "narration": {
+          "tp": 135,
+          "fp": 67,
+          "precision": 0.66832
+        },
+        "grammar.would_have": {
+          "tp": 11,
+          "precision": 1.0
+        },
+        "grammar": {
+          "tp": 80,
+          "precision": 1.0
+        },
+        "grammar.agreement": {
+          "tp": 61,
+          "precision": 1.0
+        },
+        "grammar.should_have": {
+          "tp": 4,
+          "precision": 1.0
+        },
+        "punctuation.spacing": {
+          "tp": 25,
+          "precision": 1.0
+        },
+        "punctuation": {
+          "tp": 25,
+          "precision": 1.0
+        },
+        "dialogue.tag_punctuation": {
+          "tp": 24,
+          "precision": 1.0
+        },
+        "dialogue": {
+          "tp": 24,
+          "precision": 1.0
+        },
+        "spoken": {
+          "tp": 24,
+          "fp": 14,
+          "precision": 0.63158
+        },
+        "grammar.could_have": {
+          "tp": 3,
+          "precision": 1.0
+        },
+        "grammar.article": {
+          "tp": 1,
+          "precision": 1.0
+        }
+      },
+      "matched_corrections": {
+        "with_edit": 159
       },
       "added": [
         [

@@ -16,17 +16,19 @@ def table(out,name,d):
             s=r['scores']['all']
             line(f"|{version}|{profile}|{s['tp']}|{s['fp']}|{s['fn']}|{show(s['precision'])}|{show(s['recall'])}|{show(s['f1'])}|{s['fp_per_1000']:.2f}|{len(r['added'])}|{len(r['lost'])}|")
     line('\nStrict Copy Editing by category and location. General Fiction and Custom Author have the same scored results except for duplicate-word detection. Other personal preferences are outside the objective labels.\n')
-    line('|Scope|Before TP/FP/FN|First TP/FP/FN|Final TP/FP/FN|Final precision|Final recall|Final F1|\n|---|---|---|---|---|---|---|')
+    stages=''.join(v.title()+' TP/FP/FN|' for v in d)
+    line('|Scope|'+stages+'Final precision|Final recall|Final F1|\n|'+'---|'*(4+len(d)))
     for k in ['spelling','commas','punctuation','grammar','dialogue','style','spoken','narration']:
         row=[]
-        for v in ('before','first','after'):
+        for v in d:
             m=d[v]['Strict Copy Editing']['scores'][k]
             row.append('/'.join(str(m[x]) for x in ('tp','fp','fn')))
         line('|'+k+'|'+'|'.join(row)+'|'+'|'.join(show(m[x]) for x in ('precision','recall','f1'))+'|')
     line('')
-    for v in ('before','after'):
+    for v in d:
         issues=Counter(x[1] for x in d[v]['Strict Copy Editing']['review'] if x[2]=='first edit differs')
-        line(f'{v.title()} first-choice disagreements on matched Strict alerts — {dict(issues) or "none"}.\n')
+        stage={'before':'Baseline','first':'Unseen sample','after':'Replay'}[v]
+        line(f'{stage} · first-choice disagreements on matched Strict alerts — {dict(issues) or "none"}.\n')
 
 def signatures(fs):
     return {(f['rule_id'],f['start'],f['end']):f for f in fs}
@@ -34,14 +36,14 @@ def signatures(fs):
 with (root/'results.md').open('w') as out, (root/'changes.jsonl').open('w') as changes:
     print("""# Accuracy comparisons
 
-The first sample for each dataset was collected before inspecting its results. Use **first** for the estimate on unseen text. **After** is a regression replay after investigation. Both use identical immutable labels. The three first runs represent progressively later builds. Numbers must not be pooled into a single blind score. Location counts compare the original production engine (before) to each run.
+For all four sets, **first** measures progressively later builds on unseen text. **After** is the regression replay after investigation. D was frozen after A–C and exposed two lost alerts on its first evaluation. Labels are identical across versions. Report sets separately. Location counts compare the original production engine (before) to each run.
 
 Scores use the exact rule ID and overlap with an annotated span. A zero-width insertion must lie inside or on an edge of the anchor. Each label can be matched once. Identical whole-text proposals count once with dialogue taking precedence. A hit need not supply a correct edit. First-choice comparisons use the complete repaired text, including capitalization. They exclude hits with no proposed edit. Spelling candidates are suggestions. None were silently applied.
 
 Each set counts whitespace-delimited words. The spoken and narration split uses the position of the finding in double quotes. Attribution outside the quotation belongs to narration. Style.duplicate is scored against seeded duplicates. Other style and custom preferences, and purely editorial dialogue observations, are excluded from objective counts. The category table includes misses even where the profile intentionally avoids the construction. An unlabelled objective alert counts as a false positive, including names without a personal dictionary and additional plausible comma edits in historical text.
 
 """,file=out)
-    for dataset,scores,title in [('holdout','accuracy','A · 520 passages'),('reserve','reserve-scores','B · 500 passages'),('final','final-scores','C · 500 passages from separate books and new writing')]:
+    for dataset,scores,title in [('holdout','accuracy','A · 520 passages'),('reserve','reserve-scores','B · 500 passages'),('final','final-scores','C · 500 passages from separate books and new writing'),('independent','independent-scores','D · 500 original passages')]:
         d=json.loads((root/(scores+'.json')).read_text())
         table(out,title,d)
         data=read(dataset+'.jsonl')
@@ -68,8 +70,9 @@ Each set counts whitespace-delimited words. The spoken and narration split uses 
 
 - In A, 44 artificial suffix misspellings produced a different top dictionary suggestion. The action-beat label records only a period while the engine correctly also capitalizes the new sentence. The first-choice discrepancy is retained. Some extra alerts identified correct names in a sentence with a separate misspelling. An unmatched location in JSON means that another label with the same rule was still open.
 - In B, an interrupted speaker received an extra capitalization proposal after a misplaced period. Suppressing that proposal and recognizing the conditional inversion removed six false alerts. A present-tense verb following an infinitive marker also needed an agreement guard. A rhetorical splice and a shared-predicate pause remain defensible editorial choices.
-- In C, the first build lost two comma anchors where the parser attached a finite clause as a complement. Requiring direct coordination and a distinct pronoun subject for this fallback recovered both. New suggestions before independent statements in conventional printed prose remain disagreements with presumed-negative labels. The replay also suppresses incorrect case after inverted attribution, inflection of bare infinitives, a dialect correction and a misplaced boundary inside a contracted relative.
-- Matched first-choice disagreements are an exact-text check, not an estimate of all unsafe revisions. No human editor adjudicated all meanings. Unmatched alerts can offer wrong changes. Retain deliberate rhetoric, speaker voice, quantities and proper names. Dictionary alternatives should always be inspected. The separate 7A report documents observed meaning changes in the archived experimental outputs.
+- In C, the first build lost two comma anchors where the parser attached a finite clause as a complement. Requiring direct coordination and a distinct pronoun subject for this fallback recovered both. New suggestions before independent statements in conventional printed prose remain disagreements with presumed-negative labels. A subsequent negative-command guard briefly suppressed the boundary before a first-person statement at 151. Restricting the guard to a possible noun object restored it. The replay also suppresses incorrect case after inverted attribution, inflection of bare infinitives, a dialect correction and a misplaced boundary inside a contracted relative.
+- In D, the first run lost the clause following a direct object at index 37 and the finite do before a stranded infinitive at 369. Both were regressions. The first build also misread a short reporting aside at 438 as a splice, put a comma before the object of see at 407 and offered a comma for an existential question at 317. These prompted separate development controls. The final replay keeps the original labels. Its four unmatched alerts concern three coined names and a spelling alert for an apostrophe error labelled under punctuation. Dictionary first choices for peice and Wensday disagree with the references.
+- Matched first-choice disagreements are an exact-text check. They cannot estimate all unsafe revisions. No human editor adjudicated all meanings. Unmatched alerts can offer wrong changes. Retain deliberate rhetoric, speaker voice, quantities and proper names. Dictionary alternatives should always be inspected. The separate 7A report documents observed meaning changes in the archived experimental outputs.
 
-[All changed locations](changes.jsonl) use zero-based sample index, profile, status, rule, start, end and review disposition. [Set A](accuracy.json), [set B](reserve-scores.json) and [set C](final-scores.json) contain every per-profile rule denominator, raw alert counts, hit locations, gained and lost locations and review records. The raw before, first and after JSONL files retain every generated finding.
+[All changed locations](changes.jsonl) use zero-based sample index, profile, status, rule, start, end and review disposition. [Set A](accuracy.json), [set B](reserve-scores.json), [set C](final-scores.json) and [set D](independent-scores.json) contain every per-profile rule denominator, raw alert counts, hit locations, gained and lost locations and review records. The raw before, first and after JSONL files retain every generated finding.
 """,file=out)

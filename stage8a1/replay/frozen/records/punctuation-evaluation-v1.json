@@ -1,0 +1,1284 @@
+{
+  "version": 1,
+  "samples": 83,
+  "words": 425,
+  "methodology": "Original fiction snippets, author annotated, frozen before first evaluation. No independent human adjudication. Difficult and deferred labels retained. Correct prose permits all accepted editorial conventions; preference findings count as optional false alarms where no requested preference is annotated.",
+  "all": {
+    "tp": 28,
+    "fp": 4,
+    "fn": 3,
+    "precision": 0.875,
+    "recall": 0.9032258064516129,
+    "correct_words": 293,
+    "false_positives_per_1000_correct_words": 13.651877133105803
+  },
+  "by_classification": {
+    "definite": {
+      "tp": 18,
+      "fp": 0,
+      "fn": 2,
+      "precision": 1.0,
+      "recall": 0.9,
+      "correct_words": 293,
+      "false_positives_per_1000_correct_words": 0.0
+    },
+    "optional": {
+      "tp": 10,
+      "fp": 4,
+      "fn": 1,
+      "precision": 0.7142857142857143,
+      "recall": 0.9090909090909091,
+      "correct_words": 293,
+      "false_positives_per_1000_correct_words": 13.651877133105803
+    }
+  },
+  "by_mode": {
+    "narration": {
+      "tp": 18,
+      "fp": 3,
+      "fn": 3,
+      "precision": 0.8571428571428571,
+      "recall": 0.8571428571428571,
+      "correct_words": 230,
+      "false_positives_per_1000_correct_words": 13.043478260869565
+    },
+    "dialogue": {
+      "tp": 10,
+      "fp": 1,
+      "fn": 0,
+      "precision": 0.9090909090909091,
+      "recall": 1.0,
+      "correct_words": 63,
+      "false_positives_per_1000_correct_words": 15.873015873015873
+    }
+  },
+  "by_rule": {
+    "punctuation.period_abbreviation": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "correct_words": 293,
+      "false_positives_per_1000_correct_words": 0.0
+    },
+    "punctuation.question_period": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "correct_words": 293,
+      "false_positives_per_1000_correct_words": 0.0
+    },
+    "punctuation.direct_question": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 1,
+      "precision": 1.0,
+      "recall": 0.5,
+      "correct_words": 293,
+      "false_positives_per_1000_correct_words": 0.0
+    },
+    "punctuation.indirect_question": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "correct_words": 293,
+      "false_positives_per_1000_correct_words": 0.0
+    },
+    "punctuation.exclamation_period": {
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "correct_words": 293,
+      "false_positives_per_1000_correct_words": 0.0
+    },
+    "punctuation.exclamation_comma": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "correct_words": 293,
+      "false_positives_per_1000_correct_words": 0.0
+    },
+    "punctuation.semicolon_dependent": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "correct_words": 293,
+      "false_positives_per_1000_correct_words": 0.0
+    },
+    "punctuation.semicolon_transition": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "correct_words": 293,
+      "false_positives_per_1000_correct_words": 0.0
+    },
+    "punctuation.colon_object": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "correct_words": 293,
+      "false_positives_per_1000_correct_words": 0.0
+    },
+    "punctuation.its_contraction": {
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "correct_words": 293,
+      "false_positives_per_1000_correct_words": 0.0
+    },
+    "punctuation.its_possessive": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "correct_words": 293,
+      "false_positives_per_1000_correct_words": 0.0
+    },
+    "punctuation.pronoun_possessive": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "correct_words": 293,
+      "false_positives_per_1000_correct_words": 0.0
+    },
+    "punctuation.quote_period": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "correct_words": 293,
+      "false_positives_per_1000_correct_words": 0.0
+    },
+    "punctuation.quote_comma": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "correct_words": 293,
+      "false_positives_per_1000_correct_words": 0.0
+    },
+    "punctuation.question_comma": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "correct_words": 293,
+      "false_positives_per_1000_correct_words": 0.0
+    },
+    "punctuation.quote_unmatched": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "correct_words": 293,
+      "false_positives_per_1000_correct_words": 0.0
+    },
+    "punctuation.delimiter": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "correct_words": 293,
+      "false_positives_per_1000_correct_words": 0.0
+    },
+    "punctuation.parenthesis_period": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "correct_words": 293,
+      "false_positives_per_1000_correct_words": 0.0
+    },
+    "punctuation.hyphen_adverb": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "correct_words": 293,
+      "false_positives_per_1000_correct_words": 0.0
+    },
+    "punctuation.hyphen_age": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "correct_words": 293,
+      "false_positives_per_1000_correct_words": 0.0
+    },
+    "punctuation.hyphen_number": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "correct_words": 293,
+      "false_positives_per_1000_correct_words": 0.0
+    },
+    "punctuation.dash_spacing": {
+      "tp": 1,
+      "fp": 2,
+      "fn": 0,
+      "precision": 0.3333333333333333,
+      "recall": 1.0,
+      "correct_words": 293,
+      "false_positives_per_1000_correct_words": 6.825938566552901
+    },
+    "punctuation.range_dash": {
+      "tp": 1,
+      "fp": 1,
+      "fn": 0,
+      "precision": 0.5,
+      "recall": 1.0,
+      "correct_words": 293,
+      "false_positives_per_1000_correct_words": 3.4129692832764507
+    },
+    "punctuation.ellipsis_count": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "correct_words": 293,
+      "false_positives_per_1000_correct_words": 0.0
+    },
+    "punctuation.ellipsis_form": {
+      "tp": 1,
+      "fp": 1,
+      "fn": 0,
+      "precision": 0.5,
+      "recall": 1.0,
+      "correct_words": 293,
+      "false_positives_per_1000_correct_words": 3.4129692832764507
+    },
+    "punctuation.spacing": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "correct_words": 293,
+      "false_positives_per_1000_correct_words": 0.0
+    },
+    "punctuation.missing_period": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "precision": null,
+      "recall": null,
+      "correct_words": 293,
+      "false_positives_per_1000_correct_words": 0.0
+    },
+    "punctuation.possession": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 2,
+      "precision": null,
+      "recall": 0.0,
+      "correct_words": 293,
+      "false_positives_per_1000_correct_words": 0.0
+    },
+    "punctuation.quote_nesting": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "precision": null,
+      "recall": null,
+      "correct_words": 293,
+      "false_positives_per_1000_correct_words": 0.0
+    },
+    "punctuation.lexical_hyphens": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "precision": null,
+      "recall": null,
+      "correct_words": 293,
+      "false_positives_per_1000_correct_words": 0.0
+    },
+    "punctuation.slashes": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "precision": null,
+      "recall": null,
+      "correct_words": 293,
+      "false_positives_per_1000_correct_words": 0.0
+    },
+    "punctuation.colon_capitalization": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "precision": null,
+      "recall": null,
+      "correct_words": 293,
+      "false_positives_per_1000_correct_words": 0.0
+    },
+    "punctuation.quote_scope": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "precision": null,
+      "recall": null,
+      "correct_words": 293,
+      "false_positives_per_1000_correct_words": 0.0
+    },
+    "punctuation.dash_pairing": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "precision": null,
+      "recall": null,
+      "correct_words": 293,
+      "false_positives_per_1000_correct_words": 0.0
+    },
+    "punctuation.hyphen_compound": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "precision": null,
+      "recall": null,
+      "correct_words": 293,
+      "false_positives_per_1000_correct_words": 0.0
+    }
+  },
+  "by_group": {
+    "Parentheses and brackets": {
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "correct_words": 293,
+      "false_positives_per_1000_correct_words": 0.0
+    },
+    "Colons": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "correct_words": 293,
+      "false_positives_per_1000_correct_words": 0.0
+    },
+    "Exclamation points": {
+      "tp": 3,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "correct_words": 293,
+      "false_positives_per_1000_correct_words": 0.0
+    },
+    "Periods": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "correct_words": 293,
+      "false_positives_per_1000_correct_words": 0.0
+    },
+    "Semicolons": {
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "correct_words": 293,
+      "false_positives_per_1000_correct_words": 0.0
+    },
+    "Hyphens": {
+      "tp": 3,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "correct_words": 293,
+      "false_positives_per_1000_correct_words": 0.0
+    },
+    "Question marks": {
+      "tp": 3,
+      "fp": 0,
+      "fn": 1,
+      "precision": 1.0,
+      "recall": 0.75,
+      "correct_words": 293,
+      "false_positives_per_1000_correct_words": 0.0
+    },
+    "Apostrophes": {
+      "tp": 4,
+      "fp": 0,
+      "fn": 2,
+      "precision": 1.0,
+      "recall": 0.6666666666666666,
+      "correct_words": 293,
+      "false_positives_per_1000_correct_words": 0.0
+    },
+    "Other punctuation": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "correct_words": 293,
+      "false_positives_per_1000_correct_words": 0.0
+    },
+    "Quotation marks": {
+      "tp": 4,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "correct_words": 293,
+      "false_positives_per_1000_correct_words": 0.0
+    },
+    "Dashes": {
+      "tp": 2,
+      "fp": 3,
+      "fn": 0,
+      "precision": 0.4,
+      "recall": 1.0,
+      "correct_words": 293,
+      "false_positives_per_1000_correct_words": 10.238907849829351
+    },
+    "Ellipses": {
+      "tp": 2,
+      "fp": 1,
+      "fn": 0,
+      "precision": 0.6666666666666666,
+      "recall": 1.0,
+      "correct_words": 293,
+      "false_positives_per_1000_correct_words": 3.4129692832764507
+    }
+  },
+  "records": [
+    {
+      "text": "The doctor signed the note as W. H. Greaves, M.D.",
+      "mode": "narration",
+      "expected": [],
+      "classification": "correct",
+      "predicted": []
+    },
+    {
+      "text": "The gauge dropped to 0.25 before Dr. Lorne noticed.",
+      "mode": "narration",
+      "expected": [],
+      "classification": "correct",
+      "predicted": []
+    },
+    {
+      "text": "An empty corridor. A breath. Nothing more.",
+      "mode": "narration",
+      "expected": [],
+      "classification": "correct",
+      "predicted": []
+    },
+    {
+      "text": "Chapter Seven",
+      "mode": "narration",
+      "expected": [],
+      "classification": "correct",
+      "predicted": []
+    },
+    {
+      "text": "## Beneath the ice",
+      "mode": "narration",
+      "expected": [],
+      "classification": "correct",
+      "predicted": []
+    },
+    {
+      "text": "* * *",
+      "mode": "narration",
+      "expected": [],
+      "classification": "correct",
+      "predicted": []
+    },
+    {
+      "text": "\u201cAre we alone?\u201d he whispered.",
+      "mode": "dialogue",
+      "expected": [],
+      "classification": "correct",
+      "predicted": []
+    },
+    {
+      "text": "\u201cGo!\u201d She reached for the lever.",
+      "mode": "dialogue",
+      "expected": [],
+      "classification": "correct",
+      "predicted": []
+    },
+    {
+      "text": "\u201cI can\u2019t\u2026 not yet.\u201d",
+      "mode": "dialogue",
+      "expected": [],
+      "classification": "correct",
+      "predicted": []
+    },
+    {
+      "text": "\u201cBut I was\u2014\u201d",
+      "mode": "dialogue",
+      "expected": [],
+      "classification": "correct",
+      "predicted": []
+    },
+    {
+      "text": "\u201cYou truly believe...?\u201d",
+      "mode": "dialogue",
+      "expected": [],
+      "classification": "correct",
+      "predicted": [
+        {
+          "rule": "punctuation.ellipsis_form",
+          "classification": "optional"
+        }
+      ]
+    },
+    {
+      "text": "\u201cI told him, \u2018Keep the lantern burning.\u2019\u201d",
+      "mode": "dialogue",
+      "expected": [],
+      "classification": "correct",
+      "predicted": []
+    },
+    {
+      "text": "\u201cThere were nine of us.\n\n\u201cOnly three returned.\u201d",
+      "mode": "dialogue",
+      "expected": [],
+      "classification": "correct",
+      "predicted": []
+    },
+    {
+      "text": "\u201cThe children\u2019s sky-wyrm has lost its wing,\u201d she said.",
+      "mode": "dialogue",
+      "expected": [],
+      "classification": "correct",
+      "predicted": []
+    },
+    {
+      "text": "Its blue wing lay under the table.",
+      "mode": "narration",
+      "expected": [],
+      "classification": "correct",
+      "predicted": []
+    },
+    {
+      "text": "It\u2019s been a long winter.",
+      "mode": "narration",
+      "expected": [],
+      "classification": "correct",
+      "predicted": []
+    },
+    {
+      "text": "The ship raised its sails.",
+      "mode": "narration",
+      "expected": [],
+      "classification": "correct",
+      "predicted": []
+    },
+    {
+      "text": "The room was theirs.",
+      "mode": "narration",
+      "expected": [],
+      "classification": "correct",
+      "predicted": []
+    },
+    {
+      "text": "The captain's quarters were empty.",
+      "mode": "narration",
+      "expected": [],
+      "classification": "correct",
+      "predicted": []
+    },
+    {
+      "text": "The captains\u2019 quarters were empty.",
+      "mode": "narration",
+      "expected": [],
+      "classification": "correct",
+      "predicted": []
+    },
+    {
+      "text": "Hastings' coat was wet.",
+      "mode": "narration",
+      "expected": [],
+      "classification": "correct",
+      "predicted": []
+    },
+    {
+      "text": "Hastings\u2019s coat was wet.",
+      "mode": "narration",
+      "expected": [],
+      "classification": "correct",
+      "predicted": []
+    },
+    {
+      "text": "The nine-year-old robot hummed.",
+      "mode": "narration",
+      "expected": [],
+      "classification": "correct",
+      "predicted": []
+    },
+    {
+      "text": "The robot was nine years old.",
+      "mode": "narration",
+      "expected": [],
+      "classification": "correct",
+      "predicted": []
+    },
+    {
+      "text": "A friendly-looking stranger offered a family-owned map.",
+      "mode": "narration",
+      "expected": [],
+      "classification": "correct",
+      "predicted": []
+    },
+    {
+      "text": "His freshly painted zyralon waited.",
+      "mode": "narration",
+      "expected": [],
+      "classification": "correct",
+      "predicted": []
+    },
+    {
+      "text": "The moon was well known.",
+      "mode": "narration",
+      "expected": [],
+      "classification": "correct",
+      "predicted": []
+    },
+    {
+      "text": "Seventy-eight birds circled the tower.",
+      "mode": "narration",
+      "expected": [],
+      "classification": "correct",
+      "predicted": []
+    },
+    {
+      "text": "The year was 2200\u20132209.",
+      "mode": "narration",
+      "expected": [],
+      "classification": "correct",
+      "predicted": []
+    },
+    {
+      "text": "She touched the glass \u2014 still warm \u2014 and waited.",
+      "mode": "narration",
+      "expected": [],
+      "classification": "correct",
+      "predicted": [
+        {
+          "rule": "punctuation.dash_spacing",
+          "classification": "optional"
+        },
+        {
+          "rule": "punctuation.dash_spacing",
+          "classification": "optional"
+        }
+      ]
+    },
+    {
+      "text": "She touched the glass\u2014still warm\u2014and waited.",
+      "mode": "narration",
+      "expected": [],
+      "classification": "correct",
+      "predicted": []
+    },
+    {
+      "text": "The party visited Lima, Peru; Quito, Ecuador; and a town without a name.",
+      "mode": "narration",
+      "expected": [],
+      "classification": "correct",
+      "predicted": []
+    },
+    {
+      "text": "The hatch was locked; the guard had the key.",
+      "mode": "narration",
+      "expected": [],
+      "classification": "correct",
+      "predicted": []
+    },
+    {
+      "text": "The hatch was locked; therefore, we waited.",
+      "mode": "narration",
+      "expected": [],
+      "classification": "correct",
+      "predicted": []
+    },
+    {
+      "text": "These were her tools: a needle, thread, and wax.",
+      "mode": "narration",
+      "expected": [],
+      "classification": "correct",
+      "predicted": []
+    },
+    {
+      "text": "The reason was plain: nobody trusted him.",
+      "mode": "narration",
+      "expected": [],
+      "classification": "correct",
+      "predicted": []
+    },
+    {
+      "text": "Opening time: 09:45",
+      "mode": "narration",
+      "expected": [],
+      "classification": "correct",
+      "predicted": []
+    },
+    {
+      "text": "The ratio was 4:3.",
+      "mode": "narration",
+      "expected": [],
+      "classification": "correct",
+      "predicted": []
+    },
+    {
+      "text": "The book was called The Watch: A Winter Tale.",
+      "mode": "narration",
+      "expected": [],
+      "classification": "correct",
+      "predicted": []
+    },
+    {
+      "text": "He came home (after midnight).",
+      "mode": "narration",
+      "expected": [],
+      "classification": "correct",
+      "predicted": []
+    },
+    {
+      "text": "He came home. (The door was unlocked.)",
+      "mode": "narration",
+      "expected": [],
+      "classification": "correct",
+      "predicted": []
+    },
+    {
+      "text": "He came home (didn\u2019t he?).",
+      "mode": "narration",
+      "expected": [],
+      "classification": "correct",
+      "predicted": []
+    },
+    {
+      "text": "\u201cThey brought [three] lamps.\u201d",
+      "mode": "dialogue",
+      "expected": [],
+      "classification": "correct",
+      "predicted": []
+    },
+    {
+      "text": "[Draft](https://example.org/chapter)",
+      "mode": "narration",
+      "expected": [],
+      "classification": "correct",
+      "predicted": []
+    },
+    {
+      "text": "`call([a, b])`",
+      "mode": "narration",
+      "expected": [],
+      "classification": "correct",
+      "predicted": []
+    },
+    {
+      "text": "The path was /home/rowan/book.txt.",
+      "mode": "narration",
+      "expected": [],
+      "classification": "correct",
+      "predicted": []
+    },
+    {
+      "text": "Read https://example.org/a?.",
+      "mode": "narration",
+      "expected": [],
+      "classification": "correct",
+      "predicted": []
+    },
+    {
+      "text": "We saw 1990-1999 on the sign.",
+      "mode": "narration",
+      "expected": [],
+      "classification": "correct",
+      "predicted": [
+        {
+          "rule": "punctuation.range_dash",
+          "classification": "optional"
+        }
+      ]
+    },
+    {
+      "text": "She paused.... Then she left.",
+      "mode": "narration",
+      "expected": [],
+      "classification": "correct",
+      "predicted": []
+    },
+    {
+      "text": "\u201cNo!!\u201d",
+      "mode": "dialogue",
+      "expected": [],
+      "classification": "correct",
+      "predicted": []
+    },
+    {
+      "text": "Did he whisper \u201ccome closer\u201d?",
+      "mode": "dialogue",
+      "expected": [],
+      "classification": "correct",
+      "predicted": []
+    },
+    {
+      "text": "The poem read, \u201cStone / Water / Sky.\u201d",
+      "mode": "dialogue",
+      "expected": [],
+      "classification": "correct",
+      "predicted": []
+    },
+    {
+      "text": "The notes said w/o a key.",
+      "mode": "narration",
+      "expected": [],
+      "classification": "correct",
+      "predicted": []
+    },
+    {
+      "text": "The physician was Dr.. Nera.",
+      "mode": "narration",
+      "expected": [
+        "punctuation.period_abbreviation"
+      ],
+      "classification": "definite",
+      "predicted": [
+        {
+          "rule": "punctuation.period_abbreviation",
+          "classification": "definite"
+        }
+      ]
+    },
+    {
+      "text": "Is the lamp still burning?.",
+      "mode": "narration",
+      "expected": [
+        "punctuation.question_period"
+      ],
+      "classification": "definite",
+      "predicted": [
+        {
+          "rule": "punctuation.question_period",
+          "classification": "definite"
+        }
+      ]
+    },
+    {
+      "text": "\u201cStay here!.\u201d",
+      "mode": "dialogue",
+      "expected": [
+        "punctuation.exclamation_period"
+      ],
+      "classification": "definite",
+      "predicted": [
+        {
+          "rule": "punctuation.exclamation_period",
+          "classification": "definite"
+        }
+      ]
+    },
+    {
+      "text": "\u201cStay!,\u201d he cried.",
+      "mode": "dialogue",
+      "expected": [
+        "punctuation.exclamation_comma"
+      ],
+      "classification": "definite",
+      "predicted": [
+        {
+          "rule": "punctuation.exclamation_comma",
+          "classification": "definite"
+        }
+      ]
+    },
+    {
+      "text": "The guard waits; because the river is flooding.",
+      "mode": "narration",
+      "expected": [
+        "punctuation.semicolon_dependent"
+      ],
+      "classification": "definite",
+      "predicted": [
+        {
+          "rule": "punctuation.semicolon_dependent",
+          "classification": "definite"
+        }
+      ]
+    },
+    {
+      "text": "The guard waits; therefore we wait.",
+      "mode": "narration",
+      "expected": [
+        "punctuation.semicolon_transition"
+      ],
+      "classification": "optional",
+      "predicted": [
+        {
+          "rule": "punctuation.semicolon_transition",
+          "classification": "optional"
+        }
+      ]
+    },
+    {
+      "text": "He carries: rope, bread, and water.",
+      "mode": "narration",
+      "expected": [
+        "punctuation.colon_object"
+      ],
+      "classification": "optional",
+      "predicted": [
+        {
+          "rule": "punctuation.colon_object",
+          "classification": "optional"
+        }
+      ]
+    },
+    {
+      "text": "Its snowing beyond the wall.",
+      "mode": "narration",
+      "expected": [
+        "punctuation.its_contraction"
+      ],
+      "classification": "definite",
+      "predicted": [
+        {
+          "rule": "punctuation.its_contraction",
+          "classification": "definite"
+        }
+      ]
+    },
+    {
+      "text": "The vessel raised it's wings.",
+      "mode": "narration",
+      "expected": [
+        "punctuation.its_possessive"
+      ],
+      "classification": "definite",
+      "predicted": [
+        {
+          "rule": "punctuation.its_possessive",
+          "classification": "definite"
+        }
+      ]
+    },
+    {
+      "text": "The room is their's.",
+      "mode": "narration",
+      "expected": [
+        "punctuation.pronoun_possessive"
+      ],
+      "classification": "definite",
+      "predicted": [
+        {
+          "rule": "punctuation.pronoun_possessive",
+          "classification": "definite"
+        }
+      ]
+    },
+    {
+      "text": "\u201cWe returned\u201d.",
+      "mode": "dialogue",
+      "expected": [
+        "punctuation.quote_period"
+      ],
+      "classification": "definite",
+      "predicted": [
+        {
+          "rule": "punctuation.quote_period",
+          "classification": "definite"
+        }
+      ]
+    },
+    {
+      "text": "\u201cCome closer\u201d, he said.",
+      "mode": "dialogue",
+      "expected": [
+        "punctuation.quote_comma"
+      ],
+      "classification": "definite",
+      "predicted": [
+        {
+          "rule": "punctuation.quote_comma",
+          "classification": "definite"
+        }
+      ]
+    },
+    {
+      "text": "\u201cAre you sure?\u201d, he asked.",
+      "mode": "dialogue",
+      "expected": [
+        "punctuation.question_comma"
+      ],
+      "classification": "definite",
+      "predicted": [
+        {
+          "rule": "punctuation.question_comma",
+          "classification": "definite"
+        }
+      ]
+    },
+    {
+      "text": "\u201cNobody came.",
+      "mode": "dialogue",
+      "expected": [
+        "punctuation.quote_unmatched"
+      ],
+      "classification": "optional",
+      "predicted": [
+        {
+          "rule": "punctuation.quote_unmatched",
+          "classification": "optional"
+        }
+      ]
+    },
+    {
+      "text": "She hid (behind the screen].",
+      "mode": "narration",
+      "expected": [
+        "punctuation.delimiter"
+      ],
+      "classification": "definite",
+      "predicted": [
+        {
+          "rule": "punctuation.delimiter",
+          "classification": "definite"
+        }
+      ]
+    },
+    {
+      "text": "He waited (near the window.)",
+      "mode": "narration",
+      "expected": [
+        "punctuation.parenthesis_period"
+      ],
+      "classification": "definite",
+      "predicted": [
+        {
+          "rule": "punctuation.parenthesis_period",
+          "classification": "definite"
+        }
+      ]
+    },
+    {
+      "text": "An extremely-bright lamp glowed.",
+      "mode": "narration",
+      "expected": [
+        "punctuation.hyphen_adverb"
+      ],
+      "classification": "definite",
+      "predicted": [
+        {
+          "rule": "punctuation.hyphen_adverb",
+          "classification": "definite"
+        }
+      ]
+    },
+    {
+      "text": "A nine year old robot waited.",
+      "mode": "narration",
+      "expected": [
+        "punctuation.hyphen_age"
+      ],
+      "classification": "definite",
+      "predicted": [
+        {
+          "rule": "punctuation.hyphen_age",
+          "classification": "definite"
+        }
+      ]
+    },
+    {
+      "text": "There were sixty seven birds.",
+      "mode": "narration",
+      "expected": [
+        "punctuation.hyphen_number"
+      ],
+      "classification": "definite",
+      "predicted": [
+        {
+          "rule": "punctuation.hyphen_number",
+          "classification": "definite"
+        }
+      ]
+    },
+    {
+      "text": "The hall was cold \u2014 bitterly cold.",
+      "mode": "narration",
+      "expected": [
+        "punctuation.dash_spacing"
+      ],
+      "classification": "optional",
+      "predicted": [
+        {
+          "rule": "punctuation.dash_spacing",
+          "classification": "optional"
+        }
+      ]
+    },
+    {
+      "text": "The watch ran from 2300-2305.",
+      "mode": "narration",
+      "expected": [
+        "punctuation.range_dash"
+      ],
+      "classification": "optional",
+      "predicted": [
+        {
+          "rule": "punctuation.range_dash",
+          "classification": "optional"
+        }
+      ]
+    },
+    {
+      "text": "\u201cWait..... wait.\u201d",
+      "mode": "dialogue",
+      "expected": [
+        "punctuation.ellipsis_count"
+      ],
+      "classification": "optional",
+      "predicted": [
+        {
+          "rule": "punctuation.ellipsis_count",
+          "classification": "optional"
+        }
+      ]
+    },
+    {
+      "text": "\u201cNo... perhaps.\u201d",
+      "mode": "dialogue",
+      "expected": [
+        "punctuation.ellipsis_form"
+      ],
+      "classification": "optional",
+      "predicted": [
+        {
+          "rule": "punctuation.ellipsis_form",
+          "classification": "optional"
+        }
+      ]
+    },
+    {
+      "text": "The watch stopped.  Dawn came.",
+      "mode": "narration",
+      "expected": [
+        "punctuation.spacing"
+      ],
+      "classification": "optional",
+      "predicted": [
+        {
+          "rule": "punctuation.spacing",
+          "classification": "optional"
+        }
+      ]
+    },
+    {
+      "text": "When will they return.",
+      "mode": "narration",
+      "expected": [
+        "punctuation.direct_question"
+      ],
+      "classification": "optional",
+      "predicted": [
+        {
+          "rule": "punctuation.direct_question",
+          "classification": "optional"
+        }
+      ]
+    },
+    {
+      "text": "He wonders whether we survived?",
+      "mode": "narration",
+      "expected": [
+        "punctuation.indirect_question"
+      ],
+      "classification": "optional",
+      "predicted": [
+        {
+          "rule": "punctuation.indirect_question",
+          "classification": "optional"
+        }
+      ]
+    },
+    {
+      "text": "Its raining. \u201cHide!.\u201d",
+      "mode": "dialogue",
+      "expected": [
+        "punctuation.its_contraction",
+        "punctuation.exclamation_period"
+      ],
+      "classification": "definite",
+      "predicted": [
+        {
+          "rule": "punctuation.exclamation_period",
+          "classification": "definite"
+        },
+        {
+          "rule": "punctuation.its_contraction",
+          "classification": "definite"
+        }
+      ]
+    },
+    {
+      "text": "The robots battery failed.",
+      "mode": "narration",
+      "expected": [
+        "punctuation.possession"
+      ],
+      "classification": "definite",
+      "predicted": []
+    },
+    {
+      "text": "The men room was empty.",
+      "mode": "narration",
+      "expected": [
+        "punctuation.possession"
+      ],
+      "classification": "definite",
+      "predicted": []
+    },
+    {
+      "text": "Where are they",
+      "mode": "narration",
+      "expected": [
+        "punctuation.direct_question"
+      ],
+      "classification": "optional",
+      "predicted": []
+    }
+  ]
+}

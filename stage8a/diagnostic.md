@@ -74,4 +74,14 @@ G = General Fiction, S = Strict Copy Editing, C = Custom Author, A = all switche
 
 The baseline inserted a comma where the question needed a question mark, and treated “and what appears” as a new statement. Its tag after “this” left the pronoun capitalized. The revised tag repair combines the two edits. Crem counts as an unmatched spelling alert with empty personal vocabulary. Add it to the dictionary to recognize it. See diagnostic.json for offsets and the fixture JSONL files for explanations, edits, classifications and ranges.
 
+## Profile and explanation review
+
+General marks the four supported attribution and action errors without additional style advice. Strict also reports the doubled article, the repeated intensifier and “small little”. Only the article duplication has an executable deletion. The two uses of “very” could be emphasis.
+
+Custom adds eight perception or thought observations, two filler flags, three passive readings, one fragment and five preferred-vocabulary suggestions. It also calls out five following tags, five opportunities for a preceding beat and one interrupting tag. Some of these describe the same passage. The “appears” findings can express genuine uncertainty, and “be damaged” can describe a state. Removing those words mechanically would risk changing meaning. The profile does not rewrite them.
+
+The four spoken grammar errors are visible with the diagnostic All configuration. “Would of” and “could of” need the auxiliary have before participles. “Suppose” follows a form of be, and “Your” introduces a construction that means “you are going to”. These checks are separate from attribution punctuation. The built-ins preserve spoken grammar.
+
+## Reference choices
+
 The reference applies error and probable rows only. It preserves deliberate emphasis, interrupted speech, the identity of the unspecified walker, the fragment and the voice of the conditional. “If we had brought” is another reading. The dangling opening needs author input. Formal singular neither and present we’re are editorial assumptions. No personal Fem substitution is made in the reference.

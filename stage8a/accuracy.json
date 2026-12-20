@@ -2653,6 +2653,96 @@
         "grammar.modal_base": 1,
         "grammar.fused": 1
       },
+      "definite_alerts": {
+        "all": {
+          "tp": 71,
+          "fp": 109,
+          "precision": 0.39444
+        },
+        "spelling.dictionary": {
+          "tp": 60,
+          "fp": 98,
+          "precision": 0.37975
+        },
+        "spelling": {
+          "tp": 60,
+          "fp": 98,
+          "precision": 0.37975
+        },
+        "narration": {
+          "tp": 69,
+          "fp": 109,
+          "precision": 0.38764
+        },
+        "grammar.subject_case": {
+          "fp": 9,
+          "precision": 0.0
+        },
+        "grammar": {
+          "fp": 11,
+          "tp": 7,
+          "precision": 0.38889
+        },
+        "grammar.object_case": {
+          "fp": 1,
+          "precision": 0.0
+        },
+        "dialogue.tag_capitalization": {
+          "tp": 1,
+          "precision": 1.0
+        },
+        "dialogue": {
+          "tp": 3,
+          "precision": 1.0
+        },
+        "dialogue.tag_punctuation": {
+          "tp": 1,
+          "precision": 1.0
+        },
+        "spoken": {
+          "tp": 2,
+          "precision": 1.0
+        },
+        "grammar.participle": {
+          "tp": 1,
+          "precision": 1.0
+        },
+        "grammar.article": {
+          "tp": 2,
+          "precision": 1.0
+        },
+        "grammar.agreement": {
+          "tp": 2,
+          "precision": 1.0
+        },
+        "grammar.could_have": {
+          "tp": 1,
+          "precision": 1.0
+        },
+        "punctuation.its_contraction": {
+          "tp": 1,
+          "precision": 1.0
+        },
+        "punctuation": {
+          "tp": 1,
+          "precision": 1.0
+        },
+        "dialogue.beat_punctuation": {
+          "tp": 1,
+          "precision": 1.0
+        },
+        "grammar.modal_base": {
+          "tp": 1,
+          "precision": 1.0
+        },
+        "grammar.fused": {
+          "fp": 1,
+          "precision": 0.0
+        }
+      },
+      "matched_corrections": {
+        "with_edit": 73
+      },
       "added": [],
       "lost": []
     },
@@ -5575,6 +5665,96 @@
         "grammar.modal_base": 1,
         "grammar.fused": 1
       },
+      "definite_alerts": {
+        "all": {
+          "tp": 71,
+          "fp": 109,
+          "precision": 0.39444
+        },
+        "spelling.dictionary": {
+          "tp": 60,
+          "fp": 98,
+          "precision": 0.37975
+        },
+        "spelling": {
+          "tp": 60,
+          "fp": 98,
+          "precision": 0.37975
+        },
+        "narration": {
+          "tp": 69,
+          "fp": 109,
+          "precision": 0.38764
+        },
+        "grammar.subject_case": {
+          "fp": 9,
+          "precision": 0.0
+        },
+        "grammar": {
+          "fp": 11,
+          "tp": 7,
+          "precision": 0.38889
+        },
+        "grammar.object_case": {
+          "fp": 1,
+          "precision": 0.0
+        },
+        "dialogue.tag_capitalization": {
+          "tp": 1,
+          "precision": 1.0
+        },
+        "dialogue": {
+          "tp": 3,
+          "precision": 1.0
+        },
+        "dialogue.tag_punctuation": {
+          "tp": 1,
+          "precision": 1.0
+        },
+        "spoken": {
+          "tp": 2,
+          "precision": 1.0
+        },
+        "grammar.participle": {
+          "tp": 1,
+          "precision": 1.0
+        },
+        "grammar.article": {
+          "tp": 2,
+          "precision": 1.0
+        },
+        "grammar.agreement": {
+          "tp": 2,
+          "precision": 1.0
+        },
+        "grammar.could_have": {
+          "tp": 1,
+          "precision": 1.0
+        },
+        "punctuation.its_contraction": {
+          "tp": 1,
+          "precision": 1.0
+        },
+        "punctuation": {
+          "tp": 1,
+          "precision": 1.0
+        },
+        "dialogue.beat_punctuation": {
+          "tp": 1,
+          "precision": 1.0
+        },
+        "grammar.modal_base": {
+          "tp": 1,
+          "precision": 1.0
+        },
+        "grammar.fused": {
+          "fp": 1,
+          "precision": 0.0
+        }
+      },
+      "matched_corrections": {
+        "with_edit": 126
+      },
       "added": [],
       "lost": []
     },
@@ -8241,6 +8421,96 @@
         "grammar.modal_base": 1,
         "grammar.fused": 1
       },
+      "definite_alerts": {
+        "all": {
+          "tp": 71,
+          "fp": 109,
+          "precision": 0.39444
+        },
+        "spelling.dictionary": {
+          "tp": 60,
+          "fp": 98,
+          "precision": 0.37975
+        },
+        "spelling": {
+          "tp": 60,
+          "fp": 98,
+          "precision": 0.37975
+        },
+        "narration": {
+          "tp": 69,
+          "fp": 109,
+          "precision": 0.38764
+        },
+        "grammar.subject_case": {
+          "fp": 9,
+          "precision": 0.0
+        },
+        "grammar": {
+          "fp": 11,
+          "tp": 7,
+          "precision": 0.38889
+        },
+        "grammar.object_case": {
+          "fp": 1,
+          "precision": 0.0
+        },
+        "dialogue.tag_capitalization": {
+          "tp": 1,
+          "precision": 1.0
+        },
+        "dialogue": {
+          "tp": 3,
+          "precision": 1.0
+        },
+        "dialogue.tag_punctuation": {
+          "tp": 1,
+          "precision": 1.0
+        },
+        "spoken": {
+          "tp": 2,
+          "precision": 1.0
+        },
+        "grammar.participle": {
+          "tp": 1,
+          "precision": 1.0
+        },
+        "grammar.article": {
+          "tp": 2,
+          "precision": 1.0
+        },
+        "grammar.agreement": {
+          "tp": 2,
+          "precision": 1.0
+        },
+        "grammar.could_have": {
+          "tp": 1,
+          "precision": 1.0
+        },
+        "punctuation.its_contraction": {
+          "tp": 1,
+          "precision": 1.0
+        },
+        "punctuation": {
+          "tp": 1,
+          "precision": 1.0
+        },
+        "dialogue.beat_punctuation": {
+          "tp": 1,
+          "precision": 1.0
+        },
+        "grammar.modal_base": {
+          "tp": 1,
+          "precision": 1.0
+        },
+        "grammar.fused": {
+          "fp": 1,
+          "precision": 0.0
+        }
+      },
+      "matched_corrections": {
+        "with_edit": 73
+      },
       "added": [],
       "lost": []
     }
@@ -10891,6 +11161,100 @@
         "dialogue.beat_punctuation": 1,
         "grammar.modal_base": 1,
         "grammar.fused": 1
+      },
+      "definite_alerts": {
+        "all": {
+          "tp": 72,
+          "fp": 109,
+          "precision": 0.39779
+        },
+        "spelling.dictionary": {
+          "tp": 60,
+          "fp": 98,
+          "precision": 0.37975
+        },
+        "spelling": {
+          "tp": 60,
+          "fp": 98,
+          "precision": 0.37975
+        },
+        "narration": {
+          "tp": 70,
+          "fp": 109,
+          "precision": 0.39106
+        },
+        "grammar.subject_case": {
+          "fp": 9,
+          "precision": 0.0
+        },
+        "grammar": {
+          "fp": 11,
+          "tp": 8,
+          "precision": 0.42105
+        },
+        "grammar.object_case": {
+          "fp": 1,
+          "precision": 0.0
+        },
+        "dialogue.tag_capitalization": {
+          "tp": 1,
+          "precision": 1.0
+        },
+        "dialogue": {
+          "tp": 3,
+          "precision": 1.0
+        },
+        "dialogue.tag_punctuation": {
+          "tp": 1,
+          "precision": 1.0
+        },
+        "spoken": {
+          "tp": 2,
+          "precision": 1.0
+        },
+        "grammar.participle": {
+          "tp": 1,
+          "precision": 1.0
+        },
+        "grammar.article": {
+          "tp": 2,
+          "precision": 1.0
+        },
+        "grammar.agreement": {
+          "tp": 2,
+          "precision": 1.0
+        },
+        "grammar.could_have": {
+          "tp": 1,
+          "precision": 1.0
+        },
+        "punctuation.its_contraction": {
+          "tp": 1,
+          "precision": 1.0
+        },
+        "punctuation": {
+          "tp": 1,
+          "precision": 1.0
+        },
+        "grammar.supposed": {
+          "tp": 1,
+          "precision": 1.0
+        },
+        "dialogue.beat_punctuation": {
+          "tp": 1,
+          "precision": 1.0
+        },
+        "grammar.modal_base": {
+          "tp": 1,
+          "precision": 1.0
+        },
+        "grammar.fused": {
+          "fp": 1,
+          "precision": 0.0
+        }
+      },
+      "matched_corrections": {
+        "with_edit": 76
       },
       "added": [
         [
@@ -13823,6 +14187,101 @@
         "grammar.modal_base": 1,
         "grammar.fused": 1
       },
+      "definite_alerts": {
+        "all": {
+          "tp": 72,
+          "fp": 109,
+          "precision": 0.39779
+        },
+        "spelling.dictionary": {
+          "tp": 60,
+          "fp": 98,
+          "precision": 0.37975
+        },
+        "spelling": {
+          "tp": 60,
+          "fp": 98,
+          "precision": 0.37975
+        },
+        "narration": {
+          "tp": 70,
+          "fp": 109,
+          "precision": 0.39106
+        },
+        "grammar.subject_case": {
+          "fp": 9,
+          "precision": 0.0
+        },
+        "grammar": {
+          "fp": 11,
+          "tp": 8,
+          "precision": 0.42105
+        },
+        "grammar.object_case": {
+          "fp": 1,
+          "precision": 0.0
+        },
+        "dialogue.tag_capitalization": {
+          "tp": 1,
+          "precision": 1.0
+        },
+        "dialogue": {
+          "tp": 3,
+          "precision": 1.0
+        },
+        "dialogue.tag_punctuation": {
+          "tp": 1,
+          "precision": 1.0
+        },
+        "spoken": {
+          "tp": 2,
+          "precision": 1.0
+        },
+        "grammar.participle": {
+          "tp": 1,
+          "precision": 1.0
+        },
+        "grammar.article": {
+          "tp": 2,
+          "precision": 1.0
+        },
+        "grammar.agreement": {
+          "tp": 2,
+          "precision": 1.0
+        },
+        "grammar.could_have": {
+          "tp": 1,
+          "precision": 1.0
+        },
+        "punctuation.its_contraction": {
+          "tp": 1,
+          "precision": 1.0
+        },
+        "punctuation": {
+          "tp": 1,
+          "precision": 1.0
+        },
+        "grammar.supposed": {
+          "tp": 1,
+          "precision": 1.0
+        },
+        "dialogue.beat_punctuation": {
+          "tp": 1,
+          "precision": 1.0
+        },
+        "grammar.modal_base": {
+          "tp": 1,
+          "precision": 1.0
+        },
+        "grammar.fused": {
+          "fp": 1,
+          "precision": 0.0
+        }
+      },
+      "matched_corrections": {
+        "with_edit": 128,
+        "explanation_only": 1
+      },
       "added": [
         [
           500,
@@ -16497,6 +16956,100 @@
         "dialogue.beat_punctuation": 1,
         "grammar.modal_base": 1,
         "grammar.fused": 1
+      },
+      "definite_alerts": {
+        "all": {
+          "tp": 72,
+          "fp": 109,
+          "precision": 0.39779
+        },
+        "spelling.dictionary": {
+          "tp": 60,
+          "fp": 98,
+          "precision": 0.37975
+        },
+        "spelling": {
+          "tp": 60,
+          "fp": 98,
+          "precision": 0.37975
+        },
+        "narration": {
+          "tp": 70,
+          "fp": 109,
+          "precision": 0.39106
+        },
+        "grammar.subject_case": {
+          "fp": 9,
+          "precision": 0.0
+        },
+        "grammar": {
+          "fp": 11,
+          "tp": 8,
+          "precision": 0.42105
+        },
+        "grammar.object_case": {
+          "fp": 1,
+          "precision": 0.0
+        },
+        "dialogue.tag_capitalization": {
+          "tp": 1,
+          "precision": 1.0
+        },
+        "dialogue": {
+          "tp": 3,
+          "precision": 1.0
+        },
+        "dialogue.tag_punctuation": {
+          "tp": 1,
+          "precision": 1.0
+        },
+        "spoken": {
+          "tp": 2,
+          "precision": 1.0
+        },
+        "grammar.participle": {
+          "tp": 1,
+          "precision": 1.0
+        },
+        "grammar.article": {
+          "tp": 2,
+          "precision": 1.0
+        },
+        "grammar.agreement": {
+          "tp": 2,
+          "precision": 1.0
+        },
+        "grammar.could_have": {
+          "tp": 1,
+          "precision": 1.0
+        },
+        "punctuation.its_contraction": {
+          "tp": 1,
+          "precision": 1.0
+        },
+        "punctuation": {
+          "tp": 1,
+          "precision": 1.0
+        },
+        "grammar.supposed": {
+          "tp": 1,
+          "precision": 1.0
+        },
+        "dialogue.beat_punctuation": {
+          "tp": 1,
+          "precision": 1.0
+        },
+        "grammar.modal_base": {
+          "tp": 1,
+          "precision": 1.0
+        },
+        "grammar.fused": {
+          "fp": 1,
+          "precision": 0.0
+        }
+      },
+      "matched_corrections": {
+        "with_edit": 76
       },
       "added": [
         [
@@ -19364,6 +19917,91 @@
         "commas.splice": 2,
         "dialogue.beat_punctuation": 1,
         "grammar.modal_base": 1
+      },
+      "definite_alerts": {
+        "all": {
+          "tp": 128,
+          "fp": 98,
+          "precision": 0.56637
+        },
+        "spelling.dictionary": {
+          "tp": 60,
+          "fp": 98,
+          "precision": 0.37975
+        },
+        "spelling": {
+          "tp": 60,
+          "fp": 98,
+          "precision": 0.37975
+        },
+        "narration": {
+          "tp": 126,
+          "fp": 98,
+          "precision": 0.5625
+        },
+        "punctuation.spacing": {
+          "tp": 56,
+          "precision": 1.0
+        },
+        "punctuation": {
+          "tp": 57,
+          "precision": 1.0
+        },
+        "dialogue.tag_capitalization": {
+          "tp": 1,
+          "precision": 1.0
+        },
+        "dialogue": {
+          "tp": 3,
+          "precision": 1.0
+        },
+        "dialogue.tag_punctuation": {
+          "tp": 1,
+          "precision": 1.0
+        },
+        "spoken": {
+          "tp": 2,
+          "precision": 1.0
+        },
+        "grammar.participle": {
+          "tp": 1,
+          "precision": 1.0
+        },
+        "grammar": {
+          "tp": 8,
+          "precision": 1.0
+        },
+        "grammar.article": {
+          "tp": 2,
+          "precision": 1.0
+        },
+        "grammar.agreement": {
+          "tp": 2,
+          "precision": 1.0
+        },
+        "grammar.could_have": {
+          "tp": 1,
+          "precision": 1.0
+        },
+        "punctuation.its_contraction": {
+          "tp": 1,
+          "precision": 1.0
+        },
+        "grammar.supposed": {
+          "tp": 1,
+          "precision": 1.0
+        },
+        "dialogue.beat_punctuation": {
+          "tp": 1,
+          "precision": 1.0
+        },
+        "grammar.modal_base": {
+          "tp": 1,
+          "precision": 1.0
+        }
+      },
+      "matched_corrections": {
+        "with_edit": 132
       },
       "added": [
         [
@@ -22776,6 +23414,92 @@
         "dialogue.beat_punctuation": 1,
         "grammar.modal_base": 1
       },
+      "definite_alerts": {
+        "all": {
+          "tp": 128,
+          "fp": 98,
+          "precision": 0.56637
+        },
+        "spelling.dictionary": {
+          "tp": 60,
+          "fp": 98,
+          "precision": 0.37975
+        },
+        "spelling": {
+          "tp": 60,
+          "fp": 98,
+          "precision": 0.37975
+        },
+        "narration": {
+          "tp": 126,
+          "fp": 98,
+          "precision": 0.5625
+        },
+        "punctuation.spacing": {
+          "tp": 56,
+          "precision": 1.0
+        },
+        "punctuation": {
+          "tp": 57,
+          "precision": 1.0
+        },
+        "dialogue.tag_capitalization": {
+          "tp": 1,
+          "precision": 1.0
+        },
+        "dialogue": {
+          "tp": 3,
+          "precision": 1.0
+        },
+        "dialogue.tag_punctuation": {
+          "tp": 1,
+          "precision": 1.0
+        },
+        "spoken": {
+          "tp": 2,
+          "precision": 1.0
+        },
+        "grammar.participle": {
+          "tp": 1,
+          "precision": 1.0
+        },
+        "grammar": {
+          "tp": 8,
+          "precision": 1.0
+        },
+        "grammar.article": {
+          "tp": 2,
+          "precision": 1.0
+        },
+        "grammar.agreement": {
+          "tp": 2,
+          "precision": 1.0
+        },
+        "grammar.could_have": {
+          "tp": 1,
+          "precision": 1.0
+        },
+        "punctuation.its_contraction": {
+          "tp": 1,
+          "precision": 1.0
+        },
+        "grammar.supposed": {
+          "tp": 1,
+          "precision": 1.0
+        },
+        "dialogue.beat_punctuation": {
+          "tp": 1,
+          "precision": 1.0
+        },
+        "grammar.modal_base": {
+          "tp": 1,
+          "precision": 1.0
+        }
+      },
+      "matched_corrections": {
+        "with_edit": 184,
+        "explanation_only": 1
+      },
       "added": [
         [
           2,
@@ -25930,6 +26654,91 @@
         "dialogue.tags_interrupt": 1,
         "dialogue.beat_punctuation": 1,
         "grammar.modal_base": 1
+      },
+      "definite_alerts": {
+        "all": {
+          "tp": 128,
+          "fp": 98,
+          "precision": 0.56637
+        },
+        "spelling.dictionary": {
+          "tp": 60,
+          "fp": 98,
+          "precision": 0.37975
+        },
+        "spelling": {
+          "tp": 60,
+          "fp": 98,
+          "precision": 0.37975
+        },
+        "narration": {
+          "tp": 126,
+          "fp": 98,
+          "precision": 0.5625
+        },
+        "punctuation.spacing": {
+          "tp": 56,
+          "precision": 1.0
+        },
+        "punctuation": {
+          "tp": 57,
+          "precision": 1.0
+        },
+        "dialogue.tag_capitalization": {
+          "tp": 1,
+          "precision": 1.0
+        },
+        "dialogue": {
+          "tp": 3,
+          "precision": 1.0
+        },
+        "dialogue.tag_punctuation": {
+          "tp": 1,
+          "precision": 1.0
+        },
+        "spoken": {
+          "tp": 2,
+          "precision": 1.0
+        },
+        "grammar.participle": {
+          "tp": 1,
+          "precision": 1.0
+        },
+        "grammar": {
+          "tp": 8,
+          "precision": 1.0
+        },
+        "grammar.article": {
+          "tp": 2,
+          "precision": 1.0
+        },
+        "grammar.agreement": {
+          "tp": 2,
+          "precision": 1.0
+        },
+        "grammar.could_have": {
+          "tp": 1,
+          "precision": 1.0
+        },
+        "punctuation.its_contraction": {
+          "tp": 1,
+          "precision": 1.0
+        },
+        "grammar.supposed": {
+          "tp": 1,
+          "precision": 1.0
+        },
+        "dialogue.beat_punctuation": {
+          "tp": 1,
+          "precision": 1.0
+        },
+        "grammar.modal_base": {
+          "tp": 1,
+          "precision": 1.0
+        }
+      },
+      "matched_corrections": {
+        "with_edit": 132
       },
       "added": [
         [

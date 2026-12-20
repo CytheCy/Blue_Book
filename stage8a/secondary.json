@@ -1,0 +1,239 @@
+{
+  "pairs": 12,
+  "added_true": 0,
+  "added_false": 0,
+  "primary_median_ms": 4.1505005001454265,
+  "extra_median_ms": 4.106008499547897,
+  "rows": [
+    {
+      "text": "The robot stops in front of Jeffrey, it's mechanical fingers opens and closes repeatedly.",
+      "labels": [
+        [
+          "commas.splice",
+          35,
+          36
+        ],
+        [
+          "grammar.agreement",
+          61,
+          66
+        ],
+        [
+          "grammar.agreement",
+          71,
+          77
+        ]
+      ],
+      "primary": [
+        [
+          "commas.splice",
+          35,
+          36
+        ],
+        [
+          "grammar.agreement",
+          61,
+          66
+        ],
+        [
+          "grammar.agreement",
+          71,
+          77
+        ]
+      ],
+      "extra": [],
+      "gain": 0,
+      "added_fp": 0,
+      "first_ms": 16.648937000354636,
+      "extra_ms": 4.848175000006449
+    },
+    {
+      "text": "It lowered it's head, the lights flickers once.",
+      "labels": [
+        [
+          "commas.splice",
+          20,
+          21
+        ],
+        [
+          "grammar.agreement",
+          33,
+          41
+        ]
+      ],
+      "primary": [
+        [
+          "commas.splice",
+          20,
+          21
+        ],
+        [
+          "grammar.agreement",
+          33,
+          41
+        ]
+      ],
+      "extra": [],
+      "gain": 0,
+      "added_fp": 0,
+      "first_ms": 3.9951059989107307,
+      "extra_ms": 4.650778000723221
+    },
+    {
+      "text": "He stands with it’s arms around him, the guards is silent.",
+      "labels": [
+        [
+          "commas.splice",
+          35,
+          36
+        ],
+        [
+          "grammar.agreement",
+          48,
+          50
+        ]
+      ],
+      "primary": [
+        [
+          "commas.splice",
+          35,
+          36
+        ],
+        [
+          "grammar.agreement",
+          48,
+          50
+        ]
+      ],
+      "extra": [],
+      "gain": 0,
+      "added_fp": 0,
+      "first_ms": 4.985829998986446,
+      "extra_ms": 4.184456000075443
+    },
+    {
+      "text": "We stare at the bird, it's wings opens and closes.",
+      "labels": [
+        [
+          "commas.splice",
+          20,
+          21
+        ],
+        [
+          "grammar.agreement",
+          33,
+          38
+        ],
+        [
+          "grammar.agreement",
+          43,
+          49
+        ]
+      ],
+      "primary": [
+        [
+          "commas.splice",
+          20,
+          21
+        ]
+      ],
+      "extra": [],
+      "gain": 0,
+      "added_fp": 0,
+      "first_ms": 4.019690000859555,
+      "extra_ms": 3.8765789995522937
+    },
+    {
+      "text": "It spread it's wings and soared.",
+      "labels": [],
+      "primary": [],
+      "extra": [],
+      "gain": 0,
+      "added_fp": 0,
+      "first_ms": 3.521675000229152,
+      "extra_ms": 3.947129000152927
+    },
+    {
+      "text": "The pilot runs along it's edge and jumps.",
+      "labels": [],
+      "primary": [],
+      "extra": [],
+      "gain": 0,
+      "added_fp": 0,
+      "first_ms": 3.7918029993306845,
+      "extra_ms": 3.866996999931871
+    },
+    {
+      "text": "She crawled beneath it’s wheels before we could stop her.",
+      "labels": [],
+      "primary": [],
+      "extra": [],
+      "gain": 0,
+      "added_fp": 0,
+      "first_ms": 4.772591000801185,
+      "extra_ms": 5.134148999786703
+    },
+    {
+      "text": "The machine shudders, it's doors open and close.",
+      "labels": [
+        [
+          "commas.splice",
+          20,
+          21
+        ]
+      ],
+      "primary": [],
+      "extra": [],
+      "gain": 0,
+      "added_fp": 0,
+      "first_ms": 4.181836999123334,
+      "extra_ms": 3.9006580009299796
+    },
+    {
+      "text": "The robot lifted it's arms, and the crowd applauded.",
+      "labels": [],
+      "primary": [],
+      "extra": [],
+      "gain": 0,
+      "added_fp": 0,
+      "first_ms": 4.09991700144019,
+      "extra_ms": 4.3403709987615
+    },
+    {
+      "text": "We caught a glimpse of snow on it's surface.",
+      "labels": [],
+      "primary": [],
+      "extra": [],
+      "gain": 0,
+      "added_fp": 0,
+      "first_ms": 4.449949999980163,
+      "extra_ms": 3.904606001015054
+    },
+    {
+      "text": "The moth folds it's wings, the lights flicker and go out.",
+      "labels": [
+        [
+          "commas.splice",
+          25,
+          26
+        ]
+      ],
+      "primary": [],
+      "extra": [],
+      "gain": 0,
+      "added_fp": 0,
+      "first_ms": 4.664748999857693,
+      "extra_ms": 6.906952999997884
+    },
+    {
+      "text": "A spark shoots from it's left engine.",
+      "labels": [],
+      "primary": [],
+      "extra": [],
+      "gain": 0,
+      "added_fp": 0,
+      "first_ms": 4.119164001167519,
+      "extra_ms": 4.027560999020352
+    }
+  ]
+}

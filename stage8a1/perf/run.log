@@ -1,0 +1,14 @@
+stage8a1/perf/all-repeated.json
+stage8a1/perf/all-unique.json
+stage8a1/perf/general-repeated.json
+stage8a1/perf/general-unique.json
+qt.qpa.wayland: Failed to create grabbing popup. Ensure popup  QWidgetWindow(0x5655118bf820, name="QMenuClassWindow") has a transientParent set and that parent window has received input.
+stage8a1/perf/strict-repeated.json
+qt.qpa.wayland: Failed to create grabbing popup. Ensure popup  QWidgetWindow(0x55d4f6ac8210, name="QMenuClassWindow") has a transientParent set and that parent window has received input.
+stage8a1/perf/strict-unique.json
+qt.qpa.wayland: Failed to create grabbing popup. Ensure popup  QWidgetWindow(0x561099b9f090, name="QMenuClassWindow") has a transientParent set and that parent window has received input.
+stage8a1/perf/author-repeated.json
+qt.qpa.wayland: Failed to create grabbing popup. Ensure popup  QWidgetWindow(0x561b8cceb240, name="QMenuClassWindow") has a transientParent set and that parent window has received input.
+stage8a1/perf/author-unique.json
+/home/cport/.local/share/uv/python/cpython-3.11.18-linux-x86_64-gnu/lib/python3.11/multiprocessing/resource_tracker.py:254: UserWarning: resource_tracker: There appear to be 5 leaked semaphore objects to clean up at shutdown
+  warnings.warn('resource_tracker: There appear to be %d '

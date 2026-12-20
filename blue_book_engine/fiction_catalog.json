@@ -6,8 +6,8 @@
       "category": "dialogue",
       "subcategory": "Dialogue tags",
       "group": "Dialogue tags",
-      "name": "Comma before a following speech tag",
-      "explanation": "A following speech attribution connects to the quotation with a comma rather than a period.",
+      "name": "Punctuation before a speech tag",
+      "explanation": "The following speech tag belongs to the same sentence as the quotation.",
       "conditions": [
         "Restricted local syntactic or explicit configured pattern; see fiction.py."
       ],

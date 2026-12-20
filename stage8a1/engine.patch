@@ -1,0 +1,504 @@
+--- blue_book_engine/__init__.py
++++ blue_book_engine/__init__.py
+@@ -151,8 +151,7 @@
+         from .dictionary import Hunspell
+         dictionary = Hunspell()
+         try:
+-            from .editorial import vocabulary
+-            result.extend(SpellingAnalyzer(dictionary).check(text, config, personal=vocabulary(config.custom_rules)))
++            result.extend(SpellingAnalyzer(dictionary).check(text, config))
+         finally:
+             dictionary.close()
+     from .parser import SpacyParser
+--- blue_book_engine/commas.py
++++ blue_book_engine/commas.py
+@@ -7,7 +7,7 @@
+ from .parser import SpacyParser
+ from .regions import attributed_question
+ 
+-SPEECH = r"(?:said|says|asked|asks|whispered|whispers|replied|replies|shouted|shouts|murmured|murmurs)"
++SPEECH = r"(?:said|says?|asked|asks|whispered|whispers|replied|replies|shouted|shouts|murmured|murmurs)"
+ ITEMS = frozenset("batteries tools wires cables lamps bolts screws nails nuts washers keys maps books pens pencils knives ropes coins apples oranges pears bottles cups plates forks spoons blankets towels boxes bags".split())
+ PERSON = r"(?:he|she|they|it|I|we|[A-Z][a-z]+)"
+ MONTH = r"(?:January|February|March|April|May|June|July|August|September|October|November|December)"
+@@ -103,13 +103,15 @@
+             for m in re.finditer(r'(?:^|[.!?]\s+|[“"])\s*(However|Nevertheless|Moreover|Meanwhile|For instance|On the other hand)\s+(?=(?:I|we|you|he|she|they|it|the|a)\b)',text,re.I):
+                 emit("transition",m.end(1),m.end(1),",",f"‘{m[1]}’ introduces the next statement.")
+         if "tag_before" in enabled:
+-            for m in re.finditer(r'([“"])([^“”"\n]+)([”"])\s+('+PERSON+r')\s+('+SPEECH+r')\b',text):
++            for m in re.finditer(r'([“"])([^“”"\n]+)([”"])\s+('+PERSON+r'|the [a-z]+)\s+('+SPEECH+r')\b',text):
+                 if (m[1],m[3]) not in [('“','”'),('"','"')]: continue
+                 body=m[2]
+                 if re.match(r'\s+(?:a|an|the|for|nothing|everything|that)\b',text[m.end():],re.I): continue
+                 if any(c in body for c in '“”"') or body[-1:] in ",?!:;—–…": continue
+                 if body.endswith("..."): continue
+                 at=m.end(2)
++                if m[4].startswith('the ') and (m[5] not in ('asked', 'asks') or not attributed_question(body, m[5])):
++                    continue
+                 if attributed_question(body, m[5]):
+                     emit("tag_before",at-1 if body.endswith(".") else at,at,"?",
+                          f"The inverted question before ‘{m[4]} {m[5]}’ takes a question mark.")
+@@ -162,11 +164,22 @@
+                 if cancelled(): break
+                 sent=ts[lo:hi]
+                 if any(t.text in ('—','…','...') for t in sent): continue
++                if "intro_clause" in needed and hi-lo>=6 and not any(x.text in (",",";",":") for x in sent):
++                    lead = tuple(x.text.lower() for x in sent[:3])
++                    if lead in (("by","the","time"), ("as","soon","as")):
++                        for j in range(lo+3, hi):
++                            if ts[j].dep!="ROOT" or not finite(j) or len(subject(j))!=1:
++                                continue
++                            boundary=min(subtree(subject(j)[0]))
++                            if boundary<j and any(ts[k].dep in ("relcl","advcl") and subject(k)
++                                                  and finite(k) for k in range(lo+3,boundary)):
++                                at=ts[boundary-1].end
++                                emit("intro_clause",at,at,",",f"The time clause beginning “{' '.join(lead)}” ends after “{ts[boundary-1].text}”, before the subject of “{ts[j].text}”.")
+                 # Local clause evidence survives a bad attachment elsewhere in the paragraph.
+                 def explicit_subject(j):
+                     subjects=subject(j)
+                     if subjects:
+-                        return all(ts[k].tag not in ('WP','WDT','WP$') for k in subjects)
++                        return all(ts[k].tag not in ('WP','WDT','WP$', 'VB', 'VBD', 'VBZ', 'VBP') for k in subjects)
+                     # Some name + verb pairs are attached as nominal compounds.
+                     return (j>lo and ts[j].tag=='VBZ' and ts[j-1].tag=='NNP'
+                             and ts[j-1].head==j and ts[j-1].dep=='compound')
+@@ -175,7 +188,7 @@
+                         t.pos=='SCONJ' or t.text in (';',':','“','”','"') or t.dep in ('relcl','mark') for t in sent):
+                     comma=next(j for j in range(lo,hi) if ts[j].text==',')
+                     def statement(start,stop):
+-                        return any(ts[j].dep in ('ROOT','ccomp','conj') and finite(j)
++                        return any((ts[j].dep in ('ROOT','ccomp','conj') or (ts[j].dep=='parataxis' and ts[j].tag in ('VBZ','VBP') and ts[j].text.lower() not in ('says','say','think','thinks','suppose','believe','know'))) and finite(j)
+                                    and explicit_subject(j) and all(start<=k<j for k in subject(j))
+                                    for j in range(start,stop))
+                     inverted=(ts[lo].text.lower() in ("behind","beside","along","beneath","under","near","beyond","against")
+@@ -210,6 +223,13 @@
+                             and not any(x.text in (",",";","“","”",'"') for x in ts[t.head:i-2]+ts[i+1:hi])):
+                         emit("predicate",ts[i-2].start,ts[i-2].end,"",
+                              f"“{ts[t.head].text}” and “{t.text}” share a subject. Omit the comma unless it marks a pause.")
++                    if ("appositive" in needed and i==lo+2 and t.text=="," and ts[lo].tag in ("DT","PRP$")
++                            and ts[i-1].tag=="NN" and i+4<hi and ts[i+1].text.lower() in ("a","an")
++                            and ts[i+2].tag in ("JJ","VBN") and ts[i+3].tag=="NN"
++                            and ts[i+4].tag in ("VBZ","VBD") and ts[i+4].dep=="ROOT"
++                            and ts[i-1].head==i+4 and ts[i+3].head==i+4):
++                        at=ts[i+3].end
++                        emit("appositive",at,at,",",f"“{text[ts[i+1].start:at]}” renames “{ts[i-1].text}”. Close the aside before “{ts[i+4].text}”.")
+                     if ("appositive" in needed and i==lo+2 and t.text=="," and ts[lo].tag=="DT"
+                             and ts[i-1].tag=="NN" and i+5<hi and ts[i+1].tag=="NNP"
+                             and ts[i+2].tag=="POS" and ts[i+3].text.lower() in ("only","sole","last","first")
+@@ -259,7 +279,7 @@
+                                     f"“{ts[t.head].text}” and “{t.text}” have separate subjects. Insert a comma before “{ts[j].text}”.")
+                     if "intro_clause" in needed and t.dep=="advcl" and t.head>i and subject(i):
+                         nodes=subtree(i)
+-                        if min(nodes)==lo and ts[lo].text.lower() in ("when","while","if","although","because","unless","after","before","since","whenever","once"):
++                        if min(nodes)==lo and not (ts[lo].text.lower()=="as" and ts[lo+1].text.lower() in ("if","though")) and ts[lo].text.lower() in ("as","when","while","if","although","because","unless","after","before","since","whenever","once"):
+                             end=max(nodes)
+                             if ts[end].text==",": continue
+                             main=subject(t.head)
+@@ -281,6 +301,9 @@
+                                 continue
+                             # A following contracted relative can still belong to
+                             # the opener (“if it’s work you’re looking for”).
++                            if (not main and end+1==t.head and ts[t.head].tag=="VB" and ts[t.head].dep=="ROOT"
++                                    and ts[lo].text.lower() in ("if","when","unless") and ts[end].tag=="VBG"):
++                                emit("intro_clause",ts[end].end,ts[end].end,",",f"The condition ending in “{ts[end].text}” precedes the command “{ts[t.head].text}”.")
+                             if main and end < min(main) and finite(t.head) and ts[t.head].text.lower() not in ("'re","’re","'m","’m"):
+                                 at=ts[end].end
+                                 emit("intro_clause",at,at,",",f"The opening ‘{ts[lo].text}’ clause ends before the main subject.")
+@@ -298,7 +321,8 @@
+                             simple = all(j < i and ts[j].dep in (
+                                 "nsubj", "nsubjpass", "det", "amod", "compound",
+                                 "poss", "case", "nummod", "quantmod") for j in modifiers)
+-                            if connected and finite(predicate) and simple:
++                            if connected and finite(predicate) and simple and not (
++                                    right.tag in ('VBN','VBG') and any(x.text==',' for x in ts[i+1:predicate])):
+                                 emit("subject", t.start, t.end, "",
+                                      f"‘{left.text}’ is the parsed subject of ‘{ts[predicate].text}’; no intervening supplement explains this comma.")
+                         if "verb_object" in needed and left.pos in ("VERB", "AUX"):
+@@ -307,7 +331,8 @@
+                                       "wrote","writes","answered","answers","reported","reports"}
+                             objects = [j for j in children[i-1] if j > i and
+                                        ts[j].dep in ("dobj","attr") and ts[j].pos in ("NOUN","PROPN","PRON")]
+-                            if left.text.lower() not in speech and any(min(k for k in subtree(j) if ts[k].pos != "PUNCT") == i+1 for j in objects):
++                            aside = i >= lo+3 and ts[i-3].text == "," and ts[i-2].tag == "PRP" and left.text.lower() in ("remember","think","believe","suppose")
++                            if not aside and left.text.lower() not in speech and any(min(k for k in subtree(j) if ts[k].pos != "PUNCT") == i+1 for j in objects):
+                                 emit("verb_object", t.start, t.end, "",
+                                      f"The noun phrase after this comma is the parsed object or complement of ‘{left.text}’.")
+                         if "preposition_object" in needed and left.pos == "ADP" and left.dep in ("prep","agent"):
+--- blue_book_engine/grammar.py
++++ blue_book_engine/grammar.py
+@@ -6,12 +6,17 @@
+ from .rules import Severity
+ from .parser import SpacyParser
+ from .commas import quoted_ranges
+-from .grammatical import GrammarView, NUMBER, NOUNS, MORPH
++from .grammatical import GrammarView, NUMBER, NOUNS, MORPH, PRESENT, VARIABLE_NUMBER
+ 
+ RULE_MAP={r.identifier:r for r in GRAMMAR_RULES}
+ LEXICAL={'passed','supposed','affect','whose','lose','were','their','your','then_than','to_too','reflexive_case','existential','progressive','comparison','article','demonstrative','could_have','should_have','would_have','parallel','double_negative','redundant_at'}
+ SOUNDS={**dict.fromkeys(('umbrella','apple','orange','engine','empty','old','hour','honest','honor','MRI','FBI'),True),**dict.fromkeys(('university','uniform','unicorn','unit','European','one','robot','machine','container','USB','NASA'),False)}
+ 
++SOUNDS.update(dict.fromkeys("enormous ancient unusual ordinary open honest angry expensive icy abandoned urgent".split(), True))
++SOUNDS.update(dict.fromkeys("wooden table chair small metal bright heavy broken large narrow dark red quiet".split(), False))
++PARTICIPLES = frozenset(row[3] for row in MORPH.values()) | frozenset(
++    "brought tested left known found told called asked helped tried done heard stayed sold danced liked bought seen given come made read kept met paid sent lost gone fallen".split())
++
+ class GrammarAnalyzer:
+     def __init__(self, parser=None):
+         self.parser=parser if parser is not None else SpacyParser()
+@@ -51,7 +56,7 @@
+         matches('progressive',r'\b(?:he|she|it)\s+(?:is|was)\s+(walk|go|move)\s+(?:toward|towards|into)\b',lambda m:emit('progressive',*m.span(1),MORPH[m[1].lower()][4],f'“{m[1]}” follows be in an ongoing motion construction.'))
+         matches('comparison',r'\b(more\s+(?:faster|slower|better|worse|larger|smaller)|most\s+(?:fastest|slowest|best|worst|largest|smallest))\b',lambda m:emit('comparison',*m.span(),m[0].split()[1],'The second word already expresses this degree of comparison.'))
+         if 'article' in enabled:
+-            for m in re.finditer(r'\b(a|an)\s+([A-Za-z]+)\b',text):
++            for m in re.finditer(r'\b([Aa]n?)\s+([A-Za-z]+)\b',text):
+                 word=m[2];sound=SOUNDS.get(word,SOUNDS.get(word.lower()))
+                 if sound is not None and (m[1].lower()=='an')!=sound:
+                     emit('article',*m.span(1),'an' if sound else 'a',f'The verified pronunciation of “{word}” starts with a '+('vowel' if sound else 'consonant')+' sound.')
+@@ -62,18 +67,19 @@
+                     emit('demonstrative',*m.span(1),{'this':'these','that':'those','these':'this','those':'that'}[d],f'“{m[2]}” is a known '+('plural' if n==2 else 'singular')+' count noun.')
+         for modal in ('could','should','would'):
+             key=modal+'_have'
+-            matches(key,r'\b'+modal+r'\s+(of)\s+(\w+)\b',lambda m,k=key:emit(k,*m.span(1),'have',f'The following “{m[2]}” is a verified participle.') if m[2].lower() in ('brought','tested','left','known','found','told','called','asked','helped','tried','done','heard','stayed') or m[2].lower() in MORPH and MORPH[m[2].lower()][3]==m[2].lower() else None)
++            matches(key,r'\b'+modal+r'\s+(of)\s+(\w+)\b',lambda m,k=key:emit(k,*m.span(1),'have',f'“{modal}” needs the auxiliary “have” before the participle “{m[2]}”.') if m[2].lower() in PARTICIPLES or re.fullmatch(r'[a-z]{3,}ed',m[2],re.I) else None)
+         matches('parallel',r'\b\w+ing,\s+\w+ing,?\s+and\s+(to\s+\w+)\b',lambda m:emit('parallel',*m.span(1),None,'Two -ing elements precede this infinitive. Review whether they share a grammatical role; different roles can be valid.',True))
+         matches('double_negative',r'\b(?:do|does|did)n[’\x27]t\s+have\s+(no)\s+(?:'+ '|'.join(NOUNS.values())+r')\b',lambda m:emit('double_negative',*m.span(1),'any','Negative concord may be intentional dialect. Consider any only if standard edited narration is intended.',True))
+         matches('redundant_at',r'\bwhere\s+(?:is|are)\s+(?:he|she|it|they|we|you)\s+(at)\?',lambda m:emit('redundant_at',m.start(1)-1,m.end(1),'','Where already asks for the location; retain at if it belongs to the character voice.',True))
+         matches('their',r'(?:^|[.!?]\s+|[“"])(Their|There)\s+(?:going|coming)\s+to\s+(?:the|a)\s+\w+\.(?=$|\s|[”"])',lambda m:emit('their',*m.span(1),"they're",'This bounded statement needs a subject plus are before its progressive verb.'))
+         matches('your',r'(?:^|[.!?]\s+|[“"])(Your)\s+(?:holding|carrying)\s+(?:the|a)\s+(?:wrong\s+)?(?:container|box|key|lantern)\.(?=$|\s|[”"])',lambda m:emit('your',*m.span(1),"you're",'This bounded statement needs you are before the ongoing action.'))
+-        matches('then_than',r'\b(?:larger|smaller|faster|slower|better|worse|taller|cleaner|shorter|older|younger|colder|warmer|higher|lower)\s+(then)\s+(?:the|another|any|his|hers|ours|theirs|mine|yours)\b',lambda m:emit('then_than',*m.span(1),'than','The comparative adjective introduces a comparison with the next noun phrase.'))
++        matches('then_than',r'\b(?:larger|smaller|faster|slower|better|worse|taller|cleaner|shorter|older|younger|colder|warmer|higher|lower|brighter|longer|darker|lighter|less|more (?:expensive|difficult|dangerous|important))\s+(then)\s+(?:the|another|any|his|hers|ours|theirs|mine|yours|an?|I|we|it|they|you|she|he|water|air|oxygen|gold)\b',lambda m:emit('then_than',*m.span(1),'than',f'“{m[0]}” compares two terms. Use “than” for comparison and “then” for time.'))
+         matches('to_too',r'\b(?:is|are|was|were)\s+(to)\s+(?:heavy|large|small|late)\s+to\s+\w+\b',lambda m:emit('to_too',*m.span(1),'too','This adjective expresses excess before a to-infinitive.'))
+         matches('reflexive_case',r'\bPlease\s+(?:give|send|bring)\s+(?:the|a)\s+\w+\s+to\s+(myself)\b',lambda m:emit('reflexive_case',*m.span(1),'me','The imperative addresses you, so myself has no matching first-person subject here.'))
+         # Require a syntactic frame, never replace a homophone in isolation.
+         frames = (
+-            ('passed', r'\b(?:walks?|walked|runs?|ran|drives?|drove|marches|marched)\s+(passed)\s+(?:the|an?|my|our|his|her|their)\b', 'past'),
++            ('to_too', r'\b(?:spent|spend|paid|pay|ate|eat|drank|drink|cost|costs)\s+(two|to)\s+(?:much|little)\b','too'),
++            ('passed', r'\b(?:walks?|walked|runs?|ran|drives?|drove|marches|marched|rises|rose|floats?|floated|flies|flew)\s+(passed)\s+(?:the|an?|my|our|his|her|their)\b', 'past'),
+             ('supposed', r'\b(?:am|is|are|was|were|be|been)\s+(?:not\s+)?(suppose)\s+to\s+[a-z]+\b', 'supposed'),
+             ('lose', r'\b(?:will|might|could|may|would|to)\s+(loose)\s+(?:sight of|track of|control of|consciousness|patience)\b', 'lose'),
+             ('whose', r'(?:^|[“"\n]|[.!?]\s+)(Whose)\s+(?:holding|taking|driving|wearing|carrying)\s+(?:the|an?|my|your)\s+\w+\?', "who's"),
+@@ -84,15 +90,17 @@
+         )
+         for key,pattern,fix in frames:
+             matches(key,pattern,lambda m:emit(key,*m.span(1),fix,f'In “{m[0].strip()}” use “{fix}” here.'))
+-        matches('affect',r'\b(?:will|might|could|may|would|can)\s+(effect)\s+(?:the|our|your)\s+(?:pumps?|motors?|engines?|sensors?|lights?|equipment|health|hearing|vision)\b',
++        matches('affect',r'\b(?:will|might|could|may|would|can)\s+(effect)\s+(?:the|our|your)\s+(?:pumps?|motors?|engines?|sensors?|lights?|equipment|health|hearing|vision|pay|salary|income)\b',
+                 lambda m:emit('affect',*m.span(1),None,f'If “{m[0]}” describes an influence on something already present, use affect.'))
+-        matches('agreement',r'(?:^|[.!?]\s+|\n)(?:beside|along|behind|beneath|near|beyond|against|under)\s+(?:the|a)\s+(?:\w+\s+){1,3}?(stands|lies|sits|hangs)\s+((?:two|three|four|five|six|seven|eight|nine|ten|several|many|[2-9])\s+(?:\w+\s+){0,2}?\w+s)(?=[.,;!]|$)',
++        matches('agreement',r'(?:^|[.!?]\s+|\n)(?:beside|along|over|behind|beneath|near|beyond|against|under)\s+(?:the|a)\s+(?:\w+\s+){1,3}?(stands|lies|sits|hangs)\s+((?:two|three|four|five|six|seven|eight|nine|ten|several|many|[2-9])\s+(?:\w+\s+){0,2}?\w+s)(?=[.,;!]|$)',
+                 lambda m:emit('agreement',*m.span(1),m[1][:-1],f'The plural subject “{m[2]}” follows the verb after a location. Use “{m[1][:-1]}”.'))
++        matches('agreement',r'(?:^|[.!?]\s+|\n)(?:inside|outside|above|below|behind|beside|beneath|under|near|over|beyond)(?:\s+(?:the|a)(?:\s+\w+){1,3}?)?\s+(is|was)\s+((?:two|three|four|five|six|seven|eight|nine|ten|several|many|[2-9])\s+(?:\w+\s+){0,2}?\w+s)(?=[.!;]|$)',
++               lambda m:emit('agreement',*m.span(1),'are' if m[1].lower()=='is' else 'were',f'The counted plural “{m[2]}” follows “{m[1]}” after a location. Use the plural verb.') if m[2].split()[-1].lower() not in VARIABLE_NUMBER else None)
+         needed=enabled-LEXICAL
+         triggers = {
+             'fused': r'\b(?:opens|closed|stops|stopped|opens|opened)\s+(?:he|she|it|they|we|I)\b',
+-            'agreement': r'\b(?:'+ '|'.join(NUMBER)+r'|one|[A-Z][a-z]+ and [A-Z][a-z]+)\b.*?\b(?:is|are|am|was|were|has|have|do|does|'+ '|'.join(MORPH)+r')\b',
+-            'participle': r'\b(?:has|have|had)\s+(?:not\s+)?\w+\b',
++            'agreement': r'\b(?:is|are|am|was|were|has|have|do|does|'+ '|'.join(PRESENT)+r')\b',
++            'participle': r"(?:\b(?:has|have|had)|['’]ve)\s+(?:not\s+)?\w+\b",
+             'modal_base': r'\b(?:can|could|may|might|must|shall|should|will|would)\s+\w+',
+             'do_base': r"\b(?:do|does|did)(?:n['’]t)?\s+(?:not\s+)?\w+",
+             'subject_case': r'\b(?:me|him|us|them)\b',
+@@ -114,43 +122,70 @@
+             w=t.text.lower()
+             token_end=t.end
+             if w=='i.' and t.dep=='conj': w='i';token_end-=1
++            if ('agreement' in needed and w in ('are','were') and t.dep=='ROOT'
++                    and not any(ts[j].text=='?' for j in v.children[i])
++                    and not v.subject(i) and i+2<len(ts) and ts[i+1].text.lower() in ('a','an')):
++                noun=ts[i+2]
++                if (noun.head==i and noun.tag=='NN' and noun.dep=='attr'
++                        and noun.text.lower() not in VARIABLE_NUMBER | {'number','variety','range','handful'}
++                        and not any(ts[j].dep in ('conj','cc') for j in v.children[i+2])
++                        and any(ts[j].dep=='prep' and j<i and ts[j].text.lower() in
++                                ('inside','outside','below','over','under','behind','near','beneath')
++                                for j in v.children[i])):
++                    replacement='is' if w=='are' else 'was'
++                    emit('agreement',t.start,t.end,replacement,
++                         f'The singular subject “{text[ts[i+1].start:noun.end]}” follows “{t.text}” after a location. Use “{replacement}”.')
+             if 'agreement' in needed and t.dep in ('nsubj','nsubjpass'):
+-                n=v.number(i);h=ts[t.head]
++                n=v.nominal_number(i);h=ts[t.head]
+                 head=t
+                 if (w in ('who','that','which') and h.dep=='relcl' and h.head==i-1
+                         and ts[h.head].tag in ('NN','NNS') and ts[h.head].dep!='conj'):
+                     head=ts[h.head]
+-                    n=v.number(h.head)
++                    n=v.nominal_number(h.head)
+                 if w=='one' and re.match(r'\s+of\s+(?:the|our|my|those)\b',text[t.end:],re.I) and not any(ts[j].dep=='conj' for j in v.children[i]):
+                     n=1
+-                aux=[ts[j] for j in v.children[t.head] if ts[j].dep in ('aux','auxpass') and ts[j].tag in ('VBP','VBZ','VBD')]
+-                verb=aux[0] if len(aux)==1 else h
++                verb=v.finite_verb(t.head)
++                if verb is None:
++                    # Other checks (e.g. pronoun case) still need this token.
++                    n=None
++                    verb=h
++                aux=verb is not h
+                 vw=verb.text.lower();replacement=None
+                 region=text[t.start:verb.end].lower()
+-                # Agreement belongs to the finite auxiliary. Never inflect
+-                # the bare infinitive in “she might have” or “for him to do”.
+-                if any(ts[j].tag in ('TO','MD') and ts[j].dep=='aux'
+-                       for j in v.children[t.head]):
++                prefix=re.split(r'[.!?;\n]',text[max(0,t.start-100):t.start].lower())[-1]
++                # A detached parenthetical can share a spurious subject with
++                # the main verb. Require a local pronoun after its own comma.
++                local_aside = i>0 and ts[i-1].text==',' and t.tag=='PRP' and t.end+1==verb.start
++                if ((len(v.subject(t.head)) != 1 and not local_aside) or vw == 'be'
++                        or h.dep in ('aux','auxpass')
++                        or (h.dep in ('xcomp','ccomp') and verb.tag in ('VB','VBP')
++                            and ts[h.head].text.lower() in ('see','saw','watch','watched','hear','heard','let','make','made','help','helped'))):
++                    n=None
++                if vw=='do' and re.search(r'\b(if|when|unless|whenever)\b[^,]*$',prefix):
++                    n=None
++                if vw=='were' and n==1 and w not in ('either','neither') and not re.search(r'\b(if|unless|wish|wishes|wished|as|though|suppose|whether|would|rather|only|lest|provided)\b',prefix):
++                    replacement='was'
++                if verb.tag=='VB' and (verb.dep!='ROOT' or re.search(r'\b(that|if|unless|lest|demand|insist|require|suggest)\b',prefix)):
+                     n=None
+                 if n and not any(x in region.split() for x in ('if','wish','would','as','than')) and t.start<verb.start:
+                     if vw in ('is','are','am'): replacement=('am' if w=='i' and not any(ts[j].dep=='conj' for j in v.children[i]) else 'are' if n==2 else 'is')
+                     elif vw=='was' and n==2: replacement='were'
+                     elif vw in ('has','have'): replacement='have' if n==2 or w=='i' else 'has'
+                     elif vw in ('does','do'): replacement='do' if n==2 or w=='i' else 'does'
+-                    elif vw in MORPH and verb.tag in ('VBP','VBZ') and not aux:
+-                        replacement=MORPH[vw][0 if n==2 or w=='i' else 1]
++                    elif vw in PRESENT and verb.tag in ('VBP','VBZ','VB') and not aux:
++                        replacement=PRESENT[vw][0 if n==2 or w=='i' else 1]
+                     if replacement and replacement!=vw:
+                         # Do not pile a verb correction onto an already conflicting determiner.
+                         dets=[ts[j].text.lower() for j in v.children[i] if ts[j].dep=='det']
+                         if not any(d in ('this','that') and n==2 or d in ('these','those') and n==1 for d in dets):
+                             number='plural' if n==2 else 'singular'
+                             gap=text[t.end:verb.start].strip()
+-                            note=f' “{gap}” describes it.' if gap.lower().startswith(('of ','near ','in ')) else ''
++                            note=f' “{gap}” does not control the verb.' if w not in ('some','number') and gap.lower().startswith(('of ','near ','in ','with ','that ','who ','on ','behind ')) else ''
+                             dialect=re.search(r"\b\w+in[’']\s+[^.!?\n]{0,72}$",text[max(0,t.start-90):t.start])
+                             if dialect:
+                                 emit('agreement',verb.start,verb.end,None,f'Standard agreement with “{head.text}” gives “{replacement}”. Keep the original if the surrounding voice is intentional.',True)
+                             else:
+-                                emit('agreement',verb.start,verb.end,replacement,f'The {number} subject is “{head.text}”.{note} Use “{replacement}”.')
++                                emit('agreement',verb.start,verb.end,replacement,f'The subject headed by “{head.text}” takes a {number} verb.{note} Replace “{verb.text}” with “{replacement}”.')
+                     if n==2 and not aux and verb.tag in ('VBZ','VBP') and vw in MORPH:
+                         for j in v.children[t.head]:
+                             other=ts[j]
+@@ -159,10 +194,12 @@
+                                 emit('agreement',other.start,other.end,forms[0],f'“{other.text}” shares the plural subject “{head.text}” with “{verb.text}”. Use “{forms[0]}”.')
+             if t.dep=='aux' and 0<=t.head<len(ts):
+                 h=ts[t.head];hw=h.text.lower();forms=MORPH.get(hw)
++                if hw in ('come','comes','came'): forms=('come','comes','came','come')
++                if hw in ('make','makes','made'): forms=('make','makes','made','made')
+                 if not forms: continue
+                 gap=text[t.end:h.start].strip().lower() if t.end<=h.start else 'inverted'
+                 if gap not in ('','not',"n't",'n’t'): continue
+-                if w in ('has','have','had') and hw!=forms[3] and h.pos=='VERB':
++                if w in ('has','have','had',"'ve",'’ve') and hw!=forms[3] and h.pos=='VERB' and h.tag!='VBG':
+                     emit('participle',h.start,h.end,forms[3],f'“{t.text}” is the perfect auxiliary of “{h.text}”; this verb needs its participle “{forms[3]}”.')
+                 if w in ('can','could','may','might','must','shall','should','will','would') and hw!=forms[0]:
+                     emit('modal_base',h.start,h.end,forms[0],f'“{t.text}” supplies modality; “{h.text}” must use the base form.')
+--- blue_book_engine/grammatical.py
++++ blue_book_engine/grammatical.py
+@@ -42,3 +42,80 @@
+                 return NUMBER.get(self.tokens[last].text.lower())
+             return None
+         return NUMBER.get(word)
++
++    def nominal_number(self, index):
++        """Trust common-noun tags only with local evidence and a clear head."""
++        t = self.tokens[index]
++        word = t.text.casefold()
++        known = self.number(index)
++        # Explicit "both" distinguishes two people from a single coordinated unit.
++        predicate = self.tokens[t.head]
++        if (predicate.text.lower() in ('was', 'is', 'has') and
++                any(self.tokens[j].text.lower() == 'both' for j in self.children[t.head]) and
++                any(self.tokens[j].text.lower() == 'and' for j in self.children[index]) and
++                any(self.tokens[j].dep == 'conj' for j in self.children[index])):
++            return 2
++        if known or any(self.tokens[j].dep == 'conj' for j in self.children[index]):
++            return known
++        modifiers = [self.tokens[j] for j in self.children[index]]
++        determiners = {x.text.lower() for x in modifiers if x.dep in ('det', 'poss', 'nummod')}
++        if word == 'one' and (determiners or self.of_object(index) is not None):
++            return 1
++        if word == 'some':
++            obj = self.of_object(index)
++            if obj is not None and self.tokens[obj].tag == 'NNS':
++                return 2
++        if word == 'number' and self.of_object(index) is not None:
++            return 2 if 'a' in determiners else 1 if 'the' in determiners else None
++        if word in VARIABLE_NUMBER or t.pos != 'NOUN' or t.text[:1].isupper():
++            return None
++        if not determiners and word not in ('mice', 'men', 'women', 'teeth', 'feet'):
++            return None
++        if t.tag == 'NNS' and (word in COUNT_PLURALS or any(x.dep == 'nummod' for x in modifiers)):
++            return 2
++        if t.tag == 'NN' and not word.endswith('s'):
++            return 1
++        return None
++
++    def of_object(self, index):
++        for j in self.children[index]:
++            if self.tokens[j].text.lower() == 'of':
++                return next((k for k in self.children[j] if self.tokens[k].dep == 'pobj'), None)
++        return None
++
++    def finite_verb(self, index):
++        """Return the tense carrier, excluding modals and infinitive frames."""
++        auxiliaries = [self.tokens[j] for j in self.children[index]
++                       if self.tokens[j].dep in ('aux', 'auxpass')]
++        if any(t.tag in ('MD', 'TO') for t in auxiliaries):
++            return None
++        if auxiliaries:
++            if any(t.tag in ('VBP','VBZ') and t.text.lower() not in
++                   ("'ve","’ve","'s","’s","'m","’m","'re","’re","is","am","are","have","has","do","does")
++                   for t in auxiliaries):
++                return None
++            return next((t for t in auxiliaries if t.tag in ('VBD', 'VBZ', 'VBP')), None)
++        return self.tokens[index]
++
++
++COUNT_PLURALS = frozenset("""mice men women teeth boots shoes trees branches apples pears
++oranges eggs yolks birds cats dogs bells jars umbrellas citizens keepers houses cars tables chairs
++ships stars planets moons lamps flowers papers letters soldiers officers watches motors
++processors scanners cables towers buildings children workers passengers pilots""".split())
++
++# Collective agreement, units read as totals, and plural-looking singulars.
++VARIABLE_NUMBER = frozenset("""family crew public government police company team army
++committee board staff council crowd group band couple majority minority rest lot
++series species fish sheep deer means jury audience class faculty community party
++population press military administration management union data media headquarters
++dollars pounds euros cents hours minutes seconds days weeks months years miles
++kilometers feet inches percent half dozen hundred thousand million""".split())
++
++# Present-tense pairs only. Do not use them to infer irregular past forms.
++PRESENT = {f: row[:2] for f, row in MORPH.items()}
++for pair in """carry/carries process/processes require/requires give/gives play/plays
++ring/rings pay/pays hang/hangs raise/raises look/looks lie/lies need/needs
++fall/falls keep/keeps make/makes live/lives hold/holds remain/remains
++turn/turns wear/wears fit/fits want/wants come/comes sit/sits""".split():
++    forms = pair.split('/')
++    PRESENT.update(dict.fromkeys(forms, forms))
+--- blue_book_engine/punctuation.py
++++ blue_book_engine/punctuation.py
+@@ -102,10 +102,10 @@
+                 if not re.search(r'\b(?:is|was|has|will|would|could|might|seems|makes)\b',re.split(r'[.!?\n]',text[m.end():],1)[0]):
+                     emit('its_contraction',*m.span(1),'It’s' if '’' in text and "'" not in text else "It's",'The opening describes a state or ongoing action. Read it as “it is.”')
+         if 'its_possessive' in enabled:
+-            for m in re.finditer(r"\bit['’]s(?=\s+(?:(?:mechanical|metal|left|right|outer|inner|broken)\s+)?(?:own|battery|batteries|wings|tail|surface|engine|edge|fingers|arms|legs|head|eyes|doors|wheels)\b)",text):
+-                if (re.search(r'\b(?:lost|raised|spread|lowered|opened|closed|damaged|lifted|folds?|folded|along|across|beneath|under|against|around|near|on|from|with)\s+$',text[:m.start()],re.I)
+-                        or re.match(r'\s+(?:\w+\s+)?(?:fingers|wings|eyes|arms|legs|doors|wheels)\s+(?:opens?|closes?|moves?|folds?|turns?|are|were)\b',text[m.end():])):
+-                    emit('its_possessive',*m.span(),'its','The following noun identifies a part belonging to something. Remove the apostrophe.')
++            for m in re.finditer(r"\bit['’]s(\s+(?:(?:mechanical|metal|old|new|left|right|outer|inner|broken)\s+)?(?:own|battery|batteries|wings|tail|surface|engine|edge|fingers|arms|legs|head|eyes|creases|doors|wheels)\b)",text):
++                if (re.search(r'\b(?:lost|raises|raised|spread|lowers|lowered|paints|painted|opened|closed|damaged|lifted|folds?|folded|along|across|beneath|under|against|around|near|on|from|with)\s+$',text[:m.start()],re.I)
++                        or re.match(r'\s+(?:\w+\s+)?(?:fingers|wings|eyes|arms|legs|doors|wheels)\s+(?:opens?|closes?|moves?|folds?|turns?|are|were)\b',text[m.start(1):])):
++                    emit('its_possessive',m.start(),m.start(1),'its',f'“{m[1].strip()}” names a part belonging to something here. Use possessive “its”.')
+         if 'hyphen_age' in enabled:
+             for m in re.finditer(r'\b('+NUM+r')[ -]year[ -]old(?=\s+(?:child|boy|girl|robot|machine|ship)\b)',text,re.I):
+                 replacement=re.sub('[ -]','-',m[0])
+--- blue_book_engine/spelling.py
++++ blue_book_engine/spelling.py
+@@ -1,6 +1,7 @@
+ """Reusable rule execution over immutable snapshots; no GUI or system writes."""
+ from dataclasses import dataclass
+ import unicodedata
++from collections.abc import Mapping
+ from . import Finding, CheckConfig
+ from .rules import Category, Severity, SPELLING_RULE
+ from .tokenization import tokens, key
+@@ -14,6 +15,62 @@
+     numbers: bool = False
+     hyphenated: bool = True
+ 
++def preferred_words(config):
++    """Active replacement tokens retain their explicitly configured spelling."""
++    return {key(t.text): t.text for r in config.custom_rules
++            if r.enabled and r.rule_type == 'match' and r.replacement
++            and config.rule_overrides.get(r.identifier, True) for t in tokens(r.replacement)}
++
++
++def one_edit(a, b):
++    """A single insertion, deletion, substitution or adjacent transposition."""
++    if abs(len(a) - len(b)) > 1 or a == b:
++        return False
++    if len(a) < len(b):
++        a, b = b, a
++    i = next((j for j, c in enumerate(b) if c != a[j]), len(b))
++    if len(a) > len(b):
++        return a[i+1:] == b[i:]
++    return a[i+1:] == b[i+1:] or a[i:i+2] == b[i:i+2][::-1] and a[i+2:] == b[i+2:]
++
++
++def ranked_suggestions(dictionary, word, personal=()):
++    """Keep native order for ties. Never learn a term from the document."""
++    normalized = unicodedata.normalize('NFC', word.replace('’', "'"))
++    lower = normalized.casefold()
++    native = dictionary.suggest(normalized)
++    suffix = normalized[-2:] if lower.endswith("'s") else ""
++    stem = lower[:-2] if suffix else lower
++    preferred = []
++    if len(stem) >= 4:
++        for term in personal:
++            if one_edit(stem, term):
++                value = personal[term] if isinstance(personal, Mapping) else term
++                if word.isupper():
++                    value = value.upper()
++                elif word[0].isupper() and value.islower():
++                    value = value[:1].upper() + value[1:]
++                preferred.append(value + suffix)
++    # Hunspell sometimes omits a direct swap from the truncated candidate list.
++    swaps = []
++    if 4 <= len(lower) <= 32 and lower.isalpha() and normalized.islower():
++        for i in range(len(lower)-1):
++            candidate = lower[:i] + lower[i:i+2][::-1] + lower[i+2:]
++            if candidate != lower and dictionary.spell(candidate):
++                swaps.append(candidate)
++    def priority(candidate):
++        c = candidate.casefold()
++        if c.replace("'", "") == lower.replace("'", "") and c.endswith("n't"):
++            return 0
++        if c in swaps or c.replace(' ', '') == lower and lower == 'alot':
++            return 1
++        return 2
++    ranked = sorted(set(preferred)) + sorted((*native, *swaps), key=priority)
++    if '’' in word:
++        ranked = [x.replace("'", "’") for x in ranked]
++    return tuple(dict.fromkeys(x for x in ranked if x != word))[:8]
++
++
+ class SpellingAnalyzer:
+     definition = DEFINITION
+     def __init__(self, dictionary):
+@@ -23,6 +80,7 @@
+         config, options = config or CheckConfig(), options or SpellingOptions()
+         if not config.is_enabled(self.definition):
+             return []
++        preferred = preferred_words(config)
+         result = []
+         for token in tokens(text):
+             if cancelled():
+@@ -38,15 +96,21 @@
+                 continue
+             normalized = unicodedata.normalize('NFC', word.replace('’', "'"))
+             def correct(w):
+-                if key(w) in personal or self.dictionary.spell(w):
++                if key(w) in personal or key(w) in preferred or self.dictionary.spell(w):
+                     return True
+-                if w.lower().endswith("'s") and key(w[:-2]) in personal:
++                if w.lower().endswith("'s") and (key(w[:-2]) in personal or key(w[:-2]) in preferred):
+                     return True
+                 return False
+             if correct(normalized) or ('-' in normalized and all(correct(w) for w in normalized.split('-'))):
+                 continue
++            choices = ()
++            if suggestions:
++                terms = personal
++                if preferred:
++                    terms = {**(personal if isinstance(personal, Mapping) else {x: x for x in personal}), **preferred}
++                choices = ranked_suggestions(self.dictionary, word, terms)
+             result.append(Finding(self.definition.identifier, token.start, token.end,
+-                self.definition.description, self.dictionary.suggest(normalized) if suggestions else (),
++                self.definition.description, choices,
+                 severity=Severity.ERROR, category=Category.SPELLING, rule_name=self.definition.name,
+                 original_text=word, revision=revision))
+         return result

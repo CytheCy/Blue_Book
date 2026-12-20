@@ -1,0 +1,26 @@
+{
+  "methodology": "First 25,000+ words beginning at the novel opening, complete paragraphs, hard line wraps joined. Historical British fiction; presumed-correct negative labels assigned programmatically, not independently reviewed. False-alarm candidates require editorial adjudication. No positive labels; recall cannot be measured.",
+  "words": 25061,
+  "paragraphs": 616,
+  "presumed_false_alarm_candidates": 0,
+  "candidates_per_1000_words": 0.0,
+  "recall": null,
+  "precision": null,
+  "by_rule": {},
+  "statistics": {
+    "words": 25137,
+    "sentences_estimate": 1661,
+    "paragraphs": 616,
+    "average_sentence_words_estimate": 15.133654425045153,
+    "longest_sentence_words_estimate": 94,
+    "dialogue_percentage_estimate": 51.51370489716354,
+    "narration_percentage_estimate": 48.48629510283646,
+    "filter_findings": 0,
+    "passive_findings": 0,
+    "adverb_findings": 0,
+    "repetition_findings": 0,
+    "custom_violations": 0,
+    "by_category": {}
+  },
+  "candidates": []
+}

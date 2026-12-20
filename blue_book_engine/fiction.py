@@ -4,7 +4,7 @@ from collections import Counter, defaultdict
 from . import CheckConfig, Finding, Correction, TextEdit, Category
 from .rules import Severity
 from .catalog import FICTION_RULES, FICTION_METADATA
-from .regions import classify, TAG, SPEECH, SUBJECT
+from .regions import classify, TAG, SPEECH, SUBJECT, attributed_question
 from .delimiters import DelimiterState
 from .tokenization import tokens, key
 from .editorial import CustomMatcher
@@ -60,19 +60,25 @@ class FictionAnalyzer:
         for m in re.finditer(r'([.!?,])[”"]\s+('+SUBJECT+r')\s+('+SPEECH+'|'+ACTION+r')\b',text):
             if cancelled(): return []
             punct,subject,verb=m[1],m[2],m[3]
-            if regions.at(m.start()).kind not in ('dialogue','quoted','nested'): continue
+            region=regions.at(m.start())
+            if region.kind not in ('dialogue','quoted','nested'): continue
             speech=bool(re.fullmatch(SPEECH,verb))
             pronoun=subject.lower() in ('he','she','they','we','you','it')
             if speech:
                 remainder=text[m.end(3):]
                 # A literal call/answer or a new reported statement need not attribute this quotation.
                 if subject.lower()=='it' and re.match(r'\s+(?:on|in|that|to)\b',remainder,re.I): continue
-                if re.match(r'\s+(?:a|an|the|nothing|everything)\b',remainder,re.I): continue
+                if re.match(r'\s+(?:a|an|the|nothing|everything|that)\b',remainder,re.I): continue
                 if re.fullmatch(r'(?:calls?|called|answers?|answered|asks?|asked)',verb,re.I) and re.match(r'\s+(?:for|[A-Z][a-z]+\b)',remainder): continue
                 if punct=='.' and text[max(0,m.start()-2):m.start()] not in ('..','…'):
-                    edits=[TextEdit(*m.span(1),punct,',')]
+                    question=attributed_question(text[region.start:m.start()].lstrip('“"'),verb)
+                    mark='?' if question else ','
+                    edits=[TextEdit(*m.span(1),punct,mark)]
                     if pronoun and subject[0].isupper(): edits.append(TextEdit(*m.span(2),subject,subject.lower()))
-                    emit('dialogue.tag_punctuation',*m.span(1),'The following verb explicitly attributes speech.',edits=edits)
+                    reason='This direct question needs a question mark.' if question else 'Use a comma before the closing quotation mark.'
+                    if len(edits)>1:
+                        reason+=f' Lowercase “{subject}” in the attribution.'
+                    emit('dialogue.tag_punctuation',*m.span(1),reason,edits=edits)
                 elif punct in ',?!' and pronoun and subject[0].isupper(): emit('dialogue.tag_capitalization',*m.span(2),replacement=subject.lower())
                 emit('dialogue.tags_after',m.start(2),m.end(3),'A conventional following tag is valid; this profile prefers another structure. No action is invented.')
                 emit('dialogue.beats_before',m.start(2),m.end(3),'Consider whether an existing action can introduce this speech. No action is invented.')
@@ -218,6 +224,10 @@ class FictionAnalyzer:
                             if value>limit: reasons.append(f'{value} {label} exceeds {limit}')
                     if (completed or b<len(text)) and reasons: emit('style.length',a,b,'; '.join(reasons)+'. Parser estimates; this is an observation, not a grammatical error.')
                 if 'style.fragment' in enabled:
+                    # A final apparent plural after a noun may be a third-person
+                    # predicate misread as the head of a compound noun.
+                    if len(sent)>=3 and sent[-2].tag=='NNS' and sent[-3].dep=='compound' and sent[-3].head==hi-2:
+                        continue
                     imperative=any(t.dep=='ROOT' and t.tag=='VB' and t.pos=='VERB' and not any(x.head==lo+i and x.tag=='TO' for x in sent) for i,t in enumerate(sent))
                     if completed and not spoken and not imperative and (any(t.pos=='ADP' for t in sent) or [t.tag for t in sent]==['JJ','NN','.']) and not re.match(r'Its (?:covered|carrying|holding)\b',text[a:b]) and not any(t.dep=='ROOT' and t.tag=='NNS' for t in sent) and text[b-1:b] in '.!?' and not any(t.tag in ('VBD','VBP','VBZ','MD') and t.dep not in ('advcl','relcl') for t in sent): emit('style.fragment',a,b,'No finite main clause was found. Review manually.')
         if custom:

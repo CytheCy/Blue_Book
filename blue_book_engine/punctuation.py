@@ -102,16 +102,16 @@ class PunctuationAnalyzer:
                 if not re.search(r'\b(?:is|was|has|will|would|could|might|seems|makes)\b',re.split(r'[.!?\n]',text[m.end():],1)[0]):
                     emit('its_contraction',*m.span(1),'It’s' if '’' in text and "'" not in text else "It's",'The opening describes a state or ongoing action. Read it as “it is.”')
         if 'its_possessive' in enabled:
-            for m in re.finditer(r"\bit['’]s(?=\s+(?:(?:mechanical|metal|left|right|outer|inner|broken)\s+)?(?:own|battery|batteries|wings|tail|surface|engine|edge|fingers|arms|legs|head|eyes|doors|wheels)\b)",text):
-                if (re.search(r'\b(?:lost|raised|spread|lowered|opened|closed|damaged|lifted|folds?|folded|along|across|beneath|under|against|around|near|on|from|with)\s+$',text[:m.start()],re.I)
-                        or re.match(r'\s+(?:\w+\s+)?(?:fingers|wings|eyes|arms|legs|doors|wheels)\s+(?:opens?|closes?|moves?|folds?|turns?|are|were)\b',text[m.end():])):
-                    emit('its_possessive',*m.span(),'its','The following noun identifies a part belonging to something. Remove the apostrophe.')
+            for m in re.finditer(r"\bit['’]s(\s+(?:(?:mechanical|metal|old|new|left|right|outer|inner|broken)\s+)?(?:own|battery|batteries|wings|tail|surface|engine|edge|fingers|arms|legs|head|eyes|creases|doors|wheels)\b)",text):
+                if (re.search(r'\b(?:lost|raises|raised|spread|lowers|lowered|paints|painted|opened|closed|damaged|lifted|folds?|folded|along|across|beneath|under|against|around|near|on|from|with)\s+$',text[:m.start()],re.I)
+                        or re.match(r'\s+(?:\w+\s+)?(?:fingers|wings|eyes|arms|legs|doors|wheels)\s+(?:opens?|closes?|moves?|folds?|turns?|are|were)\b',text[m.start(1):])):
+                    emit('its_possessive',m.start(),m.start(1),'its',f'“{m[1].strip()}” names a part belonging to something here. Use possessive “its”.')
         if 'hyphen_age' in enabled:
             for m in re.finditer(r'\b('+NUM+r')[ -]year[ -]old(?=\s+(?:child|boy|girl|robot|machine|ship)\b)',text,re.I):
                 replacement=re.sub('[ -]','-',m[0])
                 if replacement!=m[0]: emit('hyphen_age',m.start(),m.end(),replacement,'A singular-unit age modifies the following noun.')
         if 'direct_question' in enabled:
-            for m in re.finditer(r'(?:^|[“"]|[.!?]\s+)((?:Where|When|How|Why)\s+(?:is|are|was|were|do|does|did|can|will)\s+[^.!?\n]+)\.',text):
+            for m in re.finditer(r'(?:^|[“"]|[.!?]\s+)((?:Where|When|How|Why)\s+(?:is|are|was|were|do|does|did|can|will)\s+[^.!?“”"\n]+)\.',text):
                 emit('direct_question',m.end()-1,m.end(),'?', 'This has explicit question-word/auxiliary order.',True)
         if 'indirect_question' in enabled:
             for m in re.finditer(r'\b(?:She|He|They|I)\s+(?:asks?|asked|wonders?|wondered)\s+(?:where|when|whether|if|how)\b[^.!?\n]*\?',text):

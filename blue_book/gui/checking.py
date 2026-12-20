@@ -12,7 +12,7 @@ from blue_book_engine.commas import CommaAnalyzer
 from blue_book_engine.punctuation import PunctuationAnalyzer
 from blue_book_engine.grammar import GrammarAnalyzer
 from blue_book_engine.fiction import FictionAnalyzer
-from blue_book_engine.editorial import vocabulary
+from blue_book_engine.spelling import preferred_words, ranked_suggestions
 from blue_book_engine.delimiters import DelimiterState, advance
 from blue_book_engine.rules import Severity
 from blue_book_engine.dictionary import Hunspell
@@ -373,6 +373,12 @@ class CheckingController(QObject):
         finalized = [block != self.editor.textCursor().block() and block.next().isValid()
             and bool(block.next().text().strip()) and not block.next().text().lstrip().startswith(('“','"'))
             and not self.data(block).punctuation_state.brackets for block,_ in selected]
+        # A punctuated paragraph before a blank line is complete for style
+        # observations. Keep stricter lookahead for quote and bracket repairs.
+        style_finalized = [
+            complete or (block != self.editor.textCursor().block() and block.next().isValid()
+                         and not block.next().text().strip() and text.rstrip().endswith(('.', '!', '?')))
+            for (block, text), complete in zip(selected, finalized)]
         self.cancel = cancelled = Event()
         def analyze():
             if not any(text.strip() and not excluded for text, excluded in items):
@@ -391,7 +397,7 @@ class CheckingController(QObject):
                 style_config=replace(config,enabled_categories=config.enabled_categories-{Category.DIALOGUE})
                 results = []
 
-                for (text, excluded), boundary, complete in zip(items, boundary_states, finalized):
+                for (text, excluded), boundary, complete, style_complete in zip(items, boundary_states, finalized, style_finalized):
                     if excluded or cancelled.is_set():
                         results.append([])
                         continue
@@ -405,7 +411,7 @@ class CheckingController(QObject):
                     # Qt receives objective findings before optional style work.
                     job.signals.partial.emit((generation,len(results),text,commas+marks+core+dialogue))
                     extra = dialogue+fiction.check(text,style_config,revision=revision, cancelled=cancelled.is_set,
-                        incoming=boundary, completed=complete)
+                        incoming=boundary, completed=style_complete)
                     # Grammar owns a duplicate fragment finding when enabled.
                     extra=[f for f in extra if f.rule_id!='style.fragment' or not any(
                         g.rule_id=='grammar.fragment' and f.start<=g.start<f.end for g in core)]
@@ -416,10 +422,9 @@ class CheckingController(QObject):
                 return [[] for _ in items]
             if self.dictionary is None:
                 self.dictionary = Hunspell()
-            preferred=vocabulary(r for r in config.custom_rules if Category.STYLE in config.enabled_categories and config.rule_overrides.get(r.identifier,True))
             analyzer = SpellingAnalyzer(self.dictionary)
             return [([] if excluded else analyzer.check(text, config, options=options,
-                personal=personal | preferred, revision=revision, cancelled=cancelled.is_set, suggestions=False)) for text, excluded in items]
+                personal=personal, revision=revision, cancelled=cancelled.is_set, suggestions=False)) for text, excluded in items]
         job = Job(analyze)
         self.active = (job, selected, generation)
         self.jobs_started += 1
@@ -622,10 +627,11 @@ class CheckingController(QObject):
             menu.addAction('Disable This Rule', lambda: self.disable_rule(finding.rule_id))
             if finding.rule_id.startswith('custom.'):
                 menu.addAction('Open Custom Rule Manager', lambda: self.editor.window().manage_editorial(finding.rule_id))
+        terms = {**self.personal.words, **preferred_words(self.config)} if finding.category == Category.SPELLING else {}
         def suggest():
             words = finding.corrections or finding.suggestions
             if not words and finding.category == Category.SPELLING and self.dictionary:
-                words = self.dictionary.suggest(finding.original_text.replace('’', "'"))
+                words = ranked_suggestions(self.dictionary, finding.original_text, terms)
             return menu, cursor, finding, generation, words
         job = Job(suggest)
         self.suggestion_job = job

@@ -1,0 +1,91 @@
+5|E|Attribution accepted names and pronouns only|Constrain a common-noun speaker to a question followed by asks or asked|A new independent action can follow speech
+12|E|Present transitive verb missing from possession frame|Extend inflections governing body parts|Do not change a complement meaning it is
+17|E|Periphrastic comparative absent|Require more plus scalar adjective and comparison target|Then can introduce the next event
+23|D|Postposed singular tagged as attribute|Check fronted location, article and noun without another subject|A number of can take plural agreement
+39|E|Subject and present form outside lexicon, VB root|Check determined head and bare root with explicit subject|Imperatives and subjunctives also use base forms
+40|D|Dissolved attached to the relative as a participial modifier|Require an independent matrix predicate before closing the relative|The modifier could describe the ring within the relative
+47|E|Over omitted from fronted locations|Accept over with positional predicate and counted subject|Measures can form a single unit
+49|E|As absent from dependent markers|Require parsed adverbial clause with independent main subject|As if may introduce a complement
+51|E|By the time analyzed as a preposition plus relative|Locate the separate matrix subject after a finite time clause|A noun phrase may be part of the time clause
+53|E|Unknown common head and no singular past path|Use article, head and finite progressive auxiliary|Hypothetical were
+56|A|Known indefinite subject but no were to was path|Check passive auxiliary outside hypothetical frames|Counterfactual nobody were
+62|D|Open analyzed as a noun under to|Require evidence of a missing predicate before reanalysis|An adjective or deliberate fragment is possible
+64|D|Causal for analyzed as preposition taking cups as object|Require a finite second statement with its own subject|Prepositional for is common
+74|E|Unlisted counted plural|Use numeric modifier and plural tag|Time and money totals can be singular
+82|E|Only named possessive appositives supported|Close a short article-led renaming phrase before its shared verb|Two coordinated subjects might need a conjunction
+88|E|Excess before much absent|Select degree after spending and consumption predicates|Two is valid before a count noun
+97|E|Locative inversion supported only positional lexical verbs|Add past copula before counted objects|An amount can be singular
+106|G|Confirmation-tag switch off under Strict|Retain the independent optional switch|Do not override house style
+115|D|Name tagged as command subject, no vocative|Require vocative or narrow unambiguous imperative evidence|Capitalized word could be the subject
+120|E|Part inventory and adjective window too narrow|Allow age modifiers on a possessed part after spatial preposition|A following predicate may mean it is
+129|E|Comparative and clausal comparison absent|Allow pronoun-led comparison after lighter|Temporal then remains possible without complement
+136|E|Base say absent from speech list|Accept first-person reporting verb|Independent assertion after speech
+151|E|Head outside lexicon and past progressive unsupported|Use singular head above of phrase with finite auxiliary|Collectives and measures vary
+153|E|Marker attaches to soon instead of first token|Use multiword opening and matrix dependency|Avoid splitting an internal phrase
+155|E|Unlisted consonant onset|Extend checked sound list|Pronunciation of unfamiliar words
+158|E|Narrow one of complement whitelist|Use object of preposition with head one|One and another requires plural
+161|E|Unlisted determined plural|Add count noun evidence before past copula|Plural-looking singulars
+162|I|Cut can be past, present or bare, and either verb might need repair|Leave tense choice to author|Changing cut or holds changes narrative time
+165|E|Less and article-led target absent|Recognize scalar comparison before noun phrase|Then can be temporal
+175|E|Mass noun head outside lexicon|Check determined singular head above on phrase|Collective readings
+179|E|Degree before little absent|Check amount after pay|A recipient can begin with Little
+186|D|Mouse attached as object of waited|Require independent finite clause after the intransitive opening|Object versus next subject ambiguity
+201|E|Pair and look outside restricted lexicon|Use article-led pair as head and present predicate|Notional plural possible for pair
+209|D|Main predicate attached as relative to pound|Confirm clause separation before proposing an edit|Pronoun may introduce a reduced relative
+211|E|Pronoun complement outside one of whitelist|Use parsed of object|A following coordinate can pluralize the subject
+215|D|Everyone taken as subject of embedded complement|Require separate main predicate for closing comma|Knows can license a full embedded clause
+217|E|File and present lie unsupported|Use determined singular and present pair only|Past lay and lied differ in meaning
+219|E|Longer absent from comparative inventory|Extend scalar comparison|Temporal then without a target
+221|E|Irregular plural not known|Use plural tag and irregular form|Proper names or singular titles
+223|E|Unlisted antecedent and singular past gap|Use main subject across relative|Hypothetical were
+227|H|Raw punctuation hit removed by frozen scorer because spelling already offers yours|Preserve desktop punctuation ownership and separately report raw hit|Disabling punctuation must leave spelling available
+231|E|Plural with numeric modifier outside lexicon|Check counted head above of it|Measured volume can be a unit
+235|E|Subject outside whitelist|Use main head above at phrase and finite do|Do can begin a command
+238|E|By the time not an opening trigger|Confirm time relative and matrix subject|Other uses of by
+241|E|Make missing from morphology|Add modal base family|Modal homographs
+244|G|Spoken grammar off and elliptical target unsupported|Preserve voice and require explicit comparison|Dialogue register
+248|E|Unlisted singular head separated by plural phrase|Follow subject dependency to progressive auxiliary|A coordinated subject can be plural
+253|E|As not supported|Check main subject after adverbial subtree|Comparative as
+265|E|Possessive determiner and plural outside lexicon|Confirm known plural and past copula|Pair names and collective readings
+271|E|Come absent from perfect morphology|Add come family|Past came can be finite elsewhere
+281|I|Fused relative permits notional agreement|Review intended focus of all and complement|Plural footprints could govern notional agreement
+285|I|What clause has no ordinary noun head|Review pseudo-cleft and focus manually|Recast may change emphasis or referent
+296|A|Known singular but past were not checked|Add guarded indicative past agreement|Irrealis
+301|D|Rings tagged as nominal object of on|Require finite predicate evidence|Rings could be physical objects
+303|D|Bird tagged as compound under circle|Require lexical predicate evidence|A bird circle could name a formation
+329|E|Unlisted head with auxiliary chain|Use singular head and finite have before been|Partitive readings
+335|E|Rise absent from motion frame|Extend directional predicate list|Passive passed is valid
+341|E|Vessel outside lexicon and wait tagged bare|Use determined subject and bare main predicate|Embedded subjunctive
+349|E|Adverb-led copular inversion absent|Check counted noun after locative and copula|Predicative totals
+353|G|Quoted grammar excluded by profile|Retain dialogue settings|Intentional character speech
+361|A|Known lamp but no singular were path|Handle progressive past auxiliary|Conditional were
+363|E|Raise absent from present pairs|Use one above of phrase and known predicate|Do not change the already correct second verb
+367|J|Tell with indirect object outside reporting vocabulary|Require attribution evidence before changing a period|A new sentence can narrate another act
+381|E|Unlisted vowel onset|Add established pronunciation|Initialisms may differ
+383|D|Glass read as object of turned and quote precedes marker|Require reliable second subject in speech|Phrasal verb can be transitive
+391|E|Unlisted plural head above prepositional phrase|Expand checked count forms|Nearest noun is singular
+395|E|Pronoun clause after comparative unsupported|Permit clausal target|Then can introduce chronology
+399|J|Lie can denote speech or physical action|Leave period pending speaker intent|Attribution changes meaning
+405|E|Embedded plural not in vocabulary|Use local subject of complement|Do not copy main subject number
+409|E|Unknown singular with passive chain|Check determined head and finite auxiliary|Nonfinite have
+413|J|Effect can mean bring about, pay outside review list|Offer conditional explanation only for influence reading|Do not assert intended sense
+415|E|Contracted have omitted from trigger and auxiliary check|Recognize both apostrophe forms before participle|Do not alter apostrophe style
+421|E|Paint absent from transitive frames|Recognize paint with possessed part|It is may start a separate clause
+423|E|Modified one and bare play absent|Use determiner on one and bare main predicate|Bare infinitive
+431|E|Unknown coordinate members|Require both as additional plurality evidence|Fixed units such as bed and breakfast
+435|E|Regular participle outside short list|Check modal of before regular participle|Of course is legitimate
+437|E|Table absent from onset list|Extend checked consonants|Unfamiliar pronunciation
+439|E|Liked absent from allowed participles|Recognize regular participles under modal|Avoid treating prepositional of in an aside as have
+443|E|Unlisted embedded head with perfect auxiliary|Follow actual subject dependency|Interrogative framing and embedded predicates
+445|E|Main command lacks explicit subject|Allow finite condition ending in progressive before bare root|Do not split subjectless complements
+447|I|Imperatives without overt subject outside predicate rule|Preserve optional rhetorical pause|Contrast and emphasis
+449|J|Time can be possessed or introduce a clause|Require stronger it is time frame|Time may belong to something
+453|E|Some has variable number|Use plural complement of some of|Mass complement is singular
+457|D|First predicate tagged parataxis|Allow present parataxis with two explicit statements|Comment clauses and dialogue tags
+459|E|Unlisted head followed by relative and elliptical do|Check finite main do beyond relative|Elliptical voice
+463|A|No indicative singular past path for it|Guard were by hypothetical context|Subjunctive were
+471|E|Unlisted plural and pay outside morphology|Use possessive determiner and present forms|Pay may be a noun
+475|J|Embedded whose plus participle outside question frame|Require unambiguous missing auxiliary|Possessive ellipsis can be meaningful
+481|E|Unknown plural head and hangs outside present table|Use parsed subject with present pair|Do not infer second predicate from misattached noun
+495|E|Sold absent from verified participles|Extend irregular forms|Avoid changing unrelated of
+499|E|Unlisted plural in first of two clauses|Use local subject independently of splice|Do not suppress adjacent punctuation

@@ -5,8 +5,16 @@ from .delimiters import DelimiterState, advance
 from .tokenization import EXCLUDED
 
 SPEECH = r'(?:says?|said|asks?|asked|repl(?:y|ies|ied)|answers?|answered|whispers?|whispered|shouts?|shouted|mutters?|muttered|murmurs?|murmured|calls?|called|yells?|yelled)'
-SUBJECT = r'(?:[Hh]e|[Ss]he|[Tt]hey|[Ii]|[Ww]e|[Yy]ou|[A-Z][\w’\x27-]+)'
+SUBJECT = r'(?:[Hh]e|[Ss]he|[Tt]hey|[Ii]t|[Ii]|[Ww]e|[Yy]ou|[A-Z][\w’\x27-]+)'
 TAG = re.compile(r'\s*('+SUBJECT+r')\s+('+SPEECH+r')\b')
+
+def attributed_question(body, verb):
+    """Only the last sentence of a quotation governs its terminal mark."""
+    last = re.split(r'[.!?]\s+', body)[-1]
+    if re.match(r'(?:Where|When|Why|How|What)\s+(?:is|are|was|were|do|does|did|can|will|would|could)\s+(?:I|we|she|he|they|it|you|the|my|your|our|this|that)\b', last):
+        return True
+    return verb in ('asks', 'asked') and bool(re.match(
+        r'(?:Have|Has|Had|Will|Would|Did|Do|Does|Are|Is|Can|Could|Should|Were|Was)\s+(?:you|we|they|she|he|it|I|there)\b', last))
 
 @dataclass(frozen=True)
 class Region:

@@ -1,0 +1,118 @@
+{
+  "before": {
+    "General Fiction": {
+      "counts": {
+        "error": 28,
+        "probable": 3
+      },
+      "fp": [
+        [
+          "spelling.dictionary",
+          2482
+        ]
+      ],
+      "edit_disagreements": [],
+      "raw": 33
+    },
+    "Strict Copy Editing": {
+      "counts": {
+        "error": 29,
+        "probable": 3
+      },
+      "fp": [
+        [
+          "spelling.dictionary",
+          2482
+        ]
+      ],
+      "edit_disagreements": [],
+      "raw": 36
+    },
+    "Custom Author Profile": {
+      "counts": {
+        "error": 28,
+        "probable": 3
+      },
+      "fp": [
+        [
+          "spelling.dictionary",
+          2482
+        ]
+      ],
+      "edit_disagreements": [],
+      "raw": 63
+    },
+    "All": {
+      "counts": {
+        "error": 33,
+        "probable": 6
+      },
+      "fp": [
+        [
+          "spelling.dictionary",
+          2482
+        ]
+      ],
+      "edit_disagreements": [],
+      "raw": 118
+    }
+  },
+  "after": {
+    "General Fiction": {
+      "counts": {
+        "error": 28,
+        "probable": 3
+      },
+      "fp": [
+        [
+          "spelling.dictionary",
+          2482
+        ]
+      ],
+      "edit_disagreements": [],
+      "raw": 33
+    },
+    "Strict Copy Editing": {
+      "counts": {
+        "error": 29,
+        "probable": 3
+      },
+      "fp": [
+        [
+          "spelling.dictionary",
+          2482
+        ]
+      ],
+      "edit_disagreements": [],
+      "raw": 36
+    },
+    "Custom Author Profile": {
+      "counts": {
+        "error": 28,
+        "probable": 3
+      },
+      "fp": [
+        [
+          "spelling.dictionary",
+          2482
+        ]
+      ],
+      "edit_disagreements": [],
+      "raw": 63
+    },
+    "All": {
+      "counts": {
+        "error": 33,
+        "probable": 6
+      },
+      "fp": [
+        [
+          "spelling.dictionary",
+          2482
+        ]
+      ],
+      "edit_disagreements": [],
+      "raw": 118
+    }
+  }
+}
