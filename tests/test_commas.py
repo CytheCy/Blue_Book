@@ -91,6 +91,34 @@ def test_multiple_date_edits(analyzer):
     assert len(f.corrections[0].edits)==2
     assert f.corrections[0].apply(text)=="On April 9, 2181, the bells rang."
 
+def test_intro_clause_replaces_semicolon(analyzer):
+    text = "My only goal; to nap. Although I tried; I failed."
+    at = text.index(";", text.index("tried"))
+    finding, = analyzer.check(text)
+    assert finding.rule_id == "commas.intro_clause"
+    assert (finding.start, finding.end, finding.original_text) == (at, at+1, ";")
+    assert text[finding.display_start:finding.display_end] == "tried;"
+    correction, = finding.corrections
+    assert correction.edits == (TextEdit(at, at+1, ";", ","),)
+    fixed = correction.apply(text)
+    assert fixed == "My only goal; to nap. Although I tried, I failed."
+    assert not analyzer.check(fixed)
+    with pytest.raises(ValueError):
+        correction.apply(fixed)
+
+def test_comma_suggestions_respect_existing_separators(analyzer):
+    assert not analyzer.check("I tried; I failed.")
+    assert not analyzer.check("Although I tried, I failed.")
+    assert not analyzer.check("She gathers copper, silver; and gold.", config("serial"))
+    for pair in (",;", ";,"):
+        assert not analyzer.check(f"Although I tried{pair} I failed.")
+
+@pytest.mark.parametrize('text', ['“Although I tried; I failed.”', '"Though I tried; I failed."'])
+def test_dependent_opener_in_dialogue(analyzer, text):
+    finding, = analyzer.check(text)
+    assert finding.corrections[0].apply(text) == text.replace(';', ',')
+    assert not analyzer.check(text, CheckConfig(check_dialogue=False))
+
 def test_process_parser_shutdown():
     from blue_book_engine.parser import ProcessParser
     parser=ProcessParser()

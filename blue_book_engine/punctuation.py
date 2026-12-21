@@ -6,11 +6,47 @@ from . import Finding, CheckConfig, Category, Correction, TextEdit
 from .rules import Severity
 from .catalog import PUNCTUATION_RULES, PUNCTUATION_METADATA
 from .commas import quoted_ranges
+from .grammatical import GrammarView
 from .parser import SpacyParser
 
 RULE_MAP = {r.identifier.split('.')[1]: r for r in PUNCTUATION_RULES}
 NONPROSE = re.compile(r'^\s*(?:#{1,6}\s|[-*+]\s|\d+[.)]\s|```|~~~|>|\|)|https?://|www\.|`|\]\(|[/\\]\w+[/\\]|\w+\.(?:txt|md|py|json)\b')
 NUM = r'(?:\d+|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve)'
+
+def _independent_pairs(parsed, offsets):
+    """Find mixed separators with a complete statement on each side."""
+    view = GrammarView(parsed)
+    ts = view.tokens
+
+    def statement(start, stop):
+        for i in range(start, stop):
+            if ts[i].dep not in ('ROOT', 'conj', 'ccomp', 'parataxis'):
+                continue
+            # A complement inside an opener ("Although she knew I tried")
+            # does not make the whole opener an independent statement.
+            if ts[i].dep != 'ROOT' and start <= ts[i].head < stop:
+                continue
+            if not any(start <= j < i for j in view.subject(i)):
+                continue
+            if any(ts[j].dep == 'mark' for j in view.children[i]):
+                continue
+            if ts[i].tag in ('VBD', 'VBP', 'VBZ') or any(
+                    ts[j].dep.startswith('aux') and ts[j].tag in ('VBD', 'VBP', 'VBZ', 'MD')
+                    for j in view.children[i]):
+                return True
+        return False
+
+    independent = set()
+    for lo, hi in view.sentences:
+        pairs = [i for i in range(lo, hi-1) if ts[i].start in offsets
+                 and ts[i+1].end == ts[i].start+2]
+        for n, i in enumerate(pairs):
+            left = pairs[n-1]+2 if n else lo
+            right = pairs[n+1] if n+1 < len(pairs) else hi
+            if (i+2 < right and ts[i+2].pos != 'CCONJ'
+                    and statement(left, i) and statement(i+2, right)):
+                independent.add(ts[i].start)
+    return independent
 
 class PunctuationAnalyzer:
     def __init__(self, parser=None):
@@ -48,20 +84,34 @@ class PunctuationAnalyzer:
         if NONPROSE.search(text) or '=' in text or re.search(r'\b\d+\s*[+*/]\s*\d',text) or len(text)>24000: return []
         quotes = quoted_ranges(text,continuation)
         result = []
-        def emit(key,a,b,replacement,why,optional=False,edits=None):
+        def emit(key,a,b,replacement,why,optional=False,edits=None,*,label=None):
             if key not in enabled or cancelled(): return
             optional |= not RULE_MAP[key].enabled
             if optional and not config.punctuation_optional: return
             dialogue = any(x<=a<y for x,y in quotes)
             if dialogue and not config.punctuation_dialogue or not dialogue and not config.punctuation_narration: return
             rule = RULE_MAP[key]; meta=PUNCTUATION_METADATA[rule.identifier]
-            correction=Correction('Apply: '+rule.name, tuple(edits) if edits else (TextEdit(a,b,text[a:b],replacement),))
+            correction = Correction('Apply: '+(label or rule.name),
+                                    tuple(edits) if edits else (TextEdit(a,b,text[a:b],replacement),))
             result.append(Finding(rule.identifier,a,b,rule.description+' '+why,
                 severity=Severity.SUGGESTION if optional else Severity.WARNING,
                 definite=not optional,category=Category.PUNCTUATION,rule_name=rule.name,
                 original_text=text[a:b],source_reference=meta['source_title']+' — '+meta['source_section'],
                 revision=revision,classification='optional' if optional else 'definite',corrections=(correction,),
                 display_start=max(0,a-1) if a==b else a,display_end=max(1,b)))
+        if 'comma_semicolon' in enabled:
+            pairs = list(re.finditer(r',;|;,', text))
+            offsets = {m.start() for m in pairs if m.end() < len(text)}
+            independent = _independent_pairs(self.parser.parse(text), offsets) if offsets else set()
+            for m in pairs:
+                if m.start() in independent:
+                    at = m.start() + m[0].index(',')
+                    emit('comma_semicolon', at, at+1, '', 'Both clauses can stand alone. Keep the semicolon.',
+                         label='remove the comma')
+                else:
+                    at = m.start() + m[0].index(';')
+                    emit('comma_semicolon', at, at+1, '', 'Keep the comma here. A semicolon between clauses requires two independent statements.',
+                         label='remove the semicolon')
         patterns = [
           ('period_abbreviation',r'\b(?:Dr|Mr|Mrs|Ms|Jr|Sr|etc|[A-Z])\.\.(?!\.)',lambda m:(m.end()-1,m.end(),'')),
           ('question_period',r'\?\.(?!\.)',lambda m:(m.end()-1,m.end(),'')),
@@ -161,7 +211,7 @@ class PunctuationAnalyzer:
                     left=ts[:i]; right=ts[i+1:]
                     if len([x for x in ts if x.text==';'])==1 and not any(x.text==',' for x in ts) and ts[i+1].text.lower()=='because' and clause(left) and clause(right):
                         emit('semicolon_dependent',t.start,t.end,'','Both sides have predicates, but because makes the second clause dependent.')
-                    if ts[i+1].text.lower() in ('however','therefore','nevertheless') and i+2<len(ts) and ts[i+2].text!=',' and clause(right):
+                    if ts[i+1].text.lower() in ('however','therefore','nevertheless') and i+2<len(ts) and ts[i+2].text not in (',',';') and clause(right):
                         emit('semicolon_transition',ts[i+1].end,ts[i+1].end,',','A conjunctive transition follows this semicolon.',True)
                 if t.text==':' and i and i+1<len(ts) and ts[i-1].pos=='VERB' and ts[i-1].lemma not in ('say','ask','write'):
                     if clause(ts[:i]) and any(x.text==',' for x in ts[i+1:]) and not clause(ts[i+1:]):

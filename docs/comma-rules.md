@@ -43,7 +43,7 @@ Limitations: Restricted patterns only; context and author intent can override sy
 Separate a preceding dependent clause from the main statement.
 
 Reference: Rule 4a; verified 2026-12-06.
-Detection: Require an initial marked adverbial clause, its own subject, a later main subject and a finite main predicate.
+Detection: Require an initial marked adverbial clause, its own subject, a later main subject and a finite main predicate. If a semicolon occupies the comma position, the correction replaces it. For example, “Although I tried; I failed.” becomes “Although I tried, I failed.”
 Exceptions: Trailing dependent clauses generally need no separating comma.
 Default: enabled; conditional; severity warning.
 Holdout (all rules/options on): TP 1, FP 0, FN 1; precision 1.0. These samples are too small for per-rule guarantees.

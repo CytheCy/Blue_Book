@@ -595,9 +595,11 @@ class CheckingController(QObject):
         if finding.category != Category.SPELLING:
             menu.addAction(finding.classification.title()).setEnabled(False)
         if finding.source_reference:
-            source_url = METADATA.get(finding.rule_id, {}).get("source_url")
+            source_url = rule_metadata.get("source_url")
             if source_url:
-                menu.addAction(finding.source_reference, lambda: QDesktopServices.openUrl(QUrl(source_url)))
+                url = QUrl(source_url)
+                if url.host() not in {"grammarbook.com", "www.grammarbook.com"}:
+                    menu.addAction(finding.source_reference, lambda: QDesktopServices.openUrl(url))
             else:
                 menu.addAction(finding.source_reference).setEnabled(False)
         service=getattr(self.editor.window(),'document_analysis',None)

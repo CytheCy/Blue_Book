@@ -43,7 +43,7 @@ def test_grammar_options_and_explanation_only(qtbot,window):
  b,f=next((b,f) for b,f in marks(w) if f.rule_id=='grammar.parallel')
  assert not f.corrections
  menu=w.checking.show_finding(b,f)
- assert any('Rule 5' in a.text() for a in menu.actions())
+ assert f.source_reference and f.source_reference not in [a.text() for a in menu.actions()]
  menu.close()
  w.sidebar.tense_combo.setCurrentIndex(w.sidebar.tense_combo.findData('present'))
  assert w.settings.engine_config().narration_tense=='present'

@@ -16,6 +16,30 @@ def load(qtbot,w,text):
 def comma(w):
     return [(b,f) for b,f in w.checking.findings() if f.category==Category.COMMAS]
 
+def test_semicolon_replacement_and_pair_cleanup(qtbot, window):
+    checking = window.checking
+    prefix = "😀 I waited. I tried; I failed. Although I tried, I failed. "
+    for clause, rule, extra, fixed in (
+        ("Although I tried; I failed.", "commas.intro_clause", ";", "Although I tried, I failed."),
+        ("Although I tried,; I failed.", "punctuation.comma_semicolon", ";", "Although I tried, I failed."),
+        ("I tried,; I failed.", "punctuation.comma_semicolon", ",", "I tried; I failed."),
+    ):
+        text = prefix + clause
+        load(qtbot, window, text)
+        (block, finding), = [(b, f) for b, f in checking.findings()
+                             if f.category in (Category.COMMAS, Category.PUNCTUATION)]
+        assert finding.rule_id == rule
+        cursor = checking.anchor(block, finding)
+        assert cursor.selectedText() == extra
+        correction, = finding.corrections
+        checking.correct(cursor, finding, correction, checking.generation)
+        settle(qtbot, window)
+        assert window.editor.snapshot() == prefix + fixed
+        assert not any(f.category in (Category.COMMAS, Category.PUNCTUATION) for _, f in checking.findings())
+        window.editor.undo()
+        settle(qtbot, window)
+        assert window.editor.snapshot() == text
+
 def test_marker_multiedit_undo_stale_ignore(qtbot,window):
     w=window;c=w.checking
     w.sidebar.controls[Category.GRAMMAR].switch.setChecked(False)
@@ -85,7 +109,7 @@ def test_overlap_popup_metadata(qtbot,window):
     qtbot.waitUntil(lambda:w.checking.popup is None or any(isinstance(a.text(),str) and a.text().startswith("Apply:") for a in menu.actions()),timeout=10000)
     if w.checking.popup is None:
         pytest.skip("KWin rejected programmatic popup without native input serial")
-    assert any("Rule 6a" in a.text() for a in menu.actions())
+    assert f.source_reference and f.source_reference not in [a.text() for a in menu.actions()]
     assert any(a.text()=="Disable This Rule" for a in menu.actions())
     next(a for a in menu.actions() if a.text()=="Disable This Rule").trigger()
     menu.close();settle(qtbot,w)

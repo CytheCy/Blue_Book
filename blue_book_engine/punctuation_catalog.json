@@ -188,6 +188,40 @@
       ]
     },
     {
+      "identifier": "punctuation.comma_semicolon",
+      "category": "punctuation",
+      "group": "Semicolons",
+      "name": "Adjacent comma and semicolon",
+      "explanation": "Use just one punctuation mark here.",
+      "conditions": [
+        "A comma and a semicolon appear together in either order.",
+        "Keep the semicolon when both sides parse as independent statements. Otherwise suggest keeping the comma.",
+        "Rule and category independently enabled in the selected prose context."
+      ],
+      "exceptions": [
+        "Skip nonprose such as code and URLs.",
+        "Accepted example: I tried; I failed."
+      ],
+      "classification": "mandatory",
+      "default_enabled": true,
+      "default_severity": "warning",
+      "confidence_requirements": "Exact adjacent characters identify the error. Clause structure guides the suggested correction.",
+      "source_title": "The Blue Book of Grammar and Punctuation — Semicolons",
+      "source_url": "https://www.grammarbook.com/punctuation/semicolons.asp",
+      "source_section": "Rules 1a and 3 (separator inference)",
+      "source_verified": "2026-12-06",
+      "implementation_status": "partial",
+      "limitations": "Incomplete or ambiguous clauses and complex lists can make the intended mark uncertain.",
+      "positive_examples": [
+        "Although I tried,; I failed.",
+        "I tried,; I failed."
+      ],
+      "negative_examples": [
+        "Although I tried, I failed.",
+        "I tried; I failed."
+      ]
+    },
+    {
       "identifier": "punctuation.semicolon_dependent",
       "category": "punctuation",
       "group": "Semicolons",

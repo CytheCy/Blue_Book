@@ -41,7 +41,7 @@ def test_popup_overlap_source_disable(qtbot,window):
  menu=w.checking.show_finding(b,f)
  qtbot.waitUntil(lambda:w.checking.popup is None or any(a.text().startswith('Apply:') for a in menu.actions()))
  if w.checking.popup is None: pytest.skip('KWin rejected popup without physical input serial')
- assert any('Rule 4' in a.text() for a in menu.actions())
+ assert f.source_reference and f.source_reference not in [a.text() for a in menu.actions()]
  next(a for a in menu.actions() if a.text()=='Disable This Rule').trigger()
  menu.close();settle(qtbot,w);assert not marks(w)
 

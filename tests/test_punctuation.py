@@ -14,6 +14,7 @@ CASES=[
 ('indirect_question','She asks where he is going?','Where is he going?'),
 ('exclamation_period','Run!.','Run!!'),
 ('exclamation_comma','“Run!,” she shouted.','“Run!” She opened the gate.'),
+('comma_semicolon','Although I tried,; I failed.','Although I tried, I failed.'),
 ('semicolon_dependent','The lamp fails; because the wire is broken.','We met in Reno, Nevada; and Salem, Oregon.'),
 ('semicolon_transition','The lamp fails; however the door opens.','The lamp fails; however, the door opens.'),
 ('colon_object','She needs: batteries, wire, and tools.','She needs three things: batteries, wire, and tools.'),
@@ -85,12 +86,49 @@ def test_live_and_lazy():
   def parse(self,text): raise AssertionError('lexical rules must not parse')
  a=PunctuationAnalyzer(NoParser())
  assert a.check('Run!.')
+ assert a.check('tried,;')[0].corrections[0].apply('tried,;') == 'tried,'
  assert not a.check('She opens the door')
  assert not a.check('“I waited.',config('quote_unmatched'))
  assert not a.check('An open (aside')
  assert not a.check('Its raining.',replace(config('its_contraction'),punctuation_narration=False))
  assert not a.check('“Its raining.”',replace(config('its_contraction'),punctuation_dialogue=False))
  assert {r.identifier.split('.')[1] for r in PUNCTUATION_RULES}=={x[0] for x in CASES}
+
+@pytest.mark.parametrize('pair', [',;', ';,'])
+@pytest.mark.parametrize('opening,extra,keep', [
+ ('Although I tried', ';', ','),
+ ('Although she knew I tried', ';', ','),
+ ('When we arrived', ';', ','),
+ ('I tried', ',', ';'),
+ ('The lamp went out', ',', ';'),
+ ('Although I tried, I failed', ',', ';'),
+])
+def test_adjacent_comma_semicolon(analyzer, pair, opening, extra, keep):
+ text = f'😀 We waited. {opening}{pair} I failed.'
+ finding, = analyzer.check(text)
+ assert finding.rule_id == 'punctuation.comma_semicolon'
+ assert finding.original_text == text[finding.start:finding.end] == extra
+ correction, = finding.corrections
+ assert correction.apply(text) == text.replace(pair, keep)
+
+@pytest.mark.parametrize('pair', [',;', ';,'])
+def test_adjacent_comma_semicolon_filters(analyzer, pair):
+ assert not analyzer.check('tried'+pair, CheckConfig(punctuation_narration=False))
+ assert not analyzer.check(f'“I tried{pair} I failed.”', CheckConfig(punctuation_dialogue=False))
+ assert not analyzer.check(f'`tried{pair}`')
+
+def test_mixed_separators_in_one_sentence(analyzer):
+ text = 'Although I tried,; I failed,; I went home.'
+ first, second = analyzer.check(text)
+ assert [first.original_text, second.original_text] == [';', ',']
+ fixed = first.corrections[0].apply(second.corrections[0].apply(text))
+ assert fixed == 'Although I tried, I failed; I went home.'
+ assert not analyzer.check(fixed)
+
+def test_transition_does_not_insert_before_semicolon(analyzer):
+ text = 'The lamp fails; however; the door opens. The bolt sticks; however it turns.'
+ finding, = analyzer.check(text, config('semicolon_transition'))
+ assert finding.corrections[0].apply(text) == text.replace('however it', 'however, it')
 
 @pytest.mark.parametrize('text',[
  'He cut pieces measuring 5" and 6".',

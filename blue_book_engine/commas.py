@@ -58,8 +58,16 @@ class CommaAnalyzer:
             if key == "splice" and re.match(r'\s*(?:the\s+)?(?:\w+\s+){1,3}of\s+(?:which|whom)\b',text[end:],re.I):
                 # A relative supplement cannot stand alone after a semicolon.
                 return
-            if start==end and replacement=="," and (text[start:start+1]=="," or text[max(0,start-1):start]==","):
-                return
+            if start == end and replacement == ",":
+                # A boundary semicolon can attach to either side of the opening.
+                # Other rules (especially serial commas) may see valid semicolons.
+                if key in ("intro_clause", "intro_phrase"):
+                    if text.startswith(";", start):
+                        end += 1
+                    elif start and text[start-1] == ";":
+                        start -= 1
+                if (start and text[start-1] in ",;") or (end < len(text) and text[end] in ",;"):
+                    return
             dialogue = any(a <= start < b for a,b in quotes) or key.startswith("tag_") and key != "tag_question"
             if dialogue and not config.check_dialogue or not dialogue and not config.check_narration: return
             if classification == "optional" and not config.show_optional: return
@@ -68,6 +76,7 @@ class CommaAnalyzer:
             if any(f.rule_id==rid and f.start==start for f in result): return
             rule, meta = RULE_MAP[rid], COMMA_METADATA[rid]
             label = ("add date commas" if edits and len(edits)>1 else
+                     "replace semicolon with comma" if text[start:end]==";" and replacement=="," else
                      "insert question mark" if replacement=="?" and start==end else "insert comma" if start==end else "remove comma" if not replacement else
                      "replace punctuation with "+replacement)
             corrections = (Correction("Apply: "+label, tuple(edits) if edits else
@@ -286,7 +295,10 @@ class CommaAnalyzer:
                                     f"“{ts[t.head].text}” and “{t.text}” have separate subjects. Insert a comma before “{ts[j].text}”.")
                     if "intro_clause" in needed and t.dep=="advcl" and t.head>i and subject(i):
                         nodes=subtree(i)
-                        if min(nodes)==lo and not (ts[lo].text.lower()=="as" and ts[lo+1].text.lower() in ("if","though")) and ts[lo].text.lower() in ("as","when","while","if","although","because","unless","after","before","since","whenever","once"):
+                        first = lo+1 if ts[lo].text in ('“', '"') else lo
+                        opener = ts[first].text.lower()
+                        if (min(nodes) <= first and opener in ("as","when","while","if","although","though","because","unless","after","before","since","whenever","once")
+                                and not (opener=="as" and ts[first+1].text.lower() in ("if","though"))):
                             end=max(nodes)
                             if ts[end].text==",": continue
                             main=subject(t.head)
@@ -298,8 +310,8 @@ class CommaAnalyzer:
                                     and ts[t.head-1].text.lower() in ("n't","n’t","not")
                                     and not any(x.text==',' for x in ts[i:t.head])):
                                 obj=t.head-3
-                                if (ts[lo].text.lower() in ('when','if','whenever')
-                                        and ts[lo+1].text.lower()=='you'
+                                if (opener in ('when','if','whenever')
+                                        and ts[first+1].text.lower()=='you'
                                         and t.text.lower() in ('see','find','meet','visit','hear','spot','catch')
                                         and obj>i and ts[obj].tag in ('NN','NNP')
                                         and (not main or main==[obj])):
@@ -309,14 +321,15 @@ class CommaAnalyzer:
                             # A following contracted relative can still belong to
                             # the opener (“if it’s work you’re looking for”).
                             if (not main and end+1==t.head and ts[t.head].tag=="VB" and ts[t.head].dep=="ROOT"
-                                    and ts[lo].text.lower() in ("if","when","unless") and ts[end].tag=="VBG"):
+                                    and opener in ("if","when","unless") and ts[end].tag=="VBG"):
                                 emit("intro_clause",ts[end].end,ts[end].end,",",f"The condition ending in “{ts[end].text}” precedes the command “{ts[t.head].text}”.")
                             if (main and end < min(main) and finite(t.head)
                                     and ts[t.head].text.lower() not in ("'re","’re","'m","’m")
                                     and ts[end+1].text.lower() not in ("again","too","either")
-                                    and not any(x.text in ("--",";") for x in ts[i:end+1])):
+                                    and ts[end].text != "--"
+                                    and not any(x.text in ("--",";") for x in ts[i:end])):
                                 at=ts[end].end
-                                emit("intro_clause",at,at,",",f"The opening ‘{ts[lo].text}’ clause ends before the main subject.")
+                                emit("intro_clause",at,at,",",f"The opening clause beginning with ‘{ts[first].text}’ cannot stand alone. Use a comma before the main clause.")
                     if "intro_phrase" in needed and t.tag in ("VBG","VBN") and t.dep in ("advcl","csubj") and (i==lo or i==lo+1 and ts[lo].pos=="ADV") and min(subtree(i))==lo and t.head>i and finite(t.head):
                         nodes=subtree(i); end=max(nodes)
                         if end-lo>=4 and ts[end].text!="," and subject(t.head) and end+1==min(subject(t.head)) and ts[end+1].tag in ("NNP","PRP"):

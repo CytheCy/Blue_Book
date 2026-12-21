@@ -130,6 +130,14 @@ Accepted example: “Run!” She opened the gate.
 
 Holdout: TP 1, FP 0, FN 0; precision 1.0, recall 1.0. No annotated positive means precision is unmeasured, not perfect.
 
+## punctuation.comma_semicolon — Adjacent comma and semicolon
+
+The live checker detects `,;` and `;,` in prose. This warning is enabled by default under Semicolons and works independently of the comma checker. The check uses the existing prose and dialogue filters.
+
+The checker marks only the character it suggests removing. In “Although I tried,; I failed.” the opening clause depends on the main clause, so the correction removes the semicolon. In “I tried,; I failed.” both clauses can stand alone, so it removes the comma. If the parser cannot establish two independent statements, the suggestion favors the comma. Complex lists and incomplete sentences may need manual review.
+
+This check infers that the marks are alternatives from the uses of semicolons in [The Blue Book of Grammar and Punctuation — Semicolons](https://www.grammarbook.com/punctuation/semicolons.asp), Rules 1a and 3.
+
 ## punctuation.semicolon_dependent — Semicolon before a because clause
 
 A semicolon can join independent clauses, but a following because clause depends on the preceding statement. Complex lists are exempt.
